@@ -1,52 +1,31 @@
 # Search a 2D Matrix — python
 
-Python uses indentation to group statements. A variable is a name for a value, and a function is a reusable block of steps.
+The matrix is sorted as though its rows were joined. Binary search can therefore discard half of the remaining cells after each comparison.
 
-## Start with the problem
-
-Find a target in a sorted matrix.
-
-## Follow the approach
-
-Treat the matrix as a flattened sorted array and binary-search its indices.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
+## Read the code
 
 | Line | What it does |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | Makes names from a library or namespace available to the solution. |
-| 3 | Makes names from a library or namespace available to the solution. |
-| 4 | Makes names from a library or namespace available to the solution. |
-| 5 | Makes names from a library or namespace available to the solution. |
-| 6 | Makes names from a library or namespace available to the solution. |
-| 7 | Makes names from a library or namespace available to the solution. |
-| 8 | Makes names from a library or namespace available to the solution. |
-| 9 | Makes names from a library or namespace available to the solution. |
-| 10 | Makes names from a library or namespace available to the solution. |
-| 11 | Makes names from a library or namespace available to the solution. |
-| 12 | Makes names from a library or namespace available to the solution. |
-| 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 16 | Defines a type that groups related data and operations. |
-| 18 | Defines the function `searchMatrix` and names the values it receives. |
-| 19 | Stores or updates a value with `m, n = (len(matrix), len(matrix[0]))`. The expression on the right is evaluated before assignment. |
-| 20 | Stores or updates a value with `i, j = (m - 1, 0)`. The expression on the right is evaluated before assignment. |
-| 21 | Repeats the enclosed steps while `i >= 0 and j < n` remains true. |
-| 22 | Checks `matrix[i][j] == target`. The following branch runs only when this test is true. |
-| 23 | Ends this function and gives back `True`. |
-| 24 | Checks `matrix[i][j] > target`. The following branch runs only when this test is true. |
-| 25 | Updates a value in place using `i -= 1`. |
-| 26 | Runs the alternative branch when the preceding condition was false. |
-| 27 | Updates a value in place using `j += 1`. |
-| 28 | Ends this function and gives back `False`. |
+| 1 | A comment records the code attribution. |
+| 2 | Defines the solution class LeetCode calls. |
+| 3 | Defines the method. It receives the matrix and target and returns whether the target exists. |
+| 4 | Reads the number of rows and columns. Every row has the same length. |
+| 5 | Reads the number of rows and columns. Every row has the same length. |
+| 6 | Continues while the inclusive search interval contains at least one index. |
+| 7 | Finds the middle index of the remaining interval. |
+| 8 | Converts the flat index to a row and column. Integer division finds the row and the remainder finds the column. |
+| 9 | Converts the flat index to a row and column. Integer division finds the row and the remainder finds the column. |
+| 10 | Reports that the target was found. |
+| 11 | Checks whether the target must be to the right of the middle cell. |
+| 12 | Discards the middle cell and everything to its left. |
+| 13 | Handles the case where the middle value is larger than the target. |
+| 14 | Discards the middle cell and everything to its right. |
+| 15 | Reports that no matching cell remains. |
 
-## Practice a trace
+## Trace an example
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
+For [[1, 3, 5], [7, 9, 11]] and target 9, the flat indices run from 0 to 5. The middle index 2 points to row 0, column 2, which contains 5. Search indices 3 through 5 next. Index 4 points to row 1, column 1, which contains 9, so return true.
 
-## Attribution
+Time is O(log(rows × columns)). Extra space is O(1).
 
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0074.Search%20a%202D%20Matrix/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0074.Search%20a%202D%20Matrix/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

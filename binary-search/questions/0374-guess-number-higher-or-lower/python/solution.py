@@ -16,4 +16,13 @@ inf = float('inf')
 class Solution:
 
     def guessNumber(self, n):
-        return bisect.bisect(range(1, n + 1), 0, key=lambda x: -guess(x))
+        left, right = 1, n
+        while left <= right:
+            mid = left + (right - left) // 2
+            result = guess(mid)
+            if result == 0:
+                return mid
+            if result < 0:
+                right = mid - 1
+            else:
+                left = mid + 1

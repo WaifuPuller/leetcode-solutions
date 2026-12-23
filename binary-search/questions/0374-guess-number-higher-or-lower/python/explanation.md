@@ -1,43 +1,30 @@
-# Guess Number Higher or Lower — python
+# Guess Number Higher or Lower — Python
 
-Python uses indentation to group statements. A variable is a name for a value, and a function is a reusable block of steps.
+The provided `guess` function tells us whether our number is too high, too low, or correct. Each comparison removes half of the remaining possibilities.
 
-## Start with the problem
+## Read the code
 
-Guess a hidden number using the provided comparison API.
-
-## Follow the approach
-
-Use the comparison result to discard half the possible numbers.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
+The imports at the top provide standard library names. This solution does not need them.
 
 | Line | What it does |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | Makes names from a library or namespace available to the solution. |
-| 3 | Makes names from a library or namespace available to the solution. |
-| 4 | Makes names from a library or namespace available to the solution. |
-| 5 | Makes names from a library or namespace available to the solution. |
-| 6 | Makes names from a library or namespace available to the solution. |
-| 7 | Makes names from a library or namespace available to the solution. |
-| 8 | Makes names from a library or namespace available to the solution. |
-| 9 | Makes names from a library or namespace available to the solution. |
-| 10 | Makes names from a library or namespace available to the solution. |
-| 11 | Makes names from a library or namespace available to the solution. |
-| 12 | Makes names from a library or namespace available to the solution. |
-| 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 16 | Defines a type that groups related data and operations. |
-| 18 | Defines the function `guessNumber` and names the values it receives. |
-| 19 | Ends this function and gives back `bisect.bisect(range(1, n + 1), 0, key=lambda x: -guess(x))`. |
+| 16 | Defines the class LeetCode calls. |
+| 18 | Defines the method with the upper bound n. |
+| 19 | Sets the inclusive range to 1 through n. |
+| 20 | Continues while the range is nonempty. |
+| 21 | Computes the middle number using integer division. |
+| 22 | Asks the provided API about the middle number. |
+| 23 | Checks whether the guess is correct. |
+| 24 | Returns the correct number. |
+| 25 | Checks whether the guess was too high. |
+| 26 | Removes the guess and all larger numbers. |
+| 27 | Handles a guess that was too low. |
+| 28 | Removes the guess and all smaller numbers. |
 
-## Practice a trace
+## Trace an example
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
+With n = 10 and answer 6, the first guess is 5. The API returns 1, so left becomes 6. The next guess is 8. The API returns -1, so right becomes 7. Guess 6 returns 0 and the method returns 6.
 
-## Attribution
+Time is O(log n), with O(1) extra space.
 
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0374.Guess%20Number%20Higher%20or%20Lower/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0374.Guess%20Number%20Higher%20or%20Lower/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
