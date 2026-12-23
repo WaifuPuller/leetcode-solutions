@@ -16,5 +16,5 @@ inf = float('inf')
 class Solution:
 
     def nextGreatestLetter(self, letters, target):
-        i = bisect_right(letters, ord(target), key=lambda c: ord(c))
+        i = bisect_right(letters, target)
         return letters[i % len(letters)]

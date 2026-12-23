@@ -32,7 +32,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
 | 16 | Defines a type that groups related data and operations. |
 | 18 | Defines the function `nextGreatestLetter` and names the values it receives. |
-| 19 | Stores or updates a value with `i = bisect_right(letters, ord(target), key=lambda c: ord(c))`. The expression on the right is evaluated before assignment. |
+| 19 | Stores or updates a value with `i = bisect_right(letters, target)`. The expression on the right is evaluated before assignment. |
 | 20 | Ends this function and gives back `letters[i % len(letters)]`. |
 
 ## Practice a trace
