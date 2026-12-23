@@ -1,14 +1,14 @@
 # Top Interview 150 progress
 
-Prepared means the solution is in GitHub. Accepted requires a verified LeetCode submission.
+Prepared means the solution is in GitHub. Accepted links open verified LeetCode submissions.
 
 | Question | Python | Python 3 | Java | C++ |
 |---|---|---|---|---|
 | [Merge Sorted Array](questions/0088-merge-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223421995/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223420115/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223422799/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223424072/) |
 | [Remove Element](questions/0027-remove-element/README.md) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426002/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223425553/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426344/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426718/) |
-| [Remove Duplicates from Sorted Array](questions/0026-remove-duplicates-from-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Remove Duplicates from Sorted Array II](questions/0080-remove-duplicates-from-sorted-array-ii/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Majority Element](questions/0169-majority-element/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Remove Duplicates from Sorted Array](questions/0026-remove-duplicates-from-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2223430999/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2223430665/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2223431305/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2223431649/) |
+| [Remove Duplicates from Sorted Array II](questions/0080-remove-duplicates-from-sorted-array-ii/README.md) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/submissions/2223433084/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/submissions/2223432682/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/submissions/2223433279/) | [Accepted](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/submissions/2223433485/) |
+| [Majority Element](questions/0169-majority-element/README.md) | [Accepted](https://leetcode.com/problems/majority-element/submissions/2223434388/) | [Accepted](https://leetcode.com/problems/majority-element/submissions/2223433849/) | [Accepted](https://leetcode.com/problems/majority-element/submissions/2223434623/) | [Accepted](https://leetcode.com/problems/majority-element/submissions/2223434838/) |
 | [Rotate Array](questions/0189-rotate-array/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Best Time to Buy and Sell Stock](questions/0121-best-time-to-buy-and-sell-stock/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Best Time to Buy and Sell Stock II](questions/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Prepared | Prepared | Prepared | Prepared |
@@ -117,13 +117,13 @@ Prepared means the solution is in GitHub. Accepted requires a verified LeetCode 
 | [Merge k Sorted Lists](questions/0023-merge-k-sorted-lists/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Maximum Subarray](questions/0053-maximum-subarray/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Maximum Sum Circular Subarray](questions/0918-maximum-sum-circular-subarray/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Search Insert Position](questions/0035-search-insert-position/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Search a 2D Matrix](questions/0074-search-a-2d-matrix/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Search Insert Position](questions/0035-search-insert-position/README.md) | [Accepted](https://leetcode.com/problems/search-insert-position/submissions/2223455930/) | [Accepted](https://leetcode.com/problems/search-insert-position/submissions/2223455680/) | [Accepted](https://leetcode.com/problems/search-insert-position/submissions/2223456242/) | [Accepted](https://leetcode.com/problems/search-insert-position/submissions/2223456489/) |
+| [Search a 2D Matrix](questions/0074-search-a-2d-matrix/README.md) | [Accepted](https://leetcode.com/problems/search-a-2d-matrix/submissions/2223484674/) | [Accepted](https://leetcode.com/problems/search-a-2d-matrix/submissions/2223484372/) | [Accepted](https://leetcode.com/problems/search-a-2d-matrix/submissions/2223485213/) | [Accepted](https://leetcode.com/problems/search-a-2d-matrix/submissions/2223485562/) |
 | [Find Peak Element](questions/0162-find-peak-element/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Search in Rotated Sorted Array](questions/0033-search-in-rotated-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Find First and Last Position of Element in Sorted Array](questions/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Find Minimum in Rotated Sorted Array](questions/0153-find-minimum-in-rotated-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Median of Two Sorted Arrays](questions/0004-median-of-two-sorted-arrays/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Search in Rotated Sorted Array](questions/0033-search-in-rotated-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2223468570/) | [Accepted](https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2223465236/) | [Accepted](https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2223470201/) | [Accepted](https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2223471011/) |
+| [Find First and Last Position of Element in Sorted Array](questions/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2223459863/) | [Accepted](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2223459564/) | [Accepted](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2223460109/) | [Accepted](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2223460373/) |
+| [Find Minimum in Rotated Sorted Array](questions/0153-find-minimum-in-rotated-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2223475405/) | [Accepted](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2223472846/) | [Accepted](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2223476127/) | [Accepted](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/2223476436/) |
+| [Median of Two Sorted Arrays](questions/0004-median-of-two-sorted-arrays/README.md) | [Accepted](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2223495928/) | [Accepted](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2223495727/) | [Accepted](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2223496179/) | [Accepted](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2223496398/) |
 | [Kth Largest Element in an Array](questions/0215-kth-largest-element-in-an-array/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [IPO](questions/0502-ipo/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Find K Pairs with Smallest Sums](questions/0373-find-k-pairs-with-smallest-sums/README.md) | Prepared | Prepared | Prepared | Prepared |
@@ -137,14 +137,14 @@ Prepared means the solution is in GitHub. Accepted requires a verified LeetCode 
 | [Palindrome Number](questions/0009-palindrome-number/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Plus One](questions/0066-plus-one/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Factorial Trailing Zeroes](questions/0172-factorial-trailing-zeroes/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Sqrt(x)](questions/0069-sqrtx/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Sqrt(x)](questions/0069-sqrtx/README.md) | [Accepted](https://leetcode.com/problems/sqrtx/submissions/2223487294/) | [Accepted](https://leetcode.com/problems/sqrtx/submissions/2223487058/) | [Accepted](https://leetcode.com/problems/sqrtx/submissions/2223487541/) | [Accepted](https://leetcode.com/problems/sqrtx/submissions/2223487784/) |
 | [Pow(x, n)](questions/0050-powx-n/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Max Points on a Line](questions/0149-max-points-on-a-line/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Climbing Stairs](questions/0070-climbing-stairs/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [House Robber](questions/0198-house-robber/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Word Break](questions/0139-word-break/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Coin Change](questions/0322-coin-change/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Longest Increasing Subsequence](questions/0300-longest-increasing-subsequence/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Longest Increasing Subsequence](questions/0300-longest-increasing-subsequence/README.md) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504081/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223503681/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504493/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504920/) |
 | [Triangle](questions/0120-triangle/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Minimum Path Sum](questions/0064-minimum-path-sum/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Unique Paths II](questions/0063-unique-paths-ii/README.md) | Prepared | Prepared | Prepared | Prepared |
