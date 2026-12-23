@@ -1,0 +1,53 @@
+# Interleaving String — cpp
+
+C++ uses braces for blocks. Types such as int and vector describe the kind of value stored.
+
+## Start with the problem
+
+Check whether two strings interleave to form a third.
+
+## Follow the approach
+
+Track which prefixes of the first two strings can form each target prefix.
+
+## Read the code line by line
+
+Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
+
+| Line | What it does |
+|---:|---|
+| 1 | A comment for the reader. The program does not execute it. |
+| 2 | A comment for the reader. The program does not execute it. |
+| 3 | Makes names from a library or namespace available to the solution. |
+| 5 | Defines a type that groups related data and operations. |
+| 6 | Sets the visibility of the members that follow. |
+| 7 | Declares a method and its inputs. The statements inside its braces implement the operation. |
+| 8 | Stores or updates a value with `int m = s1.size(), n = s2.size()`. The expression on the right is evaluated before assignment. |
+| 9 | Checks `(m + n != s3.size()) `. The following branch runs only when this test is true. |
+| 10 | Ends this function and gives back `false`. |
+| 11 | Marks the boundary of a code block. |
+| 12 | Evaluates or continues `bool f[n + 1];`. Read it together with the surrounding lines to see how the result is used. |
+| 13 | Evaluates or continues `memset(f, false, sizeof(f));`. Read it together with the surrounding lines to see how the result is used. |
+| 14 | Stores or updates a value with `f[0] = true`. The expression on the right is evaluated before assignment. |
+| 15 | Repeats the enclosed steps using `(int i = 0; i <= m; ++i) `. Each iteration updates the loop variables. |
+| 16 | Repeats the enclosed steps using `(int j = 0; j <= n; ++j) `. Each iteration updates the loop variables. |
+| 17 | Stores or updates a value with `int k = i + j - 1`. The expression on the right is evaluated before assignment. |
+| 18 | Checks `(i) `. The following branch runs only when this test is true. |
+| 19 | Stores or updates a value with `f[j] &= s1[i - 1] == s3[k]`. The expression on the right is evaluated before assignment. |
+| 20 | Marks the boundary of a code block. |
+| 21 | Checks `(j) `. The following branch runs only when this test is true. |
+| 22 | Stores or updates a value with `f[j] \\|= (s2[j - 1] == s3[k] && f[j - 1])`. The expression on the right is evaluated before assignment. |
+| 23 | Marks the boundary of a code block. |
+| 24 | Marks the boundary of a code block. |
+| 25 | Marks the boundary of a code block. |
+| 26 | Ends this function and gives back `f[n]`. |
+| 27 | Marks the boundary of a code block. |
+| 28 | Marks the boundary of a code block. |
+
+## Practice a trace
+
+Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
+
+## Attribution
+
+Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0097.Interleaving%20String/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
