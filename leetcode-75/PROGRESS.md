@@ -54,5 +54,11 @@
 | 2336 Smallest Number in Infinite Set | Accepted | Accepted | Accepted | Accepted |
 | 2542 Maximum Subsequence Score | Accepted | Accepted | Accepted | Accepted |
 | 2462 Total Cost to Hire K Workers | Accepted | Accepted | Accepted | Accepted |
+| 374 Guess Number Higher or Lower | Prepared | Prepared | Prepared | Prepared |
+| 2300 Successful Pairs of Spells and Potions | Prepared | Prepared | Prepared | Prepared |
+| 162 Find Peak Element | Prepared | Prepared | Prepared | Prepared |
+| 875 Koko Eating Bananas | Prepared | Prepared | Prepared | Prepared |
+| 17 Letter Combinations of a Phone Number | Prepared | Prepared | Prepared | Prepared |
+| 216 Combination Sum III | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
