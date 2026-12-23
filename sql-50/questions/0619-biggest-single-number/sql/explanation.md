@@ -17,15 +17,13 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | Line | What it does |
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT CASE`. |
-| 4 | Stores or updates a value with `WHEN COUNT(1) = 1 THEN num`. The expression on the right is evaluated before assignment. |
-| 5 | Provides the fallback value using `ELSE NULL`. |
-| 6 | Closes a conditional expression using `END AS num`. |
-| 7 | Names the input table or derived result using `FROM MyNumbers`. |
-| 8 | Puts rows with the same key into groups using `GROUP BY num`. |
-| 9 | Sorts the result rows using `ORDER BY 1 DESC`. |
-| 10 | Restricts the number of returned rows using `LIMIT 1;`. |
+| 2 | Chooses the columns or expressions to return using `SELECT MAX(num) AS num`. |
+| 3 | Names the input table or derived result using `FROM (`. |
+| 4 | Chooses the columns or expressions to return using `SELECT num`. |
+| 5 | Names the input table or derived result using `FROM MyNumbers`. |
+| 6 | Puts rows with the same key into groups using `GROUP BY num`. |
+| 7 | Stores or updates a value with `HAVING COUNT(*) = 1`. The expression on the right is evaluated before assignment. |
+| 8 | Evaluates or continues `) AS singles;`. Read it together with the surrounding lines to see how the result is used. |
 
 ## Practice a trace
 
