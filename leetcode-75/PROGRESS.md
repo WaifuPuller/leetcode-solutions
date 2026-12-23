@@ -44,11 +44,11 @@
 | 1161 Maximum Level Sum of a Binary Tree | Accepted | Accepted | Accepted | Accepted |
 | 700 Search in a Binary Search Tree | Accepted | Accepted | Accepted | Accepted |
 | 450 Delete Node in a BST | Accepted | Accepted | Accepted | Accepted |
-| 841 Keys and Rooms | Prepared | Prepared | Prepared | Prepared |
-| 547 Number of Provinces | Prepared | Prepared | Prepared | Prepared |
-| 1466 Reorder Routes to Make All Paths Lead to the City Zero | Prepared | Prepared | Prepared | Prepared |
-| 399 Evaluate Division | Prepared | Prepared | Prepared | Prepared |
-| 1926 Nearest Exit from Entrance in Maze | Prepared | Prepared | Prepared | Prepared |
-| 994 Rotting Oranges | Prepared | Prepared | Prepared | Prepared |
+| 841 Keys and Rooms | Accepted | Accepted | Accepted | Accepted |
+| 547 Number of Provinces | Accepted | Accepted | Accepted | Accepted |
+| 1466 Reorder Routes to Make All Paths Lead to the City Zero | Accepted | Accepted | Accepted | Accepted |
+| 399 Evaluate Division | Accepted | Accepted | Accepted | Accepted |
+| 1926 Nearest Exit from Entrance in Maze | Accepted | Accepted | Accepted | Accepted |
+| 994 Rotting Oranges | Accepted | Accepted | Accepted | Accepted |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
