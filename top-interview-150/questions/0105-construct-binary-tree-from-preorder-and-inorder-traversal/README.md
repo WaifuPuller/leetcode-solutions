@@ -2,53 +2,29 @@
 
 [Open on LeetCode](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 
-## What are we trying to do?
+## Understand the input
 
-Build a tree from preorder and inorder traversals.
+A binary tree has a root and up to two children per node. Preorder visits a node before its left and right children. Inorder visits the left child, the node, then the right child. The values are unique, so the two lists determine one tree.
 
-## The idea
+## Build the tree
 
-Use the preorder root to split the inorder sequence into left and right subtrees.
+Create the root from the first preorder value. Keep a stack of nodes whose right children may still need to be attached. The cursor `j` points to the next value in inorder.
 
-## Work through an example
+For each next preorder value, compare the stack top with `inorder[j]`. If they differ, the new node is the top node's left child. If they match, pop finished nodes and advance the cursor until the next value differs. The new node is the right child of the last node popped. Push the new node and repeat.
 
-### Example input
+## Trace an example
 
-```text
-preorder = [3,9,20,15,7], inorder = [9,3,15,20,7]
-```
+For preorder [3, 9, 20, 15, 7] and inorder [9, 3, 15, 20, 7], start with root 3. Since 3 differs from 9, attach 9 on the left. Pop 9 and 3, then attach 20 on the right of 3. Attach 15 on the left of 20. Pop 15 and 20, then attach 7 on the right of 20.
 
-### Expected output
+## Cost
 
-```text
-[3,9,20,null,null,15,7]
-```
-
-Read the input first. Identify what the answer represents, then apply the steps in **The idea** in order. After each step, note the values that changed. Compare the final result with the expected output.
-
-## Why this approach helps
-
-The key observation is the rule in **The idea**. Each step uses information already established by earlier steps. Check that the rule still holds after the step, then check the smallest allowed input and any repeated values.
-
-## Complexity
-
-Time: $O(n)$.
-
-Extra space: $O(n)$.
-
-Read the loops and recursive calls in the solution to see which inputs determine these costs.
+Each node enters and leaves the stack at most once. Time is O(n), and extra stack space is O(h), where h is the tree height.
 
 ## Solutions
 
-- [python](python/explanation.md) · [code](python/solution.py)
-- [python3](python3/explanation.md) · [code](python3/solution.py)
-- [java](java/explanation.md) · [code](java/Solution.java)
-- [cpp](cpp/explanation.md) · [code](cpp/solution.cpp)
+- [Python](python/explanation.md)
+- [Python 3](python3/explanation.md)
+- [Java](java/explanation.md)
+- [C++](cpp/explanation.md)
 
-## Verification
-
-Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) for observed LeetCode verdicts.
-
-## Attribution
-
-Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0105.Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+See the [progress tracker](../../PROGRESS.md) for accepted submissions. The iterative implementation was written for this guide.

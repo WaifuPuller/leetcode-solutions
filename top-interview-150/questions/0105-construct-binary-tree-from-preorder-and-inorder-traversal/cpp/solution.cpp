@@ -1,46 +1,29 @@
-// Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+// Build the tree with a stack and an inorder cursor.
 #include <bits/stdc++.h>
 using namespace std;
-
-/**
- * struct TreeNode {
- *	int val;
- *	struct TreeNode *left;
- *	struct TreeNode *right;
- *	TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- * };
- */
 class Solution {
 public:
-    vector<TreeNode*> getBinaryTrees(vector<int>& preOrder, vector<int>& inOrder) {
-        int n = inOrder.size();
-        unordered_map<int, vector<int>> d;
-        for (int i = 0; i < n; ++i) {
-            d[inOrder[i]].push_back(i);
-        }
-        function<vector<TreeNode*>(int, int, int)> dfs = [&](int i, int j, int n) -> vector<TreeNode*> {
-            vector<TreeNode*> ans;
-            if (n <= 0) {
-                ans.push_back(nullptr);
-                return ans;
-            }
-            int v = preOrder[i];
-            for (int k : d[v]) {
-                if (k >= j && k < j + n) {
-                    auto lefts = dfs(i + 1, j, k - j);
-                    auto rights = dfs(i + 1 + k - j, k + 1, n - 1 - (k - j));
-                    for (TreeNode* l : lefts) {
-                        for (TreeNode* r : rights) {
-                            TreeNode* node = new TreeNode(v);
-                            node->left = l;
-                            node->right = r;
-                            ans.push_back(node);
-                        }
-                    }
+    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
+        if (preorder.empty()) return nullptr;
+        TreeNode* root = new TreeNode(preorder[0]);
+        stack<TreeNode*> nodes;
+        nodes.push(root);
+        int j = 0;
+        for (int i = 1; i < preorder.size(); ++i) {
+            TreeNode* node = new TreeNode(preorder[i]);
+            if (nodes.top()->val != inorder[j]) {
+                nodes.top()->left = node;
+            } else {
+                TreeNode* parent = nullptr;
+                while (!nodes.empty() && nodes.top()->val == inorder[j]) {
+                    parent = nodes.top();
+                    nodes.pop();
+                    ++j;
                 }
+                parent->right = node;
             }
-            return ans;
-        };
-        return dfs(0, 0, n);
+            nodes.push(node);
+        }
+        return root;
     }
 };
