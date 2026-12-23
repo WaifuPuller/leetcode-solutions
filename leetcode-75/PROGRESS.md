@@ -26,5 +26,11 @@
 | 1657 Determine if Two Strings Are Close | Accepted | Accepted | Accepted | Accepted |
 | 2352 Equal Row and Column Pairs | Accepted | Accepted | Accepted | Accepted |
 | 2390 Removing Stars From a String | Accepted | Accepted | Accepted | Accepted |
+| 735 Asteroid Collision | Prepared | Prepared | Prepared | Prepared |
+| 394 Decode String | Prepared | Prepared | Prepared | Prepared |
+| 933 Number of Recent Calls | Prepared | Prepared | Prepared | Prepared |
+| 649 Dota2 Senate | Prepared | Prepared | Prepared | Prepared |
+| 2095 Delete the Middle Node of a Linked List | Prepared | Prepared | Prepared | Prepared |
+| 328 Odd Even Linked List | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
