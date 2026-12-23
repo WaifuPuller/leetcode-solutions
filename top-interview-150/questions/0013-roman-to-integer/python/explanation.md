@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,20 +29,18 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 19 | Defines the function `romanToInt` and names the values it receives. |
-| 20 | Stores or updates a value with `values = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}`. The expression on the right is evaluated before assignment. |
-| 21 | Stores or updates a value with `total = 0`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `i in range(len(s))`. Each iteration updates the loop variables. |
-| 23 | Stores or updates a value with `value = values[s[i]]`. The expression on the right is evaluated before assignment. |
-| 24 | Checks `i + 1 < len(s) and value < values[s[i + 1]]`. The following branch runs only when this test is true. |
-| 25 | Updates a value in place using `total -= value`. |
-| 26 | Runs the alternative branch when the preceding condition was false. |
-| 27 | Updates a value in place using `total += value`. |
-| 28 | Ends this function and gives back `total`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 17 | Defines the function `romanToInt` and names the values it receives. |
+| 18 | Stores or updates a value with `values = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}`. The expression on the right is evaluated before assignment. |
+| 19 | Stores or updates a value with `total = 0`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `i in range(len(s))`. Each iteration updates the loop variables. |
+| 21 | Stores or updates a value with `value = values[s[i]]`. The expression on the right is evaluated before assignment. |
+| 22 | Checks `i + 1 < len(s) and value < values[s[i + 1]]`. The following branch runs only when this test is true. |
+| 23 | Updates a value in place using `total -= value`. |
+| 24 | Runs the alternative branch when the preceding condition was false. |
+| 25 | Updates a value in place using `total += value`. |
+| 26 | Ends this function and gives back `total`. |
 
 ## Practice a trace
 

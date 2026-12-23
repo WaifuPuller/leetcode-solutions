@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,36 +29,34 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `fullJustify` and names the values it receives. |
-| 21 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `i, n = (0, len(words))`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps while `i < n` remains true. |
-| 24 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
-| 25 | Stores or updates a value with `cnt = len(words[i])`. The expression on the right is evaluated before assignment. |
-| 26 | Evaluates or continues `t.append(words[i])`. Read it together with the surrounding lines to see how the result is used. |
-| 27 | Updates a value in place using `i += 1`. |
-| 28 | Repeats the enclosed steps while `i < n and cnt + 1 + len(words[i]) <= maxWidth` remains true. |
-| 29 | Updates a value in place using `cnt += 1 + len(words[i])`. |
-| 30 | Evaluates or continues `t.append(words[i])`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Updates a value in place using `i += 1`. |
-| 32 | Checks `i == n or len(t) == 1`. The following branch runs only when this test is true. |
-| 33 | Stores or updates a value with `left = ' '.join(t)`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `right = ' ' * (maxWidth - len(left))`. The expression on the right is evaluated before assignment. |
-| 35 | Evaluates or continues `ans.append(left + right)`. Read it together with the surrounding lines to see how the result is used. |
-| 36 | Skips to the next loop iteration. |
-| 37 | Stores or updates a value with `space_width = maxWidth - (cnt - len(t) + 1)`. The expression on the right is evaluated before assignment. |
-| 38 | Stores or updates a value with `w, m = divmod(space_width, len(t) - 1)`. The expression on the right is evaluated before assignment. |
-| 39 | Stores or updates a value with `row = []`. The expression on the right is evaluated before assignment. |
-| 40 | Repeats the enclosed steps using `j, s in enumerate(t[:-1])`. Each iteration updates the loop variables. |
-| 41 | Evaluates or continues `row.append(s)`. Read it together with the surrounding lines to see how the result is used. |
-| 42 | Evaluates or continues `row.append(' ' * (w + (1 if j < m else 0)))`. Read it together with the surrounding lines to see how the result is used. |
-| 43 | Evaluates or continues `row.append(t[-1])`. Read it together with the surrounding lines to see how the result is used. |
-| 44 | Evaluates or continues `ans.append(''.join(row))`. Read it together with the surrounding lines to see how the result is used. |
-| 45 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `fullJustify` and names the values it receives. |
+| 19 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `i, n = (0, len(words))`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps while `i < n` remains true. |
+| 22 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
+| 23 | Stores or updates a value with `cnt = len(words[i])`. The expression on the right is evaluated before assignment. |
+| 24 | Evaluates or continues `t.append(words[i])`. Read it together with the surrounding lines to see how the result is used. |
+| 25 | Updates a value in place using `i += 1`. |
+| 26 | Repeats the enclosed steps while `i < n and cnt + 1 + len(words[i]) <= maxWidth` remains true. |
+| 27 | Updates a value in place using `cnt += 1 + len(words[i])`. |
+| 28 | Evaluates or continues `t.append(words[i])`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Updates a value in place using `i += 1`. |
+| 30 | Checks `i == n or len(t) == 1`. The following branch runs only when this test is true. |
+| 31 | Stores or updates a value with `left = ' '.join(t)`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `right = ' ' * (maxWidth - len(left))`. The expression on the right is evaluated before assignment. |
+| 33 | Evaluates or continues `ans.append(left + right)`. Read it together with the surrounding lines to see how the result is used. |
+| 34 | Skips to the next loop iteration. |
+| 35 | Stores or updates a value with `space_width = maxWidth - (cnt - len(t) + 1)`. The expression on the right is evaluated before assignment. |
+| 36 | Stores or updates a value with `w, m = divmod(space_width, len(t) - 1)`. The expression on the right is evaluated before assignment. |
+| 37 | Stores or updates a value with `row = []`. The expression on the right is evaluated before assignment. |
+| 38 | Repeats the enclosed steps using `j, s in enumerate(t[:-1])`. Each iteration updates the loop variables. |
+| 39 | Evaluates or continues `row.append(s)`. Read it together with the surrounding lines to see how the result is used. |
+| 40 | Evaluates or continues `row.append(' ' * (w + (1 if j < m else 0)))`. Read it together with the surrounding lines to see how the result is used. |
+| 41 | Evaluates or continues `row.append(t[-1])`. Read it together with the surrounding lines to see how the result is used. |
+| 42 | Evaluates or continues `ans.append(''.join(row))`. Read it together with the surrounding lines to see how the result is used. |
+| 43 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

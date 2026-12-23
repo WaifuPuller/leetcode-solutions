@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,34 +29,32 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `threeSum` and names the values it receives. |
-| 21 | Evaluates or continues `nums.sort()`. Read it together with the surrounding lines to see how the result is used. |
-| 22 | Stores or updates a value with `n = len(nums)`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `i in range(n - 2)`. Each iteration updates the loop variables. |
-| 25 | Checks `nums[i] > 0`. The following branch runs only when this test is true. |
-| 26 | Stops the nearest loop. |
-| 27 | Checks `i and nums[i] == nums[i - 1]`. The following branch runs only when this test is true. |
-| 28 | Skips to the next loop iteration. |
-| 29 | Stores or updates a value with `j, k = (i + 1, n - 1)`. The expression on the right is evaluated before assignment. |
-| 30 | Repeats the enclosed steps while `j < k` remains true. |
-| 31 | Stores or updates a value with `x = nums[i] + nums[j] + nums[k]`. The expression on the right is evaluated before assignment. |
-| 32 | Checks `x < 0`. The following branch runs only when this test is true. |
-| 33 | Updates a value in place using `j += 1`. |
-| 34 | Checks `x > 0`. The following branch runs only when this test is true. |
-| 35 | Updates a value in place using `k -= 1`. |
-| 36 | Runs the alternative branch when the preceding condition was false. |
-| 37 | Evaluates or continues `ans.append([nums[i], nums[j], nums[k]])`. Read it together with the surrounding lines to see how the result is used. |
-| 38 | Stores or updates a value with `j, k = (j + 1, k - 1)`. The expression on the right is evaluated before assignment. |
-| 39 | Repeats the enclosed steps while `j < k and nums[j] == nums[j - 1]` remains true. |
-| 40 | Updates a value in place using `j += 1`. |
-| 41 | Repeats the enclosed steps while `j < k and nums[k] == nums[k + 1]` remains true. |
-| 42 | Updates a value in place using `k -= 1`. |
-| 43 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `threeSum` and names the values it receives. |
+| 19 | Evaluates or continues `nums.sort()`. Read it together with the surrounding lines to see how the result is used. |
+| 20 | Stores or updates a value with `n = len(nums)`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `i in range(n - 2)`. Each iteration updates the loop variables. |
+| 23 | Checks `nums[i] > 0`. The following branch runs only when this test is true. |
+| 24 | Stops the nearest loop. |
+| 25 | Checks `i and nums[i] == nums[i - 1]`. The following branch runs only when this test is true. |
+| 26 | Skips to the next loop iteration. |
+| 27 | Stores or updates a value with `j, k = (i + 1, n - 1)`. The expression on the right is evaluated before assignment. |
+| 28 | Repeats the enclosed steps while `j < k` remains true. |
+| 29 | Stores or updates a value with `x = nums[i] + nums[j] + nums[k]`. The expression on the right is evaluated before assignment. |
+| 30 | Checks `x < 0`. The following branch runs only when this test is true. |
+| 31 | Updates a value in place using `j += 1`. |
+| 32 | Checks `x > 0`. The following branch runs only when this test is true. |
+| 33 | Updates a value in place using `k -= 1`. |
+| 34 | Runs the alternative branch when the preceding condition was false. |
+| 35 | Evaluates or continues `ans.append([nums[i], nums[j], nums[k]])`. Read it together with the surrounding lines to see how the result is used. |
+| 36 | Stores or updates a value with `j, k = (j + 1, k - 1)`. The expression on the right is evaluated before assignment. |
+| 37 | Repeats the enclosed steps while `j < k and nums[j] == nums[j - 1]` remains true. |
+| 38 | Updates a value in place using `j += 1`. |
+| 39 | Repeats the enclosed steps while `j < k and nums[k] == nums[k + 1]` remains true. |
+| 40 | Updates a value in place using `k -= 1`. |
+| 41 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

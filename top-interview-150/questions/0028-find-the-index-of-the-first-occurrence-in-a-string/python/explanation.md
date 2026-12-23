@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,29 +29,27 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `strStr` and names the values it receives. |
-| 21 | Stores or updates a value with `n, m = (len(haystack), len(needle))`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `nxt = [0] * m`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `j = 0`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
-| 25 | Repeats the enclosed steps while `j and needle[i] != needle[j]` remains true. |
-| 26 | Stores or updates a value with `j = nxt[j - 1]`. The expression on the right is evaluated before assignment. |
-| 27 | Checks `needle[i] == needle[j]`. The following branch runs only when this test is true. |
-| 28 | Updates a value in place using `j += 1`. |
-| 29 | Stores or updates a value with `nxt[i] = j`. The expression on the right is evaluated before assignment. |
-| 30 | Stores or updates a value with `j = 0`. The expression on the right is evaluated before assignment. |
-| 31 | Repeats the enclosed steps using `i, ch in enumerate(haystack)`. Each iteration updates the loop variables. |
-| 32 | Repeats the enclosed steps while `j and ch != needle[j]` remains true. |
-| 33 | Stores or updates a value with `j = nxt[j - 1]`. The expression on the right is evaluated before assignment. |
-| 34 | Checks `ch == needle[j]`. The following branch runs only when this test is true. |
-| 35 | Updates a value in place using `j += 1`. |
-| 36 | Checks `j == m`. The following branch runs only when this test is true. |
-| 37 | Ends this function and gives back `i - m + 1`. |
-| 38 | Ends this function and gives back `-1`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `strStr` and names the values it receives. |
+| 19 | Stores or updates a value with `n, m = (len(haystack), len(needle))`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `nxt = [0] * m`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `j = 0`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
+| 23 | Repeats the enclosed steps while `j and needle[i] != needle[j]` remains true. |
+| 24 | Stores or updates a value with `j = nxt[j - 1]`. The expression on the right is evaluated before assignment. |
+| 25 | Checks `needle[i] == needle[j]`. The following branch runs only when this test is true. |
+| 26 | Updates a value in place using `j += 1`. |
+| 27 | Stores or updates a value with `nxt[i] = j`. The expression on the right is evaluated before assignment. |
+| 28 | Stores or updates a value with `j = 0`. The expression on the right is evaluated before assignment. |
+| 29 | Repeats the enclosed steps using `i, ch in enumerate(haystack)`. Each iteration updates the loop variables. |
+| 30 | Repeats the enclosed steps while `j and ch != needle[j]` remains true. |
+| 31 | Stores or updates a value with `j = nxt[j - 1]`. The expression on the right is evaluated before assignment. |
+| 32 | Checks `ch == needle[j]`. The following branch runs only when this test is true. |
+| 33 | Updates a value in place using `j += 1`. |
+| 34 | Checks `j == m`. The following branch runs only when this test is true. |
+| 35 | Ends this function and gives back `i - m + 1`. |
+| 36 | Ends this function and gives back `-1`. |
 
 ## Practice a trace
 
