@@ -4,8 +4,8 @@ Prepared means the solution is in GitHub. Accepted requires a verified LeetCode 
 
 | Question | Python | Python 3 | Java | C++ |
 |---|---|---|---|---|
-| [Merge Sorted Array](questions/0088-merge-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
-| [Remove Element](questions/0027-remove-element/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Merge Sorted Array](questions/0088-merge-sorted-array/README.md) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223421995/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223420115/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223422799/) | [Accepted](https://leetcode.com/problems/merge-sorted-array/submissions/2223424072/) |
+| [Remove Element](questions/0027-remove-element/README.md) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426002/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223425553/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426344/) | [Accepted](https://leetcode.com/problems/remove-element/submissions/2223426718/) |
 | [Remove Duplicates from Sorted Array](questions/0026-remove-duplicates-from-sorted-array/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Remove Duplicates from Sorted Array II](questions/0080-remove-duplicates-from-sorted-array-ii/README.md) | Prepared | Prepared | Prepared | Prepared |
 | [Majority Element](questions/0169-majority-element/README.md) | Prepared | Prepared | Prepared | Prepared |
