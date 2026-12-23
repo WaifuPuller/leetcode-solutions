@@ -6,9 +6,9 @@
 | 1071 Greatest Common Divisor of Strings | Accepted | Accepted | Accepted | Accepted |
 | 1431 Kids With the Greatest Number of Candies | Accepted | Accepted | Accepted | Accepted |
 | 605 Can Place Flowers | Accepted | Accepted | Accepted | Accepted |
-| 345 Reverse Vowels of a String | Prepared | Prepared | Prepared | Prepared |
-| 151 Reverse Words in a String | Prepared | Prepared | Prepared | Prepared |
-| 238 Product of Array Except Self | Prepared | Prepared | Prepared | Prepared |
-| 334 Increasing Triplet Subsequence | Prepared | Prepared | Prepared | Prepared |
+| 345 Reverse Vowels of a String | Accepted | Accepted | Accepted | Accepted |
+| 151 Reverse Words in a String | Accepted | Accepted | Accepted | Accepted |
+| 238 Product of Array Except Self | Accepted | Accepted | Accepted | Accepted |
+| 334 Increasing Triplet Subsequence | Accepted | Accepted | Accepted | Accepted |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.

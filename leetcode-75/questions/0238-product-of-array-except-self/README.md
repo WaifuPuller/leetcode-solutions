@@ -28,4 +28,4 @@ Two scans take O(n) time. The output uses O(n) space and the scans use O(1) addi
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
