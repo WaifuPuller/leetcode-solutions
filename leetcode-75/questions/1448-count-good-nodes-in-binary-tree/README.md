@@ -12,7 +12,7 @@ Depth-first search carries information down a tree. Keep the largest value seen 
 
 ## Approach
 
-At each node, compare its value with the path maximum. Count it if good, then visit both children with the updated maximum.
+Keep a stack of nodes and the maximum value on the path to each node. Pop a node, count it if good, and push its children with the updated maximum.
 
 ## Worked example
 
@@ -24,8 +24,8 @@ The carried maximum describes exactly the ancestors of each node. Comparing agai
 
 ## Complexity
 
-O(n) time and O(h) recursion space.
+O(n) time and O(h) stack space for a depth-first traversal of height h.
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

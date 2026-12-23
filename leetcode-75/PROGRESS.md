@@ -32,11 +32,17 @@
 | 649 Dota2 Senate | Accepted | Accepted | Accepted | Accepted |
 | 2095 Delete the Middle Node of a Linked List | Accepted | Accepted | Accepted | Accepted |
 | 328 Odd Even Linked List | Accepted | Accepted | Accepted | Accepted |
-| 206 Reverse Linked List | Prepared | Prepared | Prepared | Prepared |
-| 2130 Maximum Twin Sum of a Linked List | Prepared | Prepared | Prepared | Prepared |
-| 104 Maximum Depth of Binary Tree | Prepared | Prepared | Prepared | Prepared |
-| 872 Leaf-Similar Trees | Prepared | Prepared | Prepared | Prepared |
-| 1448 Count Good Nodes in Binary Tree | Prepared | Prepared | Prepared | Prepared |
-| 437 Path Sum III | Prepared | Prepared | Prepared | Prepared |
+| 206 Reverse Linked List | Accepted | Accepted | Accepted | Accepted |
+| 2130 Maximum Twin Sum of a Linked List | Accepted | Accepted | Accepted | Accepted |
+| 104 Maximum Depth of Binary Tree | Accepted | Accepted | Accepted | Accepted |
+| 872 Leaf-Similar Trees | Accepted | Accepted | Accepted | Accepted |
+| 1448 Count Good Nodes in Binary Tree | Accepted | Accepted | Accepted | Accepted |
+| 437 Path Sum III | Accepted | Accepted | Accepted | Accepted |
+| 1372 Longest ZigZag Path in a Binary Tree | Prepared | Prepared | Prepared | Prepared |
+| 236 Lowest Common Ancestor of a Binary Tree | Prepared | Prepared | Prepared | Prepared |
+| 199 Binary Tree Right Side View | Prepared | Prepared | Prepared | Prepared |
+| 1161 Maximum Level Sum of a Binary Tree | Prepared | Prepared | Prepared | Prepared |
+| 700 Search in a Binary Search Tree | Prepared | Prepared | Prepared | Prepared |
+| 450 Delete Node in a BST | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.

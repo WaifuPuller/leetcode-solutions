@@ -8,13 +8,20 @@ Read the solution from top to bottom. The line numbers below refer to the code f
 |---|---|
 | 1 | Define the class LeetCode calls. |
 | 2 | Define the method and its input parameters. |
-| 3 | Define a helper with the largest ancestor value. |
-| 4 | Stop at an empty node. |
-| 5 | Empty nodes contribute zero. |
-| 6 | Count this node if it meets the condition. |
-| 7 | Update the maximum for descendants. |
-| 8 | Add good nodes from both children. |
-| 9 | Start with no lower bound on the root. |
+| 3 | Handle an empty tree. |
+| 4 | An empty tree has no good nodes. |
+| 5 | Store the root and its path maximum. |
+| 6 | Initialize the count. |
+| 7 | Process pending nodes. |
+| 8 | Read a node and its ancestor maximum. |
+| 9 | Check whether this node is good. |
+| 10 | Count it. |
+| 11 | Update the maximum for its children. |
+| 12 | Check for a left child. |
+| 13 | Save the left child with the path maximum. |
+| 14 | Check for a right child. |
+| 15 | Save the right child with the path maximum. |
+| 16 | Return the count. |
 
 ## Follow the example
 

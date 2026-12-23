@@ -7,17 +7,25 @@ Read the solution from top to bottom. The line numbers below refer to the code f
 | Line | Explanation |
 |---|---|
 | 1 | Define the class LeetCode calls. |
-| 2 | Define a helper carrying the ancestor maximum. |
-| 3 | Stop at an empty node. |
-| 4 | Count this node if good. |
-| 5 | Update the path maximum. |
-| 6 | Add counts from both children. |
-| 7 | Close the current block or class. |
-| 8 | Make the method accessible. |
-| 9 | Define the method and its input parameters. |
-| 10 | Start at the root with the smallest integer. |
-| 11 | Close the current block or class. |
-| 12 | Close the current block or class. |
+| 2 | Make the method accessible. |
+| 3 | Define the method and its input parameters. |
+| 4 | Handle an empty tree. |
+| 5 | Store pending nodes and path maxima. |
+| 6 | Push the root with its value. |
+| 7 | Initialize the count. |
+| 8 | Process pending nodes. |
+| 9 | Read the next entry. |
+| 10 | Remove it from the stack. |
+| 11 | Extract the node. |
+| 12 | Extract its path maximum. |
+| 13 | Count the node if good. |
+| 14 | Update the maximum for its children. |
+| 15 | Push the left child if present. |
+| 16 | Push the right child if present. |
+| 17 | Close the current block or class. |
+| 18 | Return the count. |
+| 19 | Close the current block or class. |
+| 20 | Close the current block or class. |
 
 ## Follow the example
 

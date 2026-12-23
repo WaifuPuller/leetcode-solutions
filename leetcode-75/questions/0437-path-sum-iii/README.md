@@ -28,4 +28,4 @@ Expected O(n) time and O(h) active prefix and recursion space, with up to O(n) m
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
