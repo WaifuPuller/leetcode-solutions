@@ -28,4 +28,4 @@ For d digits, at most 4^d strings are produced. Time is O(d × 4^d) including co
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
