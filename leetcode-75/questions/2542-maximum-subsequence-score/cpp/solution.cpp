@@ -17,4 +17,4 @@ public:  // Make the following members accessible.
         }  // Close the current block or class.
         return best;  // Return the largest score.
     }  // Close the current block or class.
-}  // Close the current block or class.
+};  // Close the current block or class.

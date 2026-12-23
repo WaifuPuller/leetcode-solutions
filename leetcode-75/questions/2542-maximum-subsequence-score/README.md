@@ -28,4 +28,4 @@ O(n log n + n log k) time and O(n + k) space for sorted pairs and the heap.
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

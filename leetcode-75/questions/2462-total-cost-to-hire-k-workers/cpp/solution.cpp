@@ -23,4 +23,4 @@ public:  // Make the following members accessible.
         }  // Close the current block or class.
         return total;  // Return the total cost.
     }  // Close the current block or class.
-}  // Close the current block or class.
+};  // Close the current block or class.

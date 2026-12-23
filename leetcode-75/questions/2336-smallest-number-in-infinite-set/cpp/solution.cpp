@@ -20,4 +20,4 @@ public:  // Make the following members accessible.
             restored.insert(num);  // Record its membership.
         }  // Close the current block or class.
     }  // Close the current block or class.
-}  // Close the current block or class.
+};  // Close the current block or class.

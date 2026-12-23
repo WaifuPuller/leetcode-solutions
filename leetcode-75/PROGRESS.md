@@ -50,9 +50,9 @@
 | 399 Evaluate Division | Accepted | Accepted | Accepted | Accepted |
 | 1926 Nearest Exit from Entrance in Maze | Accepted | Accepted | Accepted | Accepted |
 | 994 Rotting Oranges | Accepted | Accepted | Accepted | Accepted |
-| 215 Kth Largest Element in an Array | Prepared | Prepared | Prepared | Prepared |
-| 2336 Smallest Number in Infinite Set | Prepared | Prepared | Prepared | Prepared |
-| 2542 Maximum Subsequence Score | Prepared | Prepared | Prepared | Prepared |
-| 2462 Total Cost to Hire K Workers | Prepared | Prepared | Prepared | Prepared |
+| 215 Kth Largest Element in an Array | Accepted | Accepted | Accepted | Accepted |
+| 2336 Smallest Number in Infinite Set | Accepted | Accepted | Accepted | Accepted |
+| 2542 Maximum Subsequence Score | Accepted | Accepted | Accepted | Accepted |
+| 2462 Total Cost to Hire K Workers | Accepted | Accepted | Accepted | Accepted |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
