@@ -37,4 +37,4 @@ If the lengths are n and m, the algorithm visits at most max(n, m) positions and
 
 ## Language folders
 
-Each folder contains the method and a line-by-line explanation. C++ and Python 3 were accepted on LeetCode. Python and Java are prepared and await submission verification.
+Each folder contains the method and a line-by-line explanation. All four languages were accepted on LeetCode.
