@@ -5,12 +5,12 @@ using namespace std;
 class Solution {
 public:
     int calculate(string s) {
-        stack<int> stk;
-        int ans = 0, sign = 1;
+        stack<long long> stk;
+        long long ans = 0, sign = 1;
         int n = s.size();
         for (int i = 0; i < n; ++i) {
             if (isdigit(s[i])) {
-                int x = 0;
+                long long x = 0;
                 int j = i;
                 while (j < n && isdigit(s[j])) {
                     x = x * 10 + (s[j] - '0');

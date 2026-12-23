@@ -22,7 +22,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 5 | Defines a type that groups related data and operations. |
 | 6 | Sets the visibility of the members that follow. |
 | 7 | Declares a method and its inputs. The statements inside its braces implement the operation. |
-| 8 | Evaluates or continues `stack<int> stk;`. Read it together with the surrounding lines to see how the result is used. |
+| 8 | Evaluates or continues `stack<long long> stk;`. Read it together with the surrounding lines to see how the result is used. |
 | 9 | Stores or updates a value with `int ans = 0, sign = 1`. The expression on the right is evaluated before assignment. |
 | 10 | Stores or updates a value with `int n = s.size()`. The expression on the right is evaluated before assignment. |
 | 11 | Repeats the enclosed steps using `(int i = 0; i < n; ++i) `. Each iteration updates the loop variables. |
@@ -62,3 +62,7 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0224.Basic%20Calculator/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Why use a wider integer?
+
+The final answer fits in an int, but intermediate sums can exceed its range. The stack, running sum and parsed numbers use long long to keep those intermediate values safe.
