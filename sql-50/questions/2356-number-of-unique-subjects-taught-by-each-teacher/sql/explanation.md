@@ -1,31 +1,21 @@
-# Number of Unique Subjects Taught by Each Teacher — sql
+# Number of Unique Subjects Taught by Each Teacher — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Count distinct subjects per teacher. Group by teacher and count distinct subject IDs.
 
-Count distinct subjects per teacher.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Group by teacher and count distinct subject IDs.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT teacher_id, COUNT(DISTINCT subject_id) AS cnt`. |
-| 4 | Names the input table or derived result using `FROM Teacher`. |
-| 5 | Puts rows with the same key into groups using `GROUP BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Reads rows from the named table or intermediate result. |
+| 5 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/2300-2399/2356.Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

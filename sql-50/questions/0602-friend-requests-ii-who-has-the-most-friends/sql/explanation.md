@@ -1,39 +1,29 @@
-# Friend Requests II Who Has the Most Friends — sql
+# Friend Requests II Who Has the Most Friends — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find the user with the most friends. Combine both directions of each accepted friendship, count and sort.
 
-Find the user with the most friends.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Combine both directions of each accepted friendship, count and sort.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Names a temporary result for this statement using `WITH`. |
-| 4 | Evaluates or continues `T AS (`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Chooses the columns or expressions to return using `SELECT requester_id, accepter_id FROM RequestAccepted`. |
-| 6 | Combines the results of two queries using `UNION ALL`. |
-| 7 | Chooses the columns or expressions to return using `SELECT accepter_id, requester_id FROM RequestAccepted`. |
-| 8 | Evaluates or continues `)`. Read it together with the surrounding lines to see how the result is used. |
-| 9 | Chooses the columns or expressions to return using `SELECT requester_id AS id, COUNT(1) AS num`. |
-| 10 | Names the input table or derived result using `FROM T`. |
-| 11 | Puts rows with the same key into groups using `GROUP BY 1`. |
-| 12 | Sorts the result rows using `ORDER BY 2 DESC`. |
-| 13 | Restricts the number of returned rows using `LIMIT 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Starts a common table expression, a temporary named result used by the rest of this query. |
+| 4 | Names the following subquery so later lines can refer to its rows. |
+| 5 | Chooses the columns or calculated values returned by this query or subquery. |
+| 6 | Combines results while keeping duplicates. |
+| 7 | Chooses the columns or calculated values returned by this query or subquery. |
+| 8 | Closes the preceding subquery or expression. |
+| 9 | Chooses the columns or calculated values returned by this query or subquery. |
+| 10 | Reads rows from the named table or intermediate result. |
+| 11 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
+| 12 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 13 | Restricts how many rows are returned. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0602.Friend%20Requests%20II%20Who%20Has%20the%20Most%20Friends/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

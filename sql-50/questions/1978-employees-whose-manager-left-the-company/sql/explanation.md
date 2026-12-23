@@ -1,32 +1,22 @@
-# Employees Whose Manager Left the Company — sql
+# Employees Whose Manager Left the Company — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find employees whose manager left and whose salary is below the limit. Left-join managers and filter missing managers and low salaries.
 
-Find employees whose manager left and whose salary is below the limit.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Left-join managers and filter missing managers and low salaries.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT employee_id`. |
-| 4 | Names the input table or derived result using `FROM Employees`. |
-| 5 | Filters rows before grouping using `WHERE salary < 30000 AND manager_id NOT IN (SELECT employee_id FROM Employees)`. |
-| 6 | Sorts the result rows using `ORDER BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Reads rows from the named table or intermediate result. |
+| 5 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 6 | Sorts the rows or defines their order inside a window. DESC means descending order. |
 
-## Practice a trace
+## Check your understanding
 
-Use a sample from the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1900-1999/1978.Employees%20Whose%20Manager%20Left%20the%20Company/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

@@ -1,35 +1,25 @@
-# Average Selling Price — sql
+# Average Selling Price — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find average selling price per product. Match sales to the applicable price date range and divide total revenue by units sold.
 
-Find average selling price per product.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Match sales to the applicable price date range and divide total revenue by units sold.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT`. |
-| 4 | Evaluates or continues `p.product_id,`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Evaluates or continues `IFNULL(ROUND(SUM(price * units) / SUM(units), 2), 0) AS average_price`. Read it together with the surrounding lines to see how the result is used. |
-| 6 | Names the input table or derived result using `FROM Prices AS p`. |
-| 7 | Keeps left-side rows even when there is no matching right-side row using `LEFT JOIN UnitsSold AS u`. |
-| 8 | Stores or updates a value with `ON p.product_id = u.product_id AND purchase_date BETWEEN start_date AND end_date`. The expression on the right is evaluated before assignment. |
-| 9 | Puts rows with the same key into groups using `GROUP BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Adds the relevant numeric values. With OVER, it calculates a value for each row. |
+| 6 | Reads rows from the named table or intermediate result. |
+| 7 | Keeps every row from the left table and adds matching rows from the right. Unmatched right-side values become NULL. |
+| 8 | States the condition that makes two rows a match in the join. |
+| 9 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1200-1299/1251.Average%20Selling%20Price/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

@@ -1,37 +1,27 @@
-# Monthly Transactions I — sql
+# Monthly Transactions I — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Summarize approved and total transactions by month and country. Group by formatted month and country and use conditional counts and sums.
 
-Summarize approved and total transactions by month and country.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Group by formatted month and country and use conditional counts and sums.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT`. |
-| 4 | Evaluates or continues `DATE_FORMAT(trans_date, '%Y-%m') AS month,`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Evaluates or continues `country,`. Read it together with the surrounding lines to see how the result is used. |
-| 6 | Evaluates or continues `COUNT(1) AS trans_count,`. Read it together with the surrounding lines to see how the result is used. |
-| 7 | Stores or updates a value with `SUM(state = 'approved') AS approved_count,`. The expression on the right is evaluated before assignment. |
-| 8 | Evaluates or continues `SUM(amount) AS trans_total_amount,`. Read it together with the surrounding lines to see how the result is used. |
-| 9 | Stores or updates a value with `SUM(IF(state = 'approved', amount, 0)) AS approved_total_amount`. The expression on the right is evaluated before assignment. |
-| 10 | Names the input table or derived result using `FROM Transactions`. |
-| 11 | Puts rows with the same key into groups using `GROUP BY 1, 2;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 6 | Counts rows or non-NULL values. DISTINCT counts each different value once. |
+| 7 | Adds the relevant numeric values. With OVER, it calculates a value for each row. |
+| 8 | Adds the relevant numeric values. With OVER, it calculates a value for each row. |
+| 9 | Adds the relevant numeric values. With OVER, it calculates a value for each row. |
+| 10 | Reads rows from the named table or intermediate result. |
+| 11 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1100-1199/1193.Monthly%20Transactions%20I/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

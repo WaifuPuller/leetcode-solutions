@@ -1,32 +1,22 @@
-# User Activity for the Past 30 Days I — sql
+# User Activity for the Past 30 Days I — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Count daily active users over the specified 30 days. Filter the date range and count distinct users per day.
 
-Count daily active users over the specified 30 days.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Filter the date range and count distinct users per day.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT activity_date AS day, COUNT(DISTINCT user_id) AS active_users`. |
-| 4 | Names the input table or derived result using `FROM Activity`. |
-| 5 | Filters rows before grouping using `WHERE activity_date <= '2019-07-27' AND DATEDIFF('2019-07-27', activity_date) < 30`. |
-| 6 | Puts rows with the same key into groups using `GROUP BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Reads rows from the named table or intermediate result. |
+| 5 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 6 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1100-1199/1141.User%20Activity%20for%20the%20Past%2030%20Days%20I/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

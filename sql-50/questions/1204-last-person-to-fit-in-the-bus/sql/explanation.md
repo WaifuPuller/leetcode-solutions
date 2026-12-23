@@ -1,40 +1,30 @@
-# Last Person to Fit in the Bus — sql
+# Last Person to Fit in the Bus — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find the last person boarding within the weight limit. Compute cumulative weight in queue order and select the last qualifying person.
 
-Find the last person boarding within the weight limit.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Compute cumulative weight in queue order and select the last qualifying person.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Names a temporary result for this statement using `WITH`. |
-| 4 | Evaluates or continues `T AS (`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Chooses the columns or expressions to return using `SELECT`. |
-| 6 | Evaluates or continues `person_name,`. Read it together with the surrounding lines to see how the result is used. |
-| 7 | Evaluates or continues `SUM(weight) OVER (ORDER BY turn) AS s`. Read it together with the surrounding lines to see how the result is used. |
-| 8 | Names the input table or derived result using `FROM Queue`. |
-| 9 | Evaluates or continues `)`. Read it together with the surrounding lines to see how the result is used. |
-| 10 | Chooses the columns or expressions to return using `SELECT person_name`. |
-| 11 | Names the input table or derived result using `FROM T`. |
-| 12 | Filters rows before grouping using `WHERE s <= 1000`. |
-| 13 | Sorts the result rows using `ORDER BY s DESC`. |
-| 14 | Restricts the number of returned rows using `LIMIT 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Starts a common table expression, a temporary named result used by the rest of this query. |
+| 4 | Names the following subquery so later lines can refer to its rows. |
+| 5 | Chooses the columns or calculated values returned by this query or subquery. |
+| 6 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 7 | Calculates a window value using the rows specified inside OVER. Each input row remains in the result. |
+| 8 | Reads rows from the named table or intermediate result. |
+| 9 | Closes the preceding subquery or expression. |
+| 10 | Chooses the columns or calculated values returned by this query or subquery. |
+| 11 | Reads rows from the named table or intermediate result. |
+| 12 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 13 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 14 | Restricts how many rows are returned. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1200-1299/1204.Last%20Person%20to%20Fit%20in%20the%20Bus/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

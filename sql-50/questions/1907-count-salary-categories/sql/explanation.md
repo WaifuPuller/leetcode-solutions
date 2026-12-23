@@ -1,36 +1,26 @@
-# Count Salary Categories — sql
+# Count Salary Categories — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Count accounts in each salary category. Classify salaries into three ranges and count each range, including empty ones.
 
-Count accounts in each salary category.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Classify salaries into three ranges and count each range, including empty ones.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT 'Low Salary' AS category, IFNULL(SUM(income < 20000), 0) AS accounts_count FROM Accounts`. |
-| 4 | Combines the results of two queries using `UNION`. |
-| 5 | Chooses the columns or expressions to return using `SELECT`. |
-| 6 | Evaluates or continues `'Average Salary' AS category,`. Read it together with the surrounding lines to see how the result is used. |
-| 7 | Evaluates or continues `IFNULL(SUM(income BETWEEN 20000 AND 50000), 0) AS accounts_count`. Read it together with the surrounding lines to see how the result is used. |
-| 8 | Names the input table or derived result using `FROM Accounts`. |
-| 9 | Combines the results of two queries using `UNION`. |
-| 10 | Chooses the columns or expressions to return using `SELECT 'High Salary' AS category, IFNULL(SUM(income > 50000), 0) AS accounts_count FROM Accounts;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Combines results and removes duplicate rows. |
+| 5 | Chooses the columns or calculated values returned by this query or subquery. |
+| 6 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 7 | Adds the relevant numeric values. With OVER, it calculates a value for each row. |
+| 8 | Reads rows from the named table or intermediate result. |
+| 9 | Combines results and removes duplicate rows. |
+| 10 | Chooses the columns or calculated values returned by this query or subquery. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1900-1999/1907.Count%20Salary%20Categories/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

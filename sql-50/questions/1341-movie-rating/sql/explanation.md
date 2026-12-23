@@ -1,46 +1,36 @@
-# Movie Rating — sql
+# Movie Rating — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find the top-rated movie in February and the most active reviewer. Group ratings by movie or reviewer, sort with tie breakers and take the first.
 
-Find the top-rated movie in February and the most active reviewer.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Group ratings by movie or reviewer, sort with tie breakers and take the first.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Evaluates or continues `(`. Read it together with the surrounding lines to see how the result is used. |
-| 4 | Chooses the columns or expressions to return using `SELECT name AS results`. |
-| 5 | Names the input table or derived result using `FROM Users`. |
-| 6 | Combines rows from two inputs using `JOIN MovieRating USING (user_id)`. |
-| 7 | Puts rows with the same key into groups using `GROUP BY user_id`. |
-| 8 | Sorts the result rows using `ORDER BY COUNT(1) DESC, name`. |
-| 9 | Restricts the number of returned rows using `LIMIT 1`. |
-| 10 | Evaluates or continues `)`. Read it together with the surrounding lines to see how the result is used. |
-| 11 | Combines the results of two queries using `UNION ALL`. |
-| 12 | Evaluates or continues `(`. Read it together with the surrounding lines to see how the result is used. |
-| 13 | Chooses the columns or expressions to return using `SELECT title`. |
-| 14 | Names the input table or derived result using `FROM MovieRating`. |
-| 15 | Combines rows from two inputs using `JOIN Movies USING (movie_id)`. |
-| 16 | Stores or updates a value with `WHERE DATE_FORMAT(created_at, '%Y-%m') = '2020-02'`. The expression on the right is evaluated before assignment. |
-| 17 | Puts rows with the same key into groups using `GROUP BY movie_id`. |
-| 18 | Sorts the result rows using `ORDER BY AVG(rating) DESC, title`. |
-| 19 | Restricts the number of returned rows using `LIMIT 1`. |
-| 20 | Evaluates or continues `);`. Read it together with the surrounding lines to see how the result is used. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Closes or separates parts of the surrounding expression. |
+| 4 | Chooses the columns or calculated values returned by this query or subquery. |
+| 5 | Reads rows from the named table or intermediate result. |
+| 6 | Combines rows from the two tables according to the join condition. |
+| 7 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
+| 8 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 9 | Restricts how many rows are returned. |
+| 10 | Closes the preceding subquery or expression. |
+| 11 | Combines results while keeping duplicates. |
+| 12 | Closes or separates parts of the surrounding expression. |
+| 13 | Chooses the columns or calculated values returned by this query or subquery. |
+| 14 | Reads rows from the named table or intermediate result. |
+| 15 | Combines rows from the two tables according to the join condition. |
+| 16 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 17 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
+| 18 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 19 | Restricts how many rows are returned. |
+| 20 | Closes the preceding subquery or expression. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1300-1399/1341.Movie%20Rating/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

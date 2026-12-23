@@ -1,33 +1,23 @@
-# Delete Duplicate Emails — sql
+# Delete Duplicate Emails — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Remove duplicate emails while keeping the smallest ID. Delete rows that have a matching email with a smaller ID.
 
-Remove duplicate emails while keeping the smallest ID.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Delete rows that have a matching email with a smaller ID.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | Removes the matching rows in the LeetCode test table using `DELETE p2`. |
-| 3 | Names the input table or derived result using `FROM`. |
-| 4 | Evaluates or continues `person AS p1`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Stores or updates a value with `JOIN person AS p2 ON p1.email = p2.email`. The expression on the right is evaluated before assignment. |
-| 6 | Filters rows before grouping using `WHERE`. |
-| 7 | Evaluates or continues `p1.id < p2.id;`. Read it together with the surrounding lines to see how the result is used. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | Marks matching rows from the named table for deletion. |
+| 3 | Reads rows from the named table or intermediate result. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Combines rows from the two tables according to the join condition. |
+| 6 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 7 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0196.Delete%20Duplicate%20Emails/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

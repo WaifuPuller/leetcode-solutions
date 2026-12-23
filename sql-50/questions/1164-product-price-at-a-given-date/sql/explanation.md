@@ -1,49 +1,39 @@
-# Product Price at a Given Date — sql
+# Product Price at a Given Date — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find each product's price on a given date. Choose the latest change on or before the date, defaulting to the initial price.
 
-Find each product's price on a given date.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Choose the latest change on or before the date, defaulting to the initial price.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Names a temporary result for this statement using `WITH`. |
-| 4 | Evaluates or continues `P AS (`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Chooses the columns or expressions to return using `SELECT p1.product_id, new_price, change_date`. |
-| 6 | Names the input table or derived result using `FROM (`. |
-| 7 | Chooses the columns or expressions to return using `SELECT DISTINCT product_id`. |
-| 8 | Names the input table or derived result using `FROM Products`. |
-| 9 | Evaluates or continues `) AS p1`. Read it together with the surrounding lines to see how the result is used. |
-| 10 | Stores or updates a value with `LEFT JOIN Products AS p2 ON p1.product_id = p2.product_id AND p2.change_date <= '2019-08-16'`. The expression on the right is evaluated before assignment. |
-| 11 | Evaluates or continues `),`. Read it together with the surrounding lines to see how the result is used. |
-| 12 | Evaluates or continues `T AS (`. Read it together with the surrounding lines to see how the result is used. |
-| 13 | Chooses the columns or expressions to return using `SELECT`. |
-| 14 | Evaluates or continues `*,`. Read it together with the surrounding lines to see how the result is used. |
-| 15 | Evaluates or continues `RANK() OVER (`. Read it together with the surrounding lines to see how the result is used. |
-| 16 | Defines the groups for a window calculation using `PARTITION BY product_id`. |
-| 17 | Sorts the result rows using `ORDER BY change_date DESC`. |
-| 18 | Evaluates or continues `) AS rk`. Read it together with the surrounding lines to see how the result is used. |
-| 19 | Names the input table or derived result using `FROM P`. |
-| 20 | Evaluates or continues `)`. Read it together with the surrounding lines to see how the result is used. |
-| 21 | Chooses the columns or expressions to return using `SELECT product_id, IFNULL(new_price, 10) AS price`. |
-| 22 | Names the input table or derived result using `FROM T`. |
-| 23 | Stores or updates a value with `WHERE rk = 1`. The expression on the right is evaluated before assignment. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Starts a common table expression, a temporary named result used by the rest of this query. |
+| 4 | Names the following subquery so later lines can refer to its rows. |
+| 5 | Chooses the columns or calculated values returned by this query or subquery. |
+| 6 | Uses the result of the enclosed subquery as a table. |
+| 7 | Chooses the columns or calculated values returned by this query or subquery. |
+| 8 | Reads rows from the named table or intermediate result. |
+| 9 | Closes the expression and gives its result a name or separates it from the next one. |
+| 10 | Keeps every row from the left table and adds matching rows from the right. Unmatched right-side values become NULL. |
+| 11 | Closes the preceding subquery or expression. |
+| 12 | Names the following subquery so later lines can refer to its rows. |
+| 13 | Chooses the columns or calculated values returned by this query or subquery. |
+| 14 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 15 | Calculates a window value using the rows specified inside OVER. Each input row remains in the result. |
+| 16 | Divides rows into separate groups for the window calculation without collapsing them. |
+| 17 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 18 | Closes the expression and gives its result a name or separates it from the next one. |
+| 19 | Reads rows from the named table or intermediate result. |
+| 20 | Closes the preceding subquery or expression. |
+| 21 | Chooses the columns or calculated values returned by this query or subquery. |
+| 22 | Reads rows from the named table or intermediate result. |
+| 23 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1100-1199/1164.Product%20Price%20at%20a%20Given%20Date/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

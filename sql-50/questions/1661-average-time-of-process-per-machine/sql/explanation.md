@@ -1,33 +1,23 @@
-# Average Time of Process per Machine — sql
+# Average Time of Process per Machine — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find average process duration for each machine. Match start and end events, subtract times and average by machine.
 
-Find average process duration for each machine.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Match start and end events, subtract times and average by machine.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT`. |
-| 4 | Evaluates or continues `machine_id,`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Stores or updates a value with `ROUND(AVG(IF(activity_type = 'start', -1, 1) * timestamp) * 2, 3) AS processing_time`. The expression on the right is evaluated before assignment. |
-| 6 | Names the input table or derived result using `FROM Activity`. |
-| 7 | Puts rows with the same key into groups using `GROUP BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Calculates the average of the non-NULL values in the group. |
+| 6 | Reads rows from the named table or intermediate result. |
+| 7 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1600-1699/1661.Average%20Time%20of%20Process%20per%20Machine/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

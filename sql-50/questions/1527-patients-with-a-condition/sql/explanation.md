@@ -1,33 +1,23 @@
-# Patients With a Condition — sql
+# Patients With a Condition — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find patients with the specified condition code. Match the code at the start of the conditions field or after a space.
 
-Find patients with the specified condition code.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Match the code at the start of the conditions field or after a space.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | Chooses the columns or expressions to return using `SELECT`. |
-| 3 | Evaluates or continues `patient_id,`. Read it together with the surrounding lines to see how the result is used. |
-| 4 | Evaluates or continues `patient_name,`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Evaluates or continues `conditions`. Read it together with the surrounding lines to see how the result is used. |
-| 6 | Names the input table or derived result using `FROM patients`. |
-| 7 | Filters rows before grouping using `WHERE conditions LIKE 'DIAB1%' OR conditions LIKE '% DIAB1%';`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | Chooses the columns or calculated values returned by this query or subquery. |
+| 3 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 6 | Reads rows from the named table or intermediate result. |
+| 7 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1500-1599/1527.Patients%20With%20a%20Condition/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

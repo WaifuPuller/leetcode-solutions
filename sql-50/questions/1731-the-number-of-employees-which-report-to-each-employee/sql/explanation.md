@@ -1,37 +1,27 @@
-# The Number of Employees Which Report to Each Employee — sql
+# The Number of Employees Which Report to Each Employee — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Count direct reports and their average age per manager. Join employees to their managers and group the report rows by manager.
 
-Count direct reports and their average age per manager.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Join employees to their managers and group the report rows by manager.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT`. |
-| 4 | Evaluates or continues `e2.employee_id,`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Evaluates or continues `e2.name,`. Read it together with the surrounding lines to see how the result is used. |
-| 6 | Evaluates or continues `COUNT(1) AS reports_count,`. Read it together with the surrounding lines to see how the result is used. |
-| 7 | Evaluates or continues `ROUND(AVG(e1.age)) AS average_age`. Read it together with the surrounding lines to see how the result is used. |
-| 8 | Names the input table or derived result using `FROM Employees AS e1`. |
-| 9 | Stores or updates a value with `JOIN Employees AS e2 ON e1.reports_to = e2.employee_id`. The expression on the right is evaluated before assignment. |
-| 10 | Puts rows with the same key into groups using `GROUP BY 1`. |
-| 11 | Sorts the result rows using `ORDER BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 5 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 6 | Counts rows or non-NULL values. DISTINCT counts each different value once. |
+| 7 | Calculates the average of the non-NULL values in the group. |
+| 8 | Reads rows from the named table or intermediate result. |
+| 9 | Combines rows from the two tables according to the join condition. |
+| 10 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
+| 11 | Sorts the rows or defines their order inside a window. DESC means descending order. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1700-1799/1731.The%20Number%20of%20Employees%20Which%20Report%20to%20Each%20Employee/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

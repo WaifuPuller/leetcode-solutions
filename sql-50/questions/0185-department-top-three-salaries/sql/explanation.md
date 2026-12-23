@@ -1,42 +1,32 @@
-# Department Top Three Salaries — sql
+# Department Top Three Salaries — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find the top three distinct salaries per department. Rank salaries within each department with dense ranking and keep ranks up to three.
 
-Find the top three distinct salaries per department.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Rank salaries within each department with dense ranking and keep ranks up to three.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Names a temporary result for this statement using `WITH`. |
-| 4 | Evaluates or continues `T AS (`. Read it together with the surrounding lines to see how the result is used. |
-| 5 | Chooses the columns or expressions to return using `SELECT`. |
-| 6 | Evaluates or continues `*,`. Read it together with the surrounding lines to see how the result is used. |
-| 7 | Evaluates or continues `DENSE_RANK() OVER (`. Read it together with the surrounding lines to see how the result is used. |
-| 8 | Defines the groups for a window calculation using `PARTITION BY departmentId`. |
-| 9 | Sorts the result rows using `ORDER BY salary DESC`. |
-| 10 | Evaluates or continues `) AS rk`. Read it together with the surrounding lines to see how the result is used. |
-| 11 | Names the input table or derived result using `FROM Employee`. |
-| 12 | Evaluates or continues `)`. Read it together with the surrounding lines to see how the result is used. |
-| 13 | Chooses the columns or expressions to return using `SELECT d.name AS Department, t.name AS Employee, salary AS Salary`. |
-| 14 | Names the input table or derived result using `FROM T AS t`. |
-| 15 | Stores or updates a value with `JOIN Department AS d ON t.departmentId = d.id`. The expression on the right is evaluated before assignment. |
-| 16 | Filters rows before grouping using `WHERE rk <= 3;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Starts a common table expression, a temporary named result used by the rest of this query. |
+| 4 | Names the following subquery so later lines can refer to its rows. |
+| 5 | Chooses the columns or calculated values returned by this query or subquery. |
+| 6 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 7 | Calculates a window value using the rows specified inside OVER. Each input row remains in the result. |
+| 8 | Divides rows into separate groups for the window calculation without collapsing them. |
+| 9 | Sorts the rows or defines their order inside a window. DESC means descending order. |
+| 10 | Closes the expression and gives its result a name or separates it from the next one. |
+| 11 | Reads rows from the named table or intermediate result. |
+| 12 | Closes the preceding subquery or expression. |
+| 13 | Chooses the columns or calculated values returned by this query or subquery. |
+| 14 | Reads rows from the named table or intermediate result. |
+| 15 | Combines rows from the two tables according to the join condition. |
+| 16 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0185.Department%20Top%20Three%20Salaries/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

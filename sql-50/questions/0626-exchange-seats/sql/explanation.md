@@ -1,37 +1,27 @@
-# Exchange Seats — sql
+# Exchange Seats — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Swap the positions of neighboring students. Map odd IDs to the following ID and even IDs to the preceding ID, preserving a final odd ID.
 
-Swap the positions of neighboring students.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Map odd IDs to the following ID and even IDs to the preceding ID, preserving a final odd ID.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT`. |
-| 4 | Starts a conditional expression using `CASE`. |
-| 5 | Stores or updates a value with `WHEN id & 1 = 0 THEN id - 1`. The expression on the right is evaluated before assignment. |
-| 6 | Tests one condition in the conditional expression using `WHEN ROW_NUMBER() OVER (ORDER BY id) != COUNT(id) OVER () THEN id + 1`. |
-| 7 | Provides the fallback value using `ELSE id`. |
-| 8 | Closes a conditional expression using `END AS id,`. |
-| 9 | Evaluates or continues `student`. Read it together with the surrounding lines to see how the result is used. |
-| 10 | Names the input table or derived result using `FROM Seat`. |
-| 11 | Sorts the result rows using `ORDER BY 1;`. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Defines or closes a conditional expression. CASE chooses a result based on the first true WHEN condition. |
+| 5 | Defines or closes a conditional expression. CASE chooses a result based on the first true WHEN condition. |
+| 6 | Defines or closes a conditional expression. CASE chooses a result based on the first true WHEN condition. |
+| 7 | Defines or closes a conditional expression. CASE chooses a result based on the first true WHEN condition. |
+| 8 | Defines or closes a conditional expression. CASE chooses a result based on the first true WHEN condition. |
+| 9 | Supplies a column, value, or part of the expression begun on the surrounding lines. |
+| 10 | Reads rows from the named table or intermediate result. |
+| 11 | Sorts the rows or defines their order inside a window. DESC means descending order. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0626.Exchange%20Seats/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.

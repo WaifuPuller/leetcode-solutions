@@ -1,36 +1,26 @@
-# Primary Department for Each Employee — sql
+# Primary Department for Each Employee — MySQL
 
-SQL describes which rows and columns to return. Read the clauses in logical order, starting with the input tables.
+## Understand the task
 
-## Start with the problem
+Find each employee's primary department. Keep explicitly primary rows and employees with only one department.
 
-Find each employee's primary department.
+## Read the query
 
-## Follow the approach
+Open [solution.sql](solution.sql) alongside this table. The line numbers refer to that file. SQL usually reads and joins tables first, filters rows, groups them if needed, and then produces the selected values. Window functions calculate values across related rows while keeping individual rows.
 
-Keep explicitly primary rows and employees with only one department.
-
-## Read the code line by line
-
-Line numbers refer to the adjacent code file. Indented statements belong to the block above them in Python. In Java and C++, braces define the block.
-
-| Line | What it does |
+| Line | Meaning |
 |---:|---|
-| 1 | A comment for the reader. The program does not execute it. |
-| 2 | A comment for the reader. The program does not execute it. |
-| 3 | Chooses the columns or expressions to return using `SELECT employee_id, department_id`. |
-| 4 | Names the input table or derived result using `FROM Employee`. |
-| 5 | Stores or updates a value with `WHERE primary_flag = 'Y'`. The expression on the right is evaluated before assignment. |
-| 6 | Combines the results of two queries using `UNION`. |
-| 7 | Chooses the columns or expressions to return using `SELECT employee_id, department_id`. |
-| 8 | Names the input table or derived result using `FROM Employee`. |
-| 9 | Puts rows with the same key into groups using `GROUP BY 1`. |
-| 10 | Stores or updates a value with `HAVING COUNT(1) = 1`. The expression on the right is evaluated before assignment. |
+| 1 | A comment for the reader. MySQL ignores it. |
+| 2 | A comment for the reader. MySQL ignores it. |
+| 3 | Chooses the columns or calculated values returned by this query or subquery. |
+| 4 | Reads rows from the named table or intermediate result. |
+| 5 | Keeps only rows for which the condition is true. A comparison with NULL needs IS NULL or IS NOT NULL. |
+| 6 | Combines results and removes duplicate rows. |
+| 7 | Chooses the columns or calculated values returned by this query or subquery. |
+| 8 | Reads rows from the named table or intermediate result. |
+| 9 | Groups rows with the same listed values so aggregate functions can calculate one result per group. |
+| 10 | Filters whole groups after their aggregate values have been calculated. |
 
-## Practice a trace
+## Check your understanding
 
-Use the sample in the [question guide](../README.md). Write down the variables or rows after each loop or query stage. Check the final value against the expected output.
-
-## Attribution
-
-Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1700-1799/1789.Primary%20Department%20for%20Each%20Employee/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+Identify the input tables, then trace which rows survive the conditions. If the query groups rows, work out the result for one group by hand. Compare that result with the selected columns. NULL represents a missing or unknown value and behaves differently from zero or an empty string.
