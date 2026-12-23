@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,29 +29,27 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 19 | Defines the function `solve` and names the values it receives. |
-| 20 | Checks `not board or not board[0]`. The following branch runs only when this test is true. |
-| 21 | Ends this function and gives back `no value`. |
-| 22 | Stores or updates a value with `rows, cols = len(board), len(board[0])`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `stack = []`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
-| 25 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
-| 26 | Checks `(r == 0 or r == rows - 1 or c == 0 or c == cols - 1) and board[r][c] == 'O'`. The following branch runs only when this test is true. |
-| 27 | Stores or updates a value with `board[r][c] = '#'`. The expression on the right is evaluated before assignment. |
-| 28 | Evaluates or continues `stack.append((r, c))`. Read it together with the surrounding lines to see how the result is used. |
-| 29 | Repeats the enclosed steps while `stack` remains true. |
-| 30 | Stores or updates a value with `r, c = stack.pop()`. The expression on the right is evaluated before assignment. |
-| 31 | Repeats the enclosed steps using `nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1))`. Each iteration updates the loop variables. |
-| 32 | Checks `0 <= nr < rows and 0 <= nc < cols and board[nr][nc] == 'O'`. The following branch runs only when this test is true. |
-| 33 | Stores or updates a value with `board[nr][nc] = '#'`. The expression on the right is evaluated before assignment. |
-| 34 | Evaluates or continues `stack.append((nr, nc))`. Read it together with the surrounding lines to see how the result is used. |
-| 35 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
-| 36 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
-| 37 | Stores or updates a value with `board[r][c] = 'O' if board[r][c] == '#' else 'X'`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 17 | Defines the function `solve` and names the values it receives. |
+| 18 | Checks `not board or not board[0]`. The following branch runs only when this test is true. |
+| 19 | Ends this function and gives back `no value`. |
+| 20 | Stores or updates a value with `rows, cols = len(board), len(board[0])`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `stack = []`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
+| 23 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
+| 24 | Checks `(r == 0 or r == rows - 1 or c == 0 or c == cols - 1) and board[r][c] == 'O'`. The following branch runs only when this test is true. |
+| 25 | Stores or updates a value with `board[r][c] = '#'`. The expression on the right is evaluated before assignment. |
+| 26 | Evaluates or continues `stack.append((r, c))`. Read it together with the surrounding lines to see how the result is used. |
+| 27 | Repeats the enclosed steps while `stack` remains true. |
+| 28 | Stores or updates a value with `r, c = stack.pop()`. The expression on the right is evaluated before assignment. |
+| 29 | Repeats the enclosed steps using `nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1))`. Each iteration updates the loop variables. |
+| 30 | Checks `0 <= nr < rows and 0 <= nc < cols and board[nr][nc] == 'O'`. The following branch runs only when this test is true. |
+| 31 | Stores or updates a value with `board[nr][nc] = '#'`. The expression on the right is evaluated before assignment. |
+| 32 | Evaluates or continues `stack.append((nr, nc))`. Read it together with the surrounding lines to see how the result is used. |
+| 33 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
+| 34 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
+| 35 | Stores or updates a value with `board[r][c] = 'O' if board[r][c] == '#' else 'X'`. The expression on the right is evaluated before assignment. |
 
 ## Practice a trace
 

@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,24 +29,22 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 19 | Defines the function `connect` and names the values it receives. |
-| 20 | Checks `not root`. The following branch runs only when this test is true. |
-| 21 | Ends this function and gives back `root`. |
-| 22 | Stores or updates a value with `queue = [root]`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps while `queue` remains true. |
-| 24 | Stores or updates a value with `next_level = []`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps using `i, node in enumerate(queue)`. Each iteration updates the loop variables. |
-| 26 | Stores or updates a value with `node.next = queue[i + 1] if i + 1 < len(queue) else None`. The expression on the right is evaluated before assignment. |
-| 27 | Checks `node.left`. The following branch runs only when this test is true. |
-| 28 | Evaluates or continues `next_level.append(node.left)`. Read it together with the surrounding lines to see how the result is used. |
-| 29 | Checks `node.right`. The following branch runs only when this test is true. |
-| 30 | Evaluates or continues `next_level.append(node.right)`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Stores or updates a value with `queue = next_level`. The expression on the right is evaluated before assignment. |
-| 32 | Ends this function and gives back `root`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 17 | Defines the function `connect` and names the values it receives. |
+| 18 | Checks `not root`. The following branch runs only when this test is true. |
+| 19 | Ends this function and gives back `root`. |
+| 20 | Stores or updates a value with `queue = [root]`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps while `queue` remains true. |
+| 22 | Stores or updates a value with `next_level = []`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps using `i, node in enumerate(queue)`. Each iteration updates the loop variables. |
+| 24 | Stores or updates a value with `node.next = queue[i + 1] if i + 1 < len(queue) else None`. The expression on the right is evaluated before assignment. |
+| 25 | Checks `node.left`. The following branch runs only when this test is true. |
+| 26 | Evaluates or continues `next_level.append(node.left)`. Read it together with the surrounding lines to see how the result is used. |
+| 27 | Checks `node.right`. The following branch runs only when this test is true. |
+| 28 | Evaluates or continues `next_level.append(node.right)`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Stores or updates a value with `queue = next_level`. The expression on the right is evaluated before assignment. |
+| 30 | Ends this function and gives back `root`. |
 
 ## Practice a trace
 

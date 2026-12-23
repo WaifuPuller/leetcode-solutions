@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,18 +29,16 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `isSymmetric` and names the values it receives. |
-| 22 | Defines the function `dfs` and names the values it receives. |
-| 23 | Checks `root1 == root2`. The following branch runs only when this test is true. |
-| 24 | Ends this function and gives back `True`. |
-| 25 | Checks `root1 is None or root2 is None or root1.val != root2.val`. The following branch runs only when this test is true. |
-| 26 | Ends this function and gives back `False`. |
-| 27 | Ends this function and gives back `dfs(root1.left, root2.right) and dfs(root1.right, root2.left)`. |
-| 28 | Ends this function and gives back `dfs(root.left, root.right)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `isSymmetric` and names the values it receives. |
+| 20 | Defines the function `dfs` and names the values it receives. |
+| 21 | Checks `root1 == root2`. The following branch runs only when this test is true. |
+| 22 | Ends this function and gives back `True`. |
+| 23 | Checks `root1 is None or root2 is None or root1.val != root2.val`. The following branch runs only when this test is true. |
+| 24 | Ends this function and gives back `False`. |
+| 25 | Ends this function and gives back `dfs(root1.left, root2.right) and dfs(root1.right, root2.left)`. |
+| 26 | Ends this function and gives back `dfs(root.left, root.right)`. |
 
 ## Practice a trace
 

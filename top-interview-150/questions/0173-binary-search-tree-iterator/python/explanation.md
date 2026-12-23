@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,24 +29,22 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.stack = []`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps while `root` remains true. |
-| 23 | Evaluates or continues `self.stack.append(root)`. Read it together with the surrounding lines to see how the result is used. |
-| 24 | Stores or updates a value with `root = root.left`. The expression on the right is evaluated before assignment. |
-| 26 | Defines the function `next` and names the values it receives. |
-| 27 | Stores or updates a value with `cur = self.stack.pop()`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `node = cur.right`. The expression on the right is evaluated before assignment. |
-| 29 | Repeats the enclosed steps while `node` remains true. |
-| 30 | Evaluates or continues `self.stack.append(node)`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Stores or updates a value with `node = node.left`. The expression on the right is evaluated before assignment. |
-| 32 | Ends this function and gives back `cur.val`. |
-| 34 | Defines the function `hasNext` and names the values it receives. |
-| 35 | Ends this function and gives back `len(self.stack) > 0`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.stack = []`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps while `root` remains true. |
+| 21 | Evaluates or continues `self.stack.append(root)`. Read it together with the surrounding lines to see how the result is used. |
+| 22 | Stores or updates a value with `root = root.left`. The expression on the right is evaluated before assignment. |
+| 24 | Defines the function `next` and names the values it receives. |
+| 25 | Stores or updates a value with `cur = self.stack.pop()`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `node = cur.right`. The expression on the right is evaluated before assignment. |
+| 27 | Repeats the enclosed steps while `node` remains true. |
+| 28 | Evaluates or continues `self.stack.append(node)`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Stores or updates a value with `node = node.left`. The expression on the right is evaluated before assignment. |
+| 30 | Ends this function and gives back `cur.val`. |
+| 32 | Defines the function `hasNext` and names the values it receives. |
+| 33 | Ends this function and gives back `len(self.stack) > 0`. |
 
 ## Practice a trace
 

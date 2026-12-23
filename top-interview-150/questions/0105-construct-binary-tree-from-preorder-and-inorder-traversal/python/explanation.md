@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,26 +29,24 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `getBinaryTrees` and names the values it receives. |
-| 22 | Defines the function `dfs` and names the values it receives. |
-| 23 | Checks `n <= 0`. The following branch runs only when this test is true. |
-| 24 | Ends this function and gives back `[None]`. |
-| 25 | Stores or updates a value with `v = preOrder[i]`. The expression on the right is evaluated before assignment. |
-| 26 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 27 | Repeats the enclosed steps using `k in d[v]`. Each iteration updates the loop variables. |
-| 28 | Checks `j <= k < j + n`. The following branch runs only when this test is true. |
-| 29 | Repeats the enclosed steps using `l in dfs(i + 1, j, k - j)`. Each iteration updates the loop variables. |
-| 30 | Repeats the enclosed steps using `r in dfs(i + 1 + k - j, k + 1, n - 1 - (k - j))`. Each iteration updates the loop variables. |
-| 31 | Evaluates or continues `ans.append(TreeNode(v, l, r))`. Read it together with the surrounding lines to see how the result is used. |
-| 32 | Ends this function and gives back `ans`. |
-| 33 | Stores or updates a value with `d = defaultdict(list)`. The expression on the right is evaluated before assignment. |
-| 34 | Repeats the enclosed steps using `i, x in enumerate(inOrder)`. Each iteration updates the loop variables. |
-| 35 | Evaluates or continues `d[x].append(i)`. Read it together with the surrounding lines to see how the result is used. |
-| 36 | Ends this function and gives back `dfs(0, 0, len(preOrder))`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `getBinaryTrees` and names the values it receives. |
+| 20 | Defines the function `dfs` and names the values it receives. |
+| 21 | Checks `n <= 0`. The following branch runs only when this test is true. |
+| 22 | Ends this function and gives back `[None]`. |
+| 23 | Stores or updates a value with `v = preOrder[i]`. The expression on the right is evaluated before assignment. |
+| 24 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 25 | Repeats the enclosed steps using `k in d[v]`. Each iteration updates the loop variables. |
+| 26 | Checks `j <= k < j + n`. The following branch runs only when this test is true. |
+| 27 | Repeats the enclosed steps using `l in dfs(i + 1, j, k - j)`. Each iteration updates the loop variables. |
+| 28 | Repeats the enclosed steps using `r in dfs(i + 1 + k - j, k + 1, n - 1 - (k - j))`. Each iteration updates the loop variables. |
+| 29 | Evaluates or continues `ans.append(TreeNode(v, l, r))`. Read it together with the surrounding lines to see how the result is used. |
+| 30 | Ends this function and gives back `ans`. |
+| 31 | Stores or updates a value with `d = defaultdict(list)`. The expression on the right is evaluated before assignment. |
+| 32 | Repeats the enclosed steps using `i, x in enumerate(inOrder)`. Each iteration updates the loop variables. |
+| 33 | Evaluates or continues `d[x].append(i)`. Read it together with the surrounding lines to see how the result is used. |
+| 34 | Ends this function and gives back `dfs(0, 0, len(preOrder))`. |
 
 ## Practice a trace
 

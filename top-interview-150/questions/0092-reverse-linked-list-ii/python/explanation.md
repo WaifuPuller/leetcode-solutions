@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,26 +29,24 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `reverseBetween` and names the values it receives. |
-| 21 | Checks `head.next is None or left == right`. The following branch runs only when this test is true. |
-| 22 | Ends this function and gives back `head`. |
-| 23 | Stores or updates a value with `dummy = ListNode(0, head)`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `pre = dummy`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps using `_ in range(left - 1)`. Each iteration updates the loop variables. |
-| 26 | Stores or updates a value with `pre = pre.next`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `p, q = (pre, pre.next)`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `cur = q`. The expression on the right is evaluated before assignment. |
-| 29 | Repeats the enclosed steps using `_ in range(right - left + 1)`. Each iteration updates the loop variables. |
-| 30 | Stores or updates a value with `t = cur.next`. The expression on the right is evaluated before assignment. |
-| 31 | Stores or updates a value with `cur.next = pre`. The expression on the right is evaluated before assignment. |
-| 32 | Stores or updates a value with `pre, cur = (cur, t)`. The expression on the right is evaluated before assignment. |
-| 33 | Stores or updates a value with `p.next = pre`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `q.next = cur`. The expression on the right is evaluated before assignment. |
-| 35 | Ends this function and gives back `dummy.next`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `reverseBetween` and names the values it receives. |
+| 19 | Checks `head.next is None or left == right`. The following branch runs only when this test is true. |
+| 20 | Ends this function and gives back `head`. |
+| 21 | Stores or updates a value with `dummy = ListNode(0, head)`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `pre = dummy`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps using `_ in range(left - 1)`. Each iteration updates the loop variables. |
+| 24 | Stores or updates a value with `pre = pre.next`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `p, q = (pre, pre.next)`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `cur = q`. The expression on the right is evaluated before assignment. |
+| 27 | Repeats the enclosed steps using `_ in range(right - left + 1)`. Each iteration updates the loop variables. |
+| 28 | Stores or updates a value with `t = cur.next`. The expression on the right is evaluated before assignment. |
+| 29 | Stores or updates a value with `cur.next = pre`. The expression on the right is evaluated before assignment. |
+| 30 | Stores or updates a value with `pre, cur = (cur, t)`. The expression on the right is evaluated before assignment. |
+| 31 | Stores or updates a value with `p.next = pre`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `q.next = cur`. The expression on the right is evaluated before assignment. |
+| 33 | Ends this function and gives back `dummy.next`. |
 
 ## Practice a trace
 

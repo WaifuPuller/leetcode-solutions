@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,34 +29,32 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `reverseKGroup` and names the values it receives. |
-| 22 | Defines the function `reverse` and names the values it receives. |
-| 23 | Stores or updates a value with `dummy = ListNode()`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `cur = head`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps while `cur` remains true. |
-| 26 | Stores or updates a value with `nxt = cur.next`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `cur.next = dummy.next`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `dummy.next = cur`. The expression on the right is evaluated before assignment. |
-| 29 | Stores or updates a value with `cur = nxt`. The expression on the right is evaluated before assignment. |
-| 30 | Ends this function and gives back `dummy.next`. |
-| 31 | Stores or updates a value with `dummy = pre = ListNode(next=head)`. The expression on the right is evaluated before assignment. |
-| 32 | Repeats the enclosed steps while `pre` remains true. |
-| 33 | Stores or updates a value with `cur = pre`. The expression on the right is evaluated before assignment. |
-| 34 | Repeats the enclosed steps using `_ in range(k)`. Each iteration updates the loop variables. |
-| 35 | Stores or updates a value with `cur = cur.next`. The expression on the right is evaluated before assignment. |
-| 36 | Checks `cur is None`. The following branch runs only when this test is true. |
-| 37 | Ends this function and gives back `dummy.next`. |
-| 38 | Stores or updates a value with `node = pre.next`. The expression on the right is evaluated before assignment. |
-| 39 | Stores or updates a value with `nxt = cur.next`. The expression on the right is evaluated before assignment. |
-| 40 | Stores or updates a value with `cur.next = None`. The expression on the right is evaluated before assignment. |
-| 41 | Stores or updates a value with `pre.next = reverse(node)`. The expression on the right is evaluated before assignment. |
-| 42 | Stores or updates a value with `node.next = nxt`. The expression on the right is evaluated before assignment. |
-| 43 | Stores or updates a value with `pre = node`. The expression on the right is evaluated before assignment. |
-| 44 | Ends this function and gives back `dummy.next`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `reverseKGroup` and names the values it receives. |
+| 20 | Defines the function `reverse` and names the values it receives. |
+| 21 | Stores or updates a value with `dummy = ListNode()`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `cur = head`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps while `cur` remains true. |
+| 24 | Stores or updates a value with `nxt = cur.next`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `cur.next = dummy.next`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `dummy.next = cur`. The expression on the right is evaluated before assignment. |
+| 27 | Stores or updates a value with `cur = nxt`. The expression on the right is evaluated before assignment. |
+| 28 | Ends this function and gives back `dummy.next`. |
+| 29 | Stores or updates a value with `dummy = pre = ListNode(next=head)`. The expression on the right is evaluated before assignment. |
+| 30 | Repeats the enclosed steps while `pre` remains true. |
+| 31 | Stores or updates a value with `cur = pre`. The expression on the right is evaluated before assignment. |
+| 32 | Repeats the enclosed steps using `_ in range(k)`. Each iteration updates the loop variables. |
+| 33 | Stores or updates a value with `cur = cur.next`. The expression on the right is evaluated before assignment. |
+| 34 | Checks `cur is None`. The following branch runs only when this test is true. |
+| 35 | Ends this function and gives back `dummy.next`. |
+| 36 | Stores or updates a value with `node = pre.next`. The expression on the right is evaluated before assignment. |
+| 37 | Stores or updates a value with `nxt = cur.next`. The expression on the right is evaluated before assignment. |
+| 38 | Stores or updates a value with `cur.next = None`. The expression on the right is evaluated before assignment. |
+| 39 | Stores or updates a value with `pre.next = reverse(node)`. The expression on the right is evaluated before assignment. |
+| 40 | Stores or updates a value with `node.next = nxt`. The expression on the right is evaluated before assignment. |
+| 41 | Stores or updates a value with `pre = node`. The expression on the right is evaluated before assignment. |
+| 42 | Ends this function and gives back `dummy.next`. |
 
 ## Practice a trace
 

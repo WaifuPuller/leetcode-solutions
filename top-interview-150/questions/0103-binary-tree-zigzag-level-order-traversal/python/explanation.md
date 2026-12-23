@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,29 +29,27 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `zigzagLevelOrder` and names the values it receives. |
-| 21 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 22 | Checks `root is None`. The following branch runs only when this test is true. |
-| 23 | Ends this function and gives back `ans`. |
-| 24 | Stores or updates a value with `q = deque([root])`. The expression on the right is evaluated before assignment. |
-| 25 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 26 | Stores or updates a value with `left = 1`. The expression on the right is evaluated before assignment. |
-| 27 | Repeats the enclosed steps while `q` remains true. |
-| 28 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
-| 29 | Repeats the enclosed steps using `_ in range(len(q))`. Each iteration updates the loop variables. |
-| 30 | Stores or updates a value with `node = q.popleft()`. The expression on the right is evaluated before assignment. |
-| 31 | Evaluates or continues `t.append(node.val)`. Read it together with the surrounding lines to see how the result is used. |
-| 32 | Checks `node.left`. The following branch runs only when this test is true. |
-| 33 | Evaluates or continues `q.append(node.left)`. Read it together with the surrounding lines to see how the result is used. |
-| 34 | Checks `node.right`. The following branch runs only when this test is true. |
-| 35 | Evaluates or continues `q.append(node.right)`. Read it together with the surrounding lines to see how the result is used. |
-| 36 | Evaluates or continues `ans.append(t if left else t[::-1])`. Read it together with the surrounding lines to see how the result is used. |
-| 37 | Stores or updates a value with `left ^= 1`. The expression on the right is evaluated before assignment. |
-| 38 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `zigzagLevelOrder` and names the values it receives. |
+| 19 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 20 | Checks `root is None`. The following branch runs only when this test is true. |
+| 21 | Ends this function and gives back `ans`. |
+| 22 | Stores or updates a value with `q = deque([root])`. The expression on the right is evaluated before assignment. |
+| 23 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 24 | Stores or updates a value with `left = 1`. The expression on the right is evaluated before assignment. |
+| 25 | Repeats the enclosed steps while `q` remains true. |
+| 26 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
+| 27 | Repeats the enclosed steps using `_ in range(len(q))`. Each iteration updates the loop variables. |
+| 28 | Stores or updates a value with `node = q.popleft()`. The expression on the right is evaluated before assignment. |
+| 29 | Evaluates or continues `t.append(node.val)`. Read it together with the surrounding lines to see how the result is used. |
+| 30 | Checks `node.left`. The following branch runs only when this test is true. |
+| 31 | Evaluates or continues `q.append(node.left)`. Read it together with the surrounding lines to see how the result is used. |
+| 32 | Checks `node.right`. The following branch runs only when this test is true. |
+| 33 | Evaluates or continues `q.append(node.right)`. Read it together with the surrounding lines to see how the result is used. |
+| 34 | Evaluates or continues `ans.append(t if left else t[::-1])`. Read it together with the surrounding lines to see how the result is used. |
+| 35 | Stores or updates a value with `left ^= 1`. The expression on the right is evaluated before assignment. |
+| 36 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

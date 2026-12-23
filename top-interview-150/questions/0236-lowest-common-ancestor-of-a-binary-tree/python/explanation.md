@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,16 +29,14 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `lowestCommonAncestor` and names the values it receives. |
-| 21 | Checks `root in (None, p, q)`. The following branch runs only when this test is true. |
-| 22 | Ends this function and gives back `root`. |
-| 23 | Stores or updates a value with `left = self.lowestCommonAncestor(root.left, p, q)`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `right = self.lowestCommonAncestor(root.right, p, q)`. The expression on the right is evaluated before assignment. |
-| 25 | Ends this function and gives back `root if left and right else left or right`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `lowestCommonAncestor` and names the values it receives. |
+| 19 | Checks `root in (None, p, q)`. The following branch runs only when this test is true. |
+| 20 | Ends this function and gives back `root`. |
+| 21 | Stores or updates a value with `left = self.lowestCommonAncestor(root.left, p, q)`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `right = self.lowestCommonAncestor(root.right, p, q)`. The expression on the right is evaluated before assignment. |
+| 23 | Ends this function and gives back `root if left and right else left or right`. |
 
 ## Practice a trace
 

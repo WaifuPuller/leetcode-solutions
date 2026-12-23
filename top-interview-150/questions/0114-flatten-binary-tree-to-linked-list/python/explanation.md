@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,23 +29,21 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `flatten` and names the values it receives. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `flatten` and names the values it receives. |
+| 19 | Evaluates or continues `"""`. Read it together with the surrounding lines to see how the result is used. |
+| 20 | Evaluates or continues `Do not return anything, modify root in-place instead.`. Read it together with the surrounding lines to see how the result is used. |
 | 21 | Evaluates or continues `"""`. Read it together with the surrounding lines to see how the result is used. |
-| 22 | Evaluates or continues `Do not return anything, modify root in-place instead.`. Read it together with the surrounding lines to see how the result is used. |
-| 23 | Evaluates or continues `"""`. Read it together with the surrounding lines to see how the result is used. |
-| 24 | Repeats the enclosed steps while `root` remains true. |
-| 25 | Checks `root.left`. The following branch runs only when this test is true. |
-| 26 | Stores or updates a value with `pre = root.left`. The expression on the right is evaluated before assignment. |
-| 27 | Repeats the enclosed steps while `pre.right` remains true. |
-| 28 | Stores or updates a value with `pre = pre.right`. The expression on the right is evaluated before assignment. |
-| 29 | Stores or updates a value with `pre.right = root.right`. The expression on the right is evaluated before assignment. |
-| 30 | Stores or updates a value with `root.right = root.left`. The expression on the right is evaluated before assignment. |
-| 31 | Stores or updates a value with `root.left = None`. The expression on the right is evaluated before assignment. |
-| 32 | Stores or updates a value with `root = root.right`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps while `root` remains true. |
+| 23 | Checks `root.left`. The following branch runs only when this test is true. |
+| 24 | Stores or updates a value with `pre = root.left`. The expression on the right is evaluated before assignment. |
+| 25 | Repeats the enclosed steps while `pre.right` remains true. |
+| 26 | Stores or updates a value with `pre = pre.right`. The expression on the right is evaluated before assignment. |
+| 27 | Stores or updates a value with `pre.right = root.right`. The expression on the right is evaluated before assignment. |
+| 28 | Stores or updates a value with `root.right = root.left`. The expression on the right is evaluated before assignment. |
+| 29 | Stores or updates a value with `root.left = None`. The expression on the right is evaluated before assignment. |
+| 30 | Stores or updates a value with `root = root.right`. The expression on the right is evaluated before assignment. |
 
 ## Practice a trace
 

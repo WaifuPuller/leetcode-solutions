@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,26 +29,24 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `getMinimumDifference` and names the values it receives. |
-| 21 | Stores or updates a value with `pre = -inf`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `ans = inf`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `stk = [(root, 0)]`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps while `stk` remains true. |
-| 25 | Stores or updates a value with `node, state = stk.pop()`. The expression on the right is evaluated before assignment. |
-| 26 | Checks `node is None`. The following branch runs only when this test is true. |
-| 27 | Skips to the next loop iteration. |
-| 28 | Checks `state == 0`. The following branch runs only when this test is true. |
-| 29 | Evaluates or continues `stk.append((node, 1))`. Read it together with the surrounding lines to see how the result is used. |
-| 30 | Evaluates or continues `stk.append((node.left, 0))`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Skips to the next loop iteration. |
-| 32 | Stores or updates a value with `ans = min(ans, node.val - pre)`. The expression on the right is evaluated before assignment. |
-| 33 | Stores or updates a value with `pre = node.val`. The expression on the right is evaluated before assignment. |
-| 34 | Evaluates or continues `stk.append((node.right, 0))`. Read it together with the surrounding lines to see how the result is used. |
-| 35 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `getMinimumDifference` and names the values it receives. |
+| 19 | Stores or updates a value with `pre = -inf`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `ans = inf`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `stk = [(root, 0)]`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps while `stk` remains true. |
+| 23 | Stores or updates a value with `node, state = stk.pop()`. The expression on the right is evaluated before assignment. |
+| 24 | Checks `node is None`. The following branch runs only when this test is true. |
+| 25 | Skips to the next loop iteration. |
+| 26 | Checks `state == 0`. The following branch runs only when this test is true. |
+| 27 | Evaluates or continues `stk.append((node, 1))`. Read it together with the surrounding lines to see how the result is used. |
+| 28 | Evaluates or continues `stk.append((node.left, 0))`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Skips to the next loop iteration. |
+| 30 | Stores or updates a value with `ans = min(ans, node.val - pre)`. The expression on the right is evaluated before assignment. |
+| 31 | Stores or updates a value with `pre = node.val`. The expression on the right is evaluated before assignment. |
+| 32 | Evaluates or continues `stk.append((node.right, 0))`. Read it together with the surrounding lines to see how the result is used. |
+| 33 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

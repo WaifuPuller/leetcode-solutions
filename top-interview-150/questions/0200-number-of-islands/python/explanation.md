@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,29 +29,27 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 19 | Defines the function `numIslands` and names the values it receives. |
-| 20 | Checks `not grid or not grid[0]`. The following branch runs only when this test is true. |
-| 21 | Ends this function and gives back `0`. |
-| 22 | Stores or updates a value with `rows, cols = len(grid), len(grid[0])`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `count = 0`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
-| 25 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
-| 26 | Checks `grid[r][c] != '1'`. The following branch runs only when this test is true. |
-| 27 | Skips to the next loop iteration. |
-| 28 | Updates a value in place using `count += 1`. |
-| 29 | Stores or updates a value with `grid[r][c] = '0'`. The expression on the right is evaluated before assignment. |
-| 30 | Stores or updates a value with `stack = [(r, c)]`. The expression on the right is evaluated before assignment. |
-| 31 | Repeats the enclosed steps while `stack` remains true. |
-| 32 | Stores or updates a value with `x, y = stack.pop()`. The expression on the right is evaluated before assignment. |
-| 33 | Repeats the enclosed steps using `nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1))`. Each iteration updates the loop variables. |
-| 34 | Checks `0 <= nx < rows and 0 <= ny < cols and grid[nx][ny] == '1'`. The following branch runs only when this test is true. |
-| 35 | Stores or updates a value with `grid[nx][ny] = '0'`. The expression on the right is evaluated before assignment. |
-| 36 | Evaluates or continues `stack.append((nx, ny))`. Read it together with the surrounding lines to see how the result is used. |
-| 37 | Ends this function and gives back `count`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 17 | Defines the function `numIslands` and names the values it receives. |
+| 18 | Checks `not grid or not grid[0]`. The following branch runs only when this test is true. |
+| 19 | Ends this function and gives back `0`. |
+| 20 | Stores or updates a value with `rows, cols = len(grid), len(grid[0])`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `count = 0`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `r in range(rows)`. Each iteration updates the loop variables. |
+| 23 | Repeats the enclosed steps using `c in range(cols)`. Each iteration updates the loop variables. |
+| 24 | Checks `grid[r][c] != '1'`. The following branch runs only when this test is true. |
+| 25 | Skips to the next loop iteration. |
+| 26 | Updates a value in place using `count += 1`. |
+| 27 | Stores or updates a value with `grid[r][c] = '0'`. The expression on the right is evaluated before assignment. |
+| 28 | Stores or updates a value with `stack = [(r, c)]`. The expression on the right is evaluated before assignment. |
+| 29 | Repeats the enclosed steps while `stack` remains true. |
+| 30 | Stores or updates a value with `x, y = stack.pop()`. The expression on the right is evaluated before assignment. |
+| 31 | Repeats the enclosed steps using `nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1))`. Each iteration updates the loop variables. |
+| 32 | Checks `0 <= nx < rows and 0 <= ny < cols and grid[nx][ny] == '1'`. The following branch runs only when this test is true. |
+| 33 | Stores or updates a value with `grid[nx][ny] = '0'`. The expression on the right is evaluated before assignment. |
+| 34 | Evaluates or continues `stack.append((nx, ny))`. Read it together with the surrounding lines to see how the result is used. |
+| 35 | Ends this function and gives back `count`. |
 
 ## Practice a trace
 

@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,35 +29,33 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.cnt = Counter()`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `self.root = root`. The expression on the right is evaluated before assignment. |
-| 23 | Evaluates or continues `self.count(root)`. Read it together with the surrounding lines to see how the result is used. |
-| 25 | Defines the function `kthSmallest` and names the values it receives. |
-| 26 | Stores or updates a value with `node = self.root`. The expression on the right is evaluated before assignment. |
-| 27 | Repeats the enclosed steps while `node` remains true. |
-| 28 | Checks `self.cnt[node.left] == k - 1`. The following branch runs only when this test is true. |
-| 29 | Ends this function and gives back `node.val`. |
-| 30 | Checks `self.cnt[node.left] < k - 1`. The following branch runs only when this test is true. |
-| 31 | Updates a value in place using `k -= self.cnt[node.left] + 1`. |
-| 32 | Stores or updates a value with `node = node.right`. The expression on the right is evaluated before assignment. |
-| 33 | Runs the alternative branch when the preceding condition was false. |
-| 34 | Stores or updates a value with `node = node.left`. The expression on the right is evaluated before assignment. |
-| 35 | Ends this function and gives back `0`. |
-| 37 | Defines the function `count` and names the values it receives. |
-| 38 | Checks `root is None`. The following branch runs only when this test is true. |
-| 39 | Ends this function and gives back `0`. |
-| 40 | Stores or updates a value with `n = 1 + self.count(root.left) + self.count(root.right)`. The expression on the right is evaluated before assignment. |
-| 41 | Stores or updates a value with `self.cnt[root] = n`. The expression on the right is evaluated before assignment. |
-| 42 | Ends this function and gives back `n`. |
-| 44 | Defines a type that groups related data and operations. |
-| 46 | Defines the function `kthSmallest` and names the values it receives. |
-| 47 | Stores or updates a value with `bst = BST(root)`. The expression on the right is evaluated before assignment. |
-| 48 | Ends this function and gives back `bst.kthSmallest(k)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.cnt = Counter()`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `self.root = root`. The expression on the right is evaluated before assignment. |
+| 21 | Evaluates or continues `self.count(root)`. Read it together with the surrounding lines to see how the result is used. |
+| 23 | Defines the function `kthSmallest` and names the values it receives. |
+| 24 | Stores or updates a value with `node = self.root`. The expression on the right is evaluated before assignment. |
+| 25 | Repeats the enclosed steps while `node` remains true. |
+| 26 | Checks `self.cnt[node.left] == k - 1`. The following branch runs only when this test is true. |
+| 27 | Ends this function and gives back `node.val`. |
+| 28 | Checks `self.cnt[node.left] < k - 1`. The following branch runs only when this test is true. |
+| 29 | Updates a value in place using `k -= self.cnt[node.left] + 1`. |
+| 30 | Stores or updates a value with `node = node.right`. The expression on the right is evaluated before assignment. |
+| 31 | Runs the alternative branch when the preceding condition was false. |
+| 32 | Stores or updates a value with `node = node.left`. The expression on the right is evaluated before assignment. |
+| 33 | Ends this function and gives back `0`. |
+| 35 | Defines the function `count` and names the values it receives. |
+| 36 | Checks `root is None`. The following branch runs only when this test is true. |
+| 37 | Ends this function and gives back `0`. |
+| 38 | Stores or updates a value with `n = 1 + self.count(root.left) + self.count(root.right)`. The expression on the right is evaluated before assignment. |
+| 39 | Stores or updates a value with `self.cnt[root] = n`. The expression on the right is evaluated before assignment. |
+| 40 | Ends this function and gives back `n`. |
+| 42 | Defines a type that groups related data and operations. |
+| 44 | Defines the function `kthSmallest` and names the values it receives. |
+| 45 | Stores or updates a value with `bst = BST(root)`. The expression on the right is evaluated before assignment. |
+| 46 | Ends this function and gives back `bst.kthSmallest(k)`. |
 
 ## Practice a trace
 
