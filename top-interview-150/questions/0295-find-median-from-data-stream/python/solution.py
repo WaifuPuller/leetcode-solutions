@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -15,6 +13,8 @@ import math
 import collections
 inf = float('inf')
 
+from operator import truediv
+
 class MedianFinder:
 
     def __init__(self):
@@ -28,5 +28,5 @@ class MedianFinder:
 
     def findMedian(self):
         if len(self.minq) == len(self.maxq):
-            return (self.minq[0] - self.maxq[0]) / 2
+            return truediv(self.minq[0] - self.maxq[0], 2)
         return self.minq[0]

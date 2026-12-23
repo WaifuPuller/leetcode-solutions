@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -15,6 +13,8 @@ import math
 import collections
 inf = float('inf')
 
+from operator import truediv
+
 class Solution:
 
     def myPow(self, x, n):
@@ -27,4 +27,4 @@ class Solution:
                 a *= a
                 n >>= 1
             return ans
-        return qpow(x, n) if n >= 0 else 1 / qpow(x, -n)
+        return qpow(x, n) if n >= 0 else truediv(1, qpow(x, -n))

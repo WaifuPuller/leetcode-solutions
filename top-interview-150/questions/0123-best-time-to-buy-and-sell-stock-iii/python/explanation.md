@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,18 +29,16 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `maxProfit` and names the values it receives. |
-| 21 | Stores or updates a value with `f1, f2, f3, f4 = (-prices[0], 0, -prices[0], 0)`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `price in prices[1:]`. Each iteration updates the loop variables. |
-| 23 | Stores or updates a value with `f1 = max(f1, -price)`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `f2 = max(f2, f1 + price)`. The expression on the right is evaluated before assignment. |
-| 25 | Stores or updates a value with `f3 = max(f3, f2 - price)`. The expression on the right is evaluated before assignment. |
-| 26 | Stores or updates a value with `f4 = max(f4, f3 + price)`. The expression on the right is evaluated before assignment. |
-| 27 | Ends this function and gives back `f4`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `maxProfit` and names the values it receives. |
+| 19 | Stores or updates a value with `f1, f2, f3, f4 = (-prices[0], 0, -prices[0], 0)`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `price in prices[1:]`. Each iteration updates the loop variables. |
+| 21 | Stores or updates a value with `f1 = max(f1, -price)`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `f2 = max(f2, f1 + price)`. The expression on the right is evaluated before assignment. |
+| 23 | Stores or updates a value with `f3 = max(f3, f2 - price)`. The expression on the right is evaluated before assignment. |
+| 24 | Stores or updates a value with `f4 = max(f4, f3 + price)`. The expression on the right is evaluated before assignment. |
+| 25 | Ends this function and gives back `f4`. |
 
 ## Practice a trace
 

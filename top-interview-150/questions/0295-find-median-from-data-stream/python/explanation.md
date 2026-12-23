@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,9 +29,8 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Makes names from a library or namespace available to the solution. |
 | 18 | Defines a type that groups related data and operations. |
 | 20 | Defines the function `__init__` and names the values it receives. |
 | 21 | Stores or updates a value with `self.minq = []`. The expression on the right is evaluated before assignment. |
@@ -41,7 +41,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 27 | Evaluates or continues `heappush(self.maxq, -heappop(self.minq))`. Read it together with the surrounding lines to see how the result is used. |
 | 29 | Defines the function `findMedian` and names the values it receives. |
 | 30 | Checks `len(self.minq) == len(self.maxq)`. The following branch runs only when this test is true. |
-| 31 | Ends this function and gives back `(self.minq[0] - self.maxq[0]) / 2`. |
+| 31 | Ends this function and gives back `truediv(self.minq[0] - self.maxq[0], 2)`. |
 | 32 | Ends this function and gives back `self.minq[0]`. |
 
 ## Practice a trace

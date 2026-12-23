@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,25 +29,23 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `longestPalindrome` and names the values it receives. |
-| 22 | Defines the function `f` and names the values it receives. |
-| 23 | Repeats the enclosed steps while `l >= 0 and r < n and (s[l] == s[r])` remains true. |
-| 24 | Stores or updates a value with `l, r = (l - 1, r + 1)`. The expression on the right is evaluated before assignment. |
-| 25 | Ends this function and gives back `r - l - 1`. |
-| 26 | Stores or updates a value with `n = len(s)`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `start, mx = (0, 1)`. The expression on the right is evaluated before assignment. |
-| 28 | Repeats the enclosed steps using `i in range(n)`. Each iteration updates the loop variables. |
-| 29 | Stores or updates a value with `a = f(i, i)`. The expression on the right is evaluated before assignment. |
-| 30 | Stores or updates a value with `b = f(i, i + 1)`. The expression on the right is evaluated before assignment. |
-| 31 | Stores or updates a value with `t = max(a, b)`. The expression on the right is evaluated before assignment. |
-| 32 | Checks `mx < t`. The following branch runs only when this test is true. |
-| 33 | Stores or updates a value with `mx = t`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `start = i - (t - 1 >> 1)`. The expression on the right is evaluated before assignment. |
-| 35 | Ends this function and gives back `s[start:start + mx]`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `longestPalindrome` and names the values it receives. |
+| 20 | Defines the function `f` and names the values it receives. |
+| 21 | Repeats the enclosed steps while `l >= 0 and r < n and (s[l] == s[r])` remains true. |
+| 22 | Stores or updates a value with `l, r = (l - 1, r + 1)`. The expression on the right is evaluated before assignment. |
+| 23 | Ends this function and gives back `r - l - 1`. |
+| 24 | Stores or updates a value with `n = len(s)`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `start, mx = (0, 1)`. The expression on the right is evaluated before assignment. |
+| 26 | Repeats the enclosed steps using `i in range(n)`. Each iteration updates the loop variables. |
+| 27 | Stores or updates a value with `a = f(i, i)`. The expression on the right is evaluated before assignment. |
+| 28 | Stores or updates a value with `b = f(i, i + 1)`. The expression on the right is evaluated before assignment. |
+| 29 | Stores or updates a value with `t = max(a, b)`. The expression on the right is evaluated before assignment. |
+| 30 | Checks `mx < t`. The following branch runs only when this test is true. |
+| 31 | Stores or updates a value with `mx = t`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `start = i - (t - 1 >> 1)`. The expression on the right is evaluated before assignment. |
+| 33 | Ends this function and gives back `s[start:start + mx]`. |
 
 ## Practice a trace
 

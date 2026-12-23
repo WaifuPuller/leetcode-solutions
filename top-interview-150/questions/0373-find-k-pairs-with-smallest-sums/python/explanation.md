@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `kSmallestPairs` and names the values it receives. |
-| 21 | Stores or updates a value with `q = [[u + nums2[0], i, 0] for i, u in enumerate(nums1[:k])]`. The expression on the right is evaluated before assignment. |
-| 22 | Evaluates or continues `heapify(q)`. Read it together with the surrounding lines to see how the result is used. |
-| 23 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps while `q and k > 0` remains true. |
-| 25 | Stores or updates a value with `_, i, j = heappop(q)`. The expression on the right is evaluated before assignment. |
-| 26 | Evaluates or continues `ans.append([nums1[i], nums2[j]])`. Read it together with the surrounding lines to see how the result is used. |
-| 27 | Updates a value in place using `k -= 1`. |
-| 28 | Checks `j + 1 < len(nums2)`. The following branch runs only when this test is true. |
-| 29 | Evaluates or continues `heappush(q, [nums1[i] + nums2[j + 1], i, j + 1])`. Read it together with the surrounding lines to see how the result is used. |
-| 30 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `kSmallestPairs` and names the values it receives. |
+| 19 | Stores or updates a value with `q = [[u + nums2[0], i, 0] for i, u in enumerate(nums1[:k])]`. The expression on the right is evaluated before assignment. |
+| 20 | Evaluates or continues `heapify(q)`. Read it together with the surrounding lines to see how the result is used. |
+| 21 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps while `q and k > 0` remains true. |
+| 23 | Stores or updates a value with `_, i, j = heappop(q)`. The expression on the right is evaluated before assignment. |
+| 24 | Evaluates or continues `ans.append([nums1[i], nums2[j]])`. Read it together with the surrounding lines to see how the result is used. |
+| 25 | Updates a value in place using `k -= 1`. |
+| 26 | Checks `j + 1 < len(nums2)`. The following branch runs only when this test is true. |
+| 27 | Evaluates or continues `heappush(q, [nums1[i] + nums2[j + 1], i, j + 1])`. Read it together with the surrounding lines to see how the result is used. |
+| 28 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

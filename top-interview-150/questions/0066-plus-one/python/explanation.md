@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,18 +29,16 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `plusOne` and names the values it receives. |
-| 21 | Stores or updates a value with `n = len(digits)`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `i in range(n - 1, -1, -1)`. Each iteration updates the loop variables. |
-| 23 | Updates a value in place using `digits[i] += 1`. |
-| 24 | Stores or updates a value with `digits[i] %= 10`. The expression on the right is evaluated before assignment. |
-| 25 | Checks `digits[i] != 0`. The following branch runs only when this test is true. |
-| 26 | Ends this function and gives back `digits`. |
-| 27 | Ends this function and gives back `[1] + digits`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `plusOne` and names the values it receives. |
+| 19 | Stores or updates a value with `n = len(digits)`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `i in range(n - 1, -1, -1)`. Each iteration updates the loop variables. |
+| 21 | Updates a value in place using `digits[i] += 1`. |
+| 22 | Stores or updates a value with `digits[i] %= 10`. The expression on the right is evaluated before assignment. |
+| 23 | Checks `digits[i] != 0`. The following branch runs only when this test is true. |
+| 24 | Ends this function and gives back `digits`. |
+| 25 | Ends this function and gives back `[1] + digits`. |
 
 ## Practice a trace
 

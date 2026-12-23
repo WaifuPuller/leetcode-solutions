@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,22 +29,20 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `minPathSum` and names the values it receives. |
-| 21 | Stores or updates a value with `m, n = (len(grid), len(grid[0]))`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `f = [[0] * n for _ in range(m)]`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `f[0][0] = grid[0][0]`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
-| 25 | Stores or updates a value with `f[i][0] = f[i - 1][0] + grid[i][0]`. The expression on the right is evaluated before assignment. |
-| 26 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
-| 27 | Stores or updates a value with `f[0][j] = f[0][j - 1] + grid[0][j]`. The expression on the right is evaluated before assignment. |
-| 28 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
-| 29 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
-| 30 | Stores or updates a value with `f[i][j] = min(f[i - 1][j], f[i][j - 1]) + grid[i][j]`. The expression on the right is evaluated before assignment. |
-| 31 | Ends this function and gives back `f[-1][-1]`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `minPathSum` and names the values it receives. |
+| 19 | Stores or updates a value with `m, n = (len(grid), len(grid[0]))`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `f = [[0] * n for _ in range(m)]`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `f[0][0] = grid[0][0]`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
+| 23 | Stores or updates a value with `f[i][0] = f[i - 1][0] + grid[i][0]`. The expression on the right is evaluated before assignment. |
+| 24 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
+| 25 | Stores or updates a value with `f[0][j] = f[0][j - 1] + grid[0][j]`. The expression on the right is evaluated before assignment. |
+| 26 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
+| 27 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
+| 28 | Stores or updates a value with `f[i][j] = min(f[i - 1][j], f[i][j - 1]) + grid[i][j]`. The expression on the right is evaluated before assignment. |
+| 29 | Ends this function and gives back `f[-1][-1]`. |
 
 ## Practice a trace
 
