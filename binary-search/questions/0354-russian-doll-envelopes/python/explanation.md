@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,20 +29,18 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `maxEnvelopes` and names the values it receives. |
-| 21 | Stores or updates a value with `envelopes.sort(key=lambda x: (x[0], -x[1]))`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `d = [envelopes[0][1]]`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps using `_, h in envelopes[1:]`. Each iteration updates the loop variables. |
-| 24 | Checks `h > d[-1]`. The following branch runs only when this test is true. |
-| 25 | Evaluates or continues `d.append(h)`. Read it together with the surrounding lines to see how the result is used. |
-| 26 | Runs the alternative branch when the preceding condition was false. |
-| 27 | Stores or updates a value with `idx = bisect_left(d, h)`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `d[idx] = h`. The expression on the right is evaluated before assignment. |
-| 29 | Ends this function and gives back `len(d)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `maxEnvelopes` and names the values it receives. |
+| 19 | Stores or updates a value with `envelopes.sort(key=lambda x: (x[0], -x[1]))`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `d = [envelopes[0][1]]`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps using `_, h in envelopes[1:]`. Each iteration updates the loop variables. |
+| 22 | Checks `h > d[-1]`. The following branch runs only when this test is true. |
+| 23 | Evaluates or continues `d.append(h)`. Read it together with the surrounding lines to see how the result is used. |
+| 24 | Runs the alternative branch when the preceding condition was false. |
+| 25 | Stores or updates a value with `idx = bisect_left(d, h)`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `d[idx] = h`. The expression on the right is evaluated before assignment. |
+| 27 | Ends this function and gives back `len(d)`. |
 
 ## Practice a trace
 

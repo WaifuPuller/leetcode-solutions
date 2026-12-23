@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -15,9 +13,11 @@ import math
 import collections
 inf = float('inf')
 
+from operator import truediv
+
 class Solution:
 
     def successfulPairs(self, spells, potions, success):
         potions.sort()
         m = len(potions)
-        return [m - bisect_left(potions, success / v) for v in spells]
+        return [m - bisect_left(potions, truediv(success, v)) for v in spells]

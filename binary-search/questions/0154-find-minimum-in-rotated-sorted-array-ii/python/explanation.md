@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `findMin` and names the values it receives. |
-| 21 | Stores or updates a value with `l, r = (0, len(nums) - 1)`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps while `l < r` remains true. |
-| 23 | Stores or updates a value with `mid = l + r >> 1`. The expression on the right is evaluated before assignment. |
-| 24 | Checks `nums[mid] > nums[r]`. The following branch runs only when this test is true. |
-| 25 | Stores or updates a value with `l = mid + 1`. The expression on the right is evaluated before assignment. |
-| 26 | Checks `nums[mid] == nums[r]`. The following branch runs only when this test is true. |
-| 27 | Updates a value in place using `r -= 1`. |
-| 28 | Runs the alternative branch when the preceding condition was false. |
-| 29 | Stores or updates a value with `r = mid`. The expression on the right is evaluated before assignment. |
-| 30 | Ends this function and gives back `nums[l]`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `findMin` and names the values it receives. |
+| 19 | Stores or updates a value with `l, r = (0, len(nums) - 1)`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps while `l < r` remains true. |
+| 21 | Stores or updates a value with `mid = l + r >> 1`. The expression on the right is evaluated before assignment. |
+| 22 | Checks `nums[mid] > nums[r]`. The following branch runs only when this test is true. |
+| 23 | Stores or updates a value with `l = mid + 1`. The expression on the right is evaluated before assignment. |
+| 24 | Checks `nums[mid] == nums[r]`. The following branch runs only when this test is true. |
+| 25 | Updates a value in place using `r -= 1`. |
+| 26 | Runs the alternative branch when the preceding condition was false. |
+| 27 | Stores or updates a value with `r = mid`. The expression on the right is evaluated before assignment. |
+| 28 | Ends this function and gives back `nums[l]`. |
 
 ## Practice a trace
 

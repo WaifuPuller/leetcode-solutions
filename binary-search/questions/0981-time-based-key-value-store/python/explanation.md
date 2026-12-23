@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,20 +29,18 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.ktv = defaultdict(list)`. The expression on the right is evaluated before assignment. |
-| 23 | Defines the function `set` and names the values it receives. |
-| 24 | Evaluates or continues `self.ktv[key].append((timestamp, value))`. Read it together with the surrounding lines to see how the result is used. |
-| 26 | Defines the function `get` and names the values it receives. |
-| 27 | Checks `key not in self.ktv`. The following branch runs only when this test is true. |
-| 28 | Ends this function and gives back `''`. |
-| 29 | Stores or updates a value with `tv = self.ktv[key]`. The expression on the right is evaluated before assignment. |
-| 30 | Stores or updates a value with `i = bisect_right(tv, (timestamp, chr(127)))`. The expression on the right is evaluated before assignment. |
-| 31 | Ends this function and gives back `tv[i - 1][1] if i else ''`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.ktv = defaultdict(list)`. The expression on the right is evaluated before assignment. |
+| 21 | Defines the function `set` and names the values it receives. |
+| 22 | Evaluates or continues `self.ktv[key].append((timestamp, value))`. Read it together with the surrounding lines to see how the result is used. |
+| 24 | Defines the function `get` and names the values it receives. |
+| 25 | Checks `key not in self.ktv`. The following branch runs only when this test is true. |
+| 26 | Ends this function and gives back `''`. |
+| 27 | Stores or updates a value with `tv = self.ktv[key]`. The expression on the right is evaluated before assignment. |
+| 28 | Stores or updates a value with `i = bisect_right(tv, (timestamp, chr(127)))`. The expression on the right is evaluated before assignment. |
+| 29 | Ends this function and gives back `tv[i - 1][1] if i else ''`. |
 
 ## Practice a trace
 

@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.arr = [[] for _ in range(length)]`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `self.i = 0`. The expression on the right is evaluated before assignment. |
-| 24 | Defines the function `set` and names the values it receives. |
-| 25 | Evaluates or continues `self.arr[index].append((self.i, val))`. Read it together with the surrounding lines to see how the result is used. |
-| 27 | Defines the function `snap` and names the values it receives. |
-| 28 | Updates a value in place using `self.i += 1`. |
-| 29 | Ends this function and gives back `self.i - 1`. |
-| 31 | Defines the function `get` and names the values it receives. |
-| 32 | Stores or updates a value with `i = bisect_left(self.arr[index], (snap_id, inf)) - 1`. The expression on the right is evaluated before assignment. |
-| 33 | Ends this function and gives back `0 if i < 0 else self.arr[index][i][1]`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.arr = [[] for _ in range(length)]`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `self.i = 0`. The expression on the right is evaluated before assignment. |
+| 22 | Defines the function `set` and names the values it receives. |
+| 23 | Evaluates or continues `self.arr[index].append((self.i, val))`. Read it together with the surrounding lines to see how the result is used. |
+| 25 | Defines the function `snap` and names the values it receives. |
+| 26 | Updates a value in place using `self.i += 1`. |
+| 27 | Ends this function and gives back `self.i - 1`. |
+| 29 | Defines the function `get` and names the values it receives. |
+| 30 | Stores or updates a value with `i = bisect_left(self.arr[index], (snap_id, inf)) - 1`. The expression on the right is evaluated before assignment. |
+| 31 | Ends this function and gives back `0 if i < 0 else self.arr[index][i][1]`. |
 
 ## Practice a trace
 

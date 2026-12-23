@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `findKthPositive` and names the values it receives. |
-| 21 | Checks `arr[0] > k`. The following branch runs only when this test is true. |
-| 22 | Ends this function and gives back `k`. |
-| 23 | Stores or updates a value with `left, right = (0, len(arr))`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps while `left < right` remains true. |
-| 25 | Stores or updates a value with `mid = left + right >> 1`. The expression on the right is evaluated before assignment. |
-| 26 | Checks `arr[mid] - mid - 1 >= k`. The following branch runs only when this test is true. |
-| 27 | Stores or updates a value with `right = mid`. The expression on the right is evaluated before assignment. |
-| 28 | Runs the alternative branch when the preceding condition was false. |
-| 29 | Stores or updates a value with `left = mid + 1`. The expression on the right is evaluated before assignment. |
-| 30 | Ends this function and gives back `arr[left - 1] + k - (arr[left - 1] - (left - 1) - 1)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `findKthPositive` and names the values it receives. |
+| 19 | Checks `arr[0] > k`. The following branch runs only when this test is true. |
+| 20 | Ends this function and gives back `k`. |
+| 21 | Stores or updates a value with `left, right = (0, len(arr))`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps while `left < right` remains true. |
+| 23 | Stores or updates a value with `mid = left + right >> 1`. The expression on the right is evaluated before assignment. |
+| 24 | Checks `arr[mid] - mid - 1 >= k`. The following branch runs only when this test is true. |
+| 25 | Stores or updates a value with `right = mid`. The expression on the right is evaluated before assignment. |
+| 26 | Runs the alternative branch when the preceding condition was false. |
+| 27 | Stores or updates a value with `left = mid + 1`. The expression on the right is evaluated before assignment. |
+| 28 | Ends this function and gives back `arr[left - 1] + k - (arr[left - 1] - (left - 1) - 1)`. |
 
 ## Practice a trace
 

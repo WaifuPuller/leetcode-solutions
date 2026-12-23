@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,24 +29,22 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.s = [0]`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `c in w`. Each iteration updates the loop variables. |
-| 23 | Evaluates or continues `self.s.append(self.s[-1] + c)`. Read it together with the surrounding lines to see how the result is used. |
-| 25 | Defines the function `pickIndex` and names the values it receives. |
-| 26 | Stores or updates a value with `x = random.randint(1, self.s[-1])`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `left, right = (1, len(self.s) - 1)`. The expression on the right is evaluated before assignment. |
-| 28 | Repeats the enclosed steps while `left < right` remains true. |
-| 29 | Stores or updates a value with `mid = left + right >> 1`. The expression on the right is evaluated before assignment. |
-| 30 | Checks `self.s[mid] >= x`. The following branch runs only when this test is true. |
-| 31 | Stores or updates a value with `right = mid`. The expression on the right is evaluated before assignment. |
-| 32 | Runs the alternative branch when the preceding condition was false. |
-| 33 | Stores or updates a value with `left = mid + 1`. The expression on the right is evaluated before assignment. |
-| 34 | Ends this function and gives back `left - 1`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.s = [0]`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `c in w`. Each iteration updates the loop variables. |
+| 21 | Evaluates or continues `self.s.append(self.s[-1] + c)`. Read it together with the surrounding lines to see how the result is used. |
+| 23 | Defines the function `pickIndex` and names the values it receives. |
+| 24 | Stores or updates a value with `x = random.randint(1, self.s[-1])`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `left, right = (1, len(self.s) - 1)`. The expression on the right is evaluated before assignment. |
+| 26 | Repeats the enclosed steps while `left < right` remains true. |
+| 27 | Stores or updates a value with `mid = left + right >> 1`. The expression on the right is evaluated before assignment. |
+| 28 | Checks `self.s[mid] >= x`. The following branch runs only when this test is true. |
+| 29 | Stores or updates a value with `right = mid`. The expression on the right is evaluated before assignment. |
+| 30 | Runs the alternative branch when the preceding condition was false. |
+| 31 | Stores or updates a value with `left = mid + 1`. The expression on the right is evaluated before assignment. |
+| 32 | Ends this function and gives back `left - 1`. |
 
 ## Practice a trace
 
