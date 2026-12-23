@@ -60,5 +60,13 @@
 | 875 Koko Eating Bananas | Accepted | Accepted | Accepted | Accepted |
 | 17 Letter Combinations of a Phone Number | Accepted | Accepted | Accepted | Accepted |
 | 216 Combination Sum III | Accepted | Accepted | Accepted | Accepted |
+| 1137 N-th Tribonacci Number | Prepared | Prepared | Prepared | Prepared |
+| 746 Min Cost Climbing Stairs | Prepared | Prepared | Prepared | Prepared |
+| 198 House Robber | Prepared | Prepared | Prepared | Prepared |
+| 790 Domino and Tromino Tiling | Prepared | Prepared | Prepared | Prepared |
+| 62 Unique Paths | Prepared | Prepared | Prepared | Prepared |
+| 1143 Longest Common Subsequence | Prepared | Prepared | Prepared | Prepared |
+| 714 Best Time to Buy and Sell Stock with Transaction Fee | Prepared | Prepared | Prepared | Prepared |
+| 72 Edit Distance | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
