@@ -53,3 +53,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1400-1499/1498.Number%20of%20Subsequences%20That%20Satisfy%20the%20Given%20Sum%20Condition/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Sort the numbers and choose a value as the smallest member of a subsequence.
+2. Find the last position whose value plus the chosen minimum is at most the target.
+3. Each number between the minimum and that boundary can be included or skipped. Count the choices with a power of two and take the remainder modulo 1000000007.
+
+**Example.** For [1, 2, 3] and target 4, the choices starting with 1 are [1], [1, 2], [1, 3] and [1, 2, 3].

@@ -48,3 +48,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0611.Valid%20Triangle%20Number/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Sort the side lengths and choose two sides at positions i and j.
+2. A third side must be smaller than their sum. Search for the first value at least that sum.
+3. Every index after j and before that boundary forms a valid triangle with the chosen sides. Add their count.
+
+**Example.** For [2, 3, 4], 2 + 3 is greater than 4, so there is one triangle.

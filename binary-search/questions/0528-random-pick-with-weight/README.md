@@ -38,3 +38,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0528.Random%20Pick%20with%20Weight/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Build running totals of the positive weights. Each index receives a consecutive range of random numbers.
+2. Draw an integer from 1 through the total weight.
+3. Search for the first running total at least that integer and return the corresponding zero-based index.
+
+**Example.** For weights [1, 3], random number 1 picks index 0 and numbers 2 through 4 pick index 1.

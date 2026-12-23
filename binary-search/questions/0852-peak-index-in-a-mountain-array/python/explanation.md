@@ -48,3 +48,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0800-0899/0852.Peak%20Index%20in%20a%20Mountain%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. A mountain array rises and then falls, with its peak away from both ends.
+2. Compare the middle value with the next value. If the middle is lower, the peak is farther right.
+3. If the middle is higher, keep it and the left side. Stop when the boundaries meet.
+
+**Example.** For [0, 3, 5, 2], the change from 5 to 2 identifies the peak at index 2.

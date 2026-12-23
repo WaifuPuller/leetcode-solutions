@@ -48,3 +48,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0300.Longest%20Increasing%20Subsequence/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Sort the distinct values to give each one a rank starting at 1.
+2. For each original number, query the maximum subsequence length among smaller ranks, then add 1.
+3. Store that length at the number's rank in a binary indexed tree. The tree keeps prefix maxima and supports fast updates.
+
+**Example.** For [3, 1, 2], the best length ending at 2 is 2. Equal values do not extend a strictly increasing subsequence.

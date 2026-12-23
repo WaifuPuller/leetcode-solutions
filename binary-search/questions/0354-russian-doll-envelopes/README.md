@@ -48,3 +48,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0354.Russian%20Doll%20Envelopes/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Sort envelopes by increasing width and by decreasing height when widths tie.
+2. Find the longest strictly increasing subsequence of heights using a list of best ending heights.
+3. Append a larger height or replace the first height at least as large. The list length is the answer.
+
+**Example.** For [ [2, 3], [2, 4], [3, 5] ], the equal widths cannot nest, so the maximum is 2.

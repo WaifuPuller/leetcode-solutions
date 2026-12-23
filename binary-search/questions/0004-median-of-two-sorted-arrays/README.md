@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0004.Median%20of%20Two%20Sorted%20Arrays/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. The median is the middle value of the combined sorted arrays. For even total length, average the two middle values.
+2. Find the k-th smallest value by comparing the k/2-th remaining value in each array. An unavailable position is treated as infinity.
+3. Discard the smaller group of roughly k/2 values and reduce k accordingly. Handle an exhausted array or k = 1 directly.
+
+**Example.** For [1, 3] and [2], the second smallest value is 2.

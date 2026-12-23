@@ -80,3 +80,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0300.Longest%20Increasing%20Subsequence/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Sort the distinct values to give each one a rank starting at 1.
+2. For each original number, query the maximum subsequence length among smaller ranks, then add 1.
+3. Store that length at the number's rank in a binary indexed tree. The tree keeps prefix maxima and supports fast updates.
+
+**Example.** For [3, 1, 2], the best length ending at 2 is 2. Equal values do not extend a strictly increasing subsequence.

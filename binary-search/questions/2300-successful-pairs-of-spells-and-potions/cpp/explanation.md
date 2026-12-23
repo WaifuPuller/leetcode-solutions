@@ -41,3 +41,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/2300-2399/2300.Successful%20Pairs%20of%20Spells%20and%20Potions/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Sort the potion strengths once so successful potions form a suffix for each spell.
+2. For each spell, find the first potion whose strength times the spell reaches success.
+3. Subtract its index from the number of potions to count the successful pairs for that spell.
+
+**Example.** For spell 3 and success 10, potions of strength 4 or more succeed.

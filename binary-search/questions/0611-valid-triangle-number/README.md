@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0611.Valid%20Triangle%20Number/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Sort the side lengths and choose two sides at positions i and j.
+2. A third side must be smaller than their sum. Search for the first value at least that sum.
+3. Every index after j and before that boundary forms a valid triangle with the chosen sides. Add their count.
+
+**Example.** For [2, 3, 4], 2 + 3 is greater than 4, so there is one triangle.

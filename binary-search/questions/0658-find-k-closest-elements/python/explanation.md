@@ -48,3 +48,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0658.Find%20K%20Closest%20Elements/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. The answer is a consecutive window of k values in the sorted array.
+2. Compare the leftmost value of a candidate window with the value just beyond its right edge.
+3. If the left value is farther from x, shift the window right. Otherwise keep the left window, including ties.
+
+**Example.** For [1, 2, 3, 4, 5], k = 4 and x = 3, equal distances favor [1, 2, 3, 4].
