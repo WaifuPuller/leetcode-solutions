@@ -21,10 +21,10 @@
 | 1493 Longest Subarray of 1's After Deleting One Element | Accepted | Accepted | Accepted | Accepted |
 | 1732 Find the Highest Altitude | Accepted | Accepted | Accepted | Accepted |
 | 724 Find Pivot Index | Accepted | Accepted | Accepted | Accepted |
-| 2215 Find the Difference of Two Arrays | Prepared | Prepared | Prepared | Prepared |
-| 1207 Unique Number of Occurrences | Prepared | Prepared | Prepared | Prepared |
-| 1657 Determine if Two Strings Are Close | Prepared | Prepared | Prepared | Prepared |
-| 2352 Equal Row and Column Pairs | Prepared | Prepared | Prepared | Prepared |
-| 2390 Removing Stars From a String | Prepared | Prepared | Prepared | Prepared |
+| 2215 Find the Difference of Two Arrays | Accepted | Accepted | Accepted | Accepted |
+| 1207 Unique Number of Occurrences | Accepted | Accepted | Accepted | Accepted |
+| 1657 Determine if Two Strings Are Close | Accepted | Accepted | Accepted | Accepted |
+| 2352 Equal Row and Column Pairs | Accepted | Accepted | Accepted | Accepted |
+| 2390 Removing Stars From a String | Accepted | Accepted | Accepted | Accepted |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
