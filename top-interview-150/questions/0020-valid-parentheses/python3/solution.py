@@ -1,0 +1,26 @@
+# Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+from collections import *
+from heapq import *
+from bisect import *
+from itertools import *
+from functools import *
+from math import *
+from typing import *
+import random
+from random import choice, randint, randrange, shuffle, sample
+import heapq
+import bisect
+import math
+import collections
+inf = float('inf')
+
+class Solution:
+    def isValid(self, s: str) -> bool:
+        stk = []
+        d = {'(': ')', '[': ']', '{': '}'}
+        for c in s:
+            if c in d:
+                stk.append(d[c])
+            elif not stk or stk.pop() != c:
+                return False
+        return not stk
