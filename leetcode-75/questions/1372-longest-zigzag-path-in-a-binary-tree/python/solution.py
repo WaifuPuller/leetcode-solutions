@@ -1,12 +1,14 @@
 class Solution:  # Define the class LeetCode calls.
     def longestZigZag(self, root):  # Define the method and its input parameters.
-        best = [0]  # Use a one-item list to share the best length with the helper.
-        def visit(node):  # Define a helper returning left-starting and right-starting lengths.
-            if not node:  # Handle a missing child.
-                return -1, -1  # Use minus one so a leaf has zero edges.
-            left = visit(node.left)[1] + 1  # Take a left edge then a right-starting path.
-            right = visit(node.right)[0] + 1  # Take a right edge then a left-starting path.
-            best[0] = max(best[0], left, right)  # Update the best length.
-            return left, right  # Return both lengths.
-        visit(root)  # Traverse the tree.
-        return best[0]  # Return the largest length.
+        if not root:  # Handle an empty tree.
+            return 0  # An empty tree has no edges.
+        stack = [(root, 0, 0)]  # Store each node and the lengths arriving from both directions.
+        best = 0  # Initialize the longest path.
+        while stack:  # Process pending nodes.
+            node, left, right = stack.pop()  # Read the node and its two path lengths.
+            best = max(best, left, right)  # Update the longest length.
+            if node.left:  # Check for a left child.
+                stack.append((node.left, right + 1, 0))  # Extend the path that last moved right.
+            if node.right:  # Check for a right child.
+                stack.append((node.right, 0, left + 1))  # Extend the path that last moved left.
+        return best  # Return the longest length.

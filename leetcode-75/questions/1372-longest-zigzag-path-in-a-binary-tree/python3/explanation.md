@@ -8,16 +8,18 @@ Read the solution from top to bottom. The line numbers below refer to the code f
 |---|---|
 | 1 | Define the class LeetCode calls. |
 | 2 | Define the method and its input parameters. |
-| 3 | Use a one-item list to share the best length with the helper. |
-| 4 | Define a helper returning left-starting and right-starting lengths. |
-| 5 | Handle a missing child. |
-| 6 | Use minus one so a leaf has zero edges. |
-| 7 | Take a left edge then a right-starting path. |
-| 8 | Take a right edge then a left-starting path. |
-| 9 | Update the best length. |
-| 10 | Return both lengths. |
-| 11 | Traverse the tree. |
-| 12 | Return the largest length. |
+| 3 | Handle an empty tree. |
+| 4 | An empty tree has no edges. |
+| 5 | Store each node and the lengths arriving from both directions. |
+| 6 | Initialize the longest path. |
+| 7 | Process pending nodes. |
+| 8 | Read the node and its two path lengths. |
+| 9 | Update the longest length. |
+| 10 | Check for a left child. |
+| 11 | Extend the path that last moved right. |
+| 12 | Check for a right child. |
+| 13 | Extend the path that last moved left. |
+| 14 | Return the longest length. |
 
 ## Follow the example
 

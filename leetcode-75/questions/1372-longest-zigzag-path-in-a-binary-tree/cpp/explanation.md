@@ -7,21 +7,24 @@ Read the solution from top to bottom. The line numbers below refer to the code f
 | Line | Explanation |
 |---|---|
 | 1 | Define the class LeetCode calls. |
-| 2 | Store the longest path seen. |
-| 3 | Define a helper returning both starting lengths. |
-| 4 | A missing child contributes minus one edge. |
-| 5 | Calculate the left-starting length. |
-| 6 | Calculate the right-starting length. |
-| 7 | Update the longest length. |
-| 8 | Return both lengths. |
-| 9 | Close the current block or class. |
-| 10 | Make the method accessible. |
-| 11 | Define the method and its input parameters. |
-| 12 | Reset the result for this call. |
-| 13 | Visit the tree. |
-| 14 | Return the best length. |
-| 15 | Close the current block or class. |
+| 2 | Make the method accessible. |
+| 3 | Define the method and its input parameters. |
+| 4 | Handle an empty tree. |
+| 5 | Store nodes and both path lengths. |
+| 6 | Push the root with zero lengths. |
+| 7 | Initialize the longest length. |
+| 8 | Process pending nodes. |
+| 9 | Read the next entry. |
+| 10 | Remove it. |
+| 11 | Extract the node. |
+| 12 | Extract the path lengths. |
+| 13 | Update the longest length. |
+| 14 | Extend a right-arriving path to the left. |
+| 15 | Extend a left-arriving path to the right. |
 | 16 | Close the current block or class. |
+| 17 | Return the longest length. |
+| 18 | Close the current block or class. |
+| 19 | Close the current block or class. |
 
 ## Follow the example
 

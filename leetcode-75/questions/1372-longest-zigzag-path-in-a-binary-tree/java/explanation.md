@@ -7,20 +7,29 @@ Read the solution from top to bottom. The line numbers below refer to the code f
 | Line | Explanation |
 |---|---|
 | 1 | Define the class LeetCode calls. |
-| 2 | Store the longest path seen. |
-| 3 | Define a helper returning both starting directions. |
-| 4 | A missing child contributes minus one edge. |
-| 5 | Calculate the left-starting length. |
-| 6 | Calculate the right-starting length. |
-| 7 | Update the longest length. |
-| 8 | Return both lengths. |
-| 9 | Close the current block or class. |
-| 10 | Define the method and its input parameters. |
-| 11 | Reset the result for this call. |
-| 12 | Visit the tree. |
-| 13 | Return the best length. |
-| 14 | Close the current block or class. |
-| 15 | Close the current block or class. |
+| 2 | Define the method and its input parameters. |
+| 3 | Handle an empty tree. |
+| 4 | Store pending nodes. |
+| 5 | Store the matching path lengths. |
+| 6 | Push the root. |
+| 7 | Initialize both lengths to zero. |
+| 8 | Initialize the longest length. |
+| 9 | Process pending nodes. |
+| 10 | Pop a node. |
+| 11 | Pop its path lengths. |
+| 12 | Update the longest length. |
+| 13 | Check for a left child. |
+| 14 | Push the left child. |
+| 15 | Extend the right-arriving path to the left. |
+| 16 | Close the current block or class. |
+| 17 | Check for a right child. |
+| 18 | Push the right child. |
+| 19 | Extend the left-arriving path to the right. |
+| 20 | Close the current block or class. |
+| 21 | Close the current block or class. |
+| 22 | Return the longest length. |
+| 23 | Close the current block or class. |
+| 24 | Close the current block or class. |
 
 ## Follow the example
 
