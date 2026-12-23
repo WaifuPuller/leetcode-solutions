@@ -1,0 +1,16 @@
+// Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int removeDuplicates(vector<int>& nums) {
+        int k = 0;
+        for (int x : nums) {
+            if (k < 2 || x != nums[k - 2]) {
+                nums[k++] = x;
+            }
+        }
+        return k;
+    }
+};
