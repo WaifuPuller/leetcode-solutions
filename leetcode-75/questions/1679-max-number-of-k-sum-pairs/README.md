@@ -28,4 +28,4 @@ With average constant-time hash map operations, time is O(n) and extra space is 
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
