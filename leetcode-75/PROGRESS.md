@@ -10,5 +10,10 @@
 | 151 Reverse Words in a String | Accepted | Accepted | Accepted | Accepted |
 | 238 Product of Array Except Self | Accepted | Accepted | Accepted | Accepted |
 | 334 Increasing Triplet Subsequence | Accepted | Accepted | Accepted | Accepted |
+| 443 String Compression | Prepared | Prepared | Prepared | Prepared |
+| 283 Move Zeroes | Prepared | Prepared | Prepared | Prepared |
+| 392 Is Subsequence | Prepared | Prepared | Prepared | Prepared |
+| 11 Container With Most Water | Prepared | Prepared | Prepared | Prepared |
+| 1679 Max Number of K-Sum Pairs | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
