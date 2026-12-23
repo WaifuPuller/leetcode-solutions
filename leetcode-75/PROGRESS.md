@@ -38,12 +38,12 @@
 | 872 Leaf-Similar Trees | Accepted | Accepted | Accepted | Accepted |
 | 1448 Count Good Nodes in Binary Tree | Accepted | Accepted | Accepted | Accepted |
 | 437 Path Sum III | Accepted | Accepted | Accepted | Accepted |
-| 1372 Longest ZigZag Path in a Binary Tree | Prepared | Prepared | Prepared | Prepared |
-| 236 Lowest Common Ancestor of a Binary Tree | Prepared | Prepared | Prepared | Prepared |
-| 199 Binary Tree Right Side View | Prepared | Prepared | Prepared | Prepared |
-| 1161 Maximum Level Sum of a Binary Tree | Prepared | Prepared | Prepared | Prepared |
-| 700 Search in a Binary Search Tree | Prepared | Prepared | Prepared | Prepared |
-| 450 Delete Node in a BST | Prepared | Prepared | Prepared | Prepared |
+| 1372 Longest ZigZag Path in a Binary Tree | Accepted | Accepted | Accepted | Accepted |
+| 236 Lowest Common Ancestor of a Binary Tree | Accepted | Accepted | Accepted | Accepted |
+| 199 Binary Tree Right Side View | Accepted | Accepted | Accepted | Accepted |
+| 1161 Maximum Level Sum of a Binary Tree | Accepted | Accepted | Accepted | Accepted |
+| 700 Search in a Binary Search Tree | Accepted | Accepted | Accepted | Accepted |
+| 450 Delete Node in a BST | Accepted | Accepted | Accepted | Accepted |
 | 841 Keys and Rooms | Prepared | Prepared | Prepared | Prepared |
 | 547 Number of Provinces | Prepared | Prepared | Prepared | Prepared |
 | 1466 Reorder Routes to Make All Paths Lead to the City Zero | Prepared | Prepared | Prepared | Prepared |

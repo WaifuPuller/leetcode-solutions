@@ -12,7 +12,7 @@ A recursive search can return a target it finds in a subtree. If targets appear 
 
 ## Approach
 
-Return the node if it is empty or equals either target. Search both children. If both return a node, return the current node. Otherwise return the nonempty result.
+Build a map from each node to its parent until both targets are found. Store all ancestors of p in a set, then climb from q until reaching that set.
 
 ## Worked example
 
@@ -20,12 +20,12 @@ In a tree rooted at 3, with 5 in the left subtree and 1 in the right, the lowest
 
 ## Why it works
 
-When both subtrees contain a target, no lower node can contain both. If only one does, the answer lies in that subtree.
+The first ancestor of q also on p's ancestor chain is the lowest shared ancestor.
 
 ## Complexity
 
-O(n) time and O(h) recursion space.
+O(n) time and O(n) extra space for parent links and ancestors.
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

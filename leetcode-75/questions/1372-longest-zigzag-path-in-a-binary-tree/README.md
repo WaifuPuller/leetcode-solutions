@@ -12,7 +12,7 @@ A recursive traversal can return two lengths per node, one for starting left and
 
 ## Approach
 
-For each node, calculate the left-starting length from its left child's right-starting length, and vice versa. Track the largest length seen.
+Traverse the tree with a stack. For each node, track the lengths of paths arriving by a left or right edge. Moving in the opposite direction extends the path; moving in the same direction starts a new one.
 
 ## Worked example
 
@@ -20,12 +20,12 @@ For a root with a left child whose right child is a leaf, the left-right path ha
 
 ## Why it works
 
-After taking a left edge the next edge must be right. The child result supplies exactly that remaining path.
+Every ZigZag path ending at a child either extends the opposite-direction path at its parent or starts with that edge. Checking both children covers every possible ending.
 
 ## Complexity
 
-O(n) time and O(h) recursion space.
+O(n) time and O(h) stack space for a depth-first traversal of tree height h.
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
