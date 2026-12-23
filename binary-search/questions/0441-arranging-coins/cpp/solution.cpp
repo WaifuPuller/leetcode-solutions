@@ -1,0 +1,21 @@
+// Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+#include <bits/stdc++.h>
+using namespace std;
+
+using LL = long;
+
+class Solution {
+public:
+    int arrangeCoins(int n) {
+        LL left = 1, right = n;
+        while (left < right) {
+            LL mid = left + right + 1 >> 1;
+            LL s = (1 + mid) * mid >> 1;
+            if (n < s)
+                right = mid - 1;
+            else
+                left = mid;
+        }
+        return left;
+    }
+};
