@@ -1,0 +1,31 @@
+# Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+from collections import *
+from heapq import *
+from bisect import *
+from itertools import *
+from functools import *
+from math import *
+from typing import *
+import random
+from random import choice, randint, randrange, shuffle, sample
+import heapq
+import bisect
+import math
+import collections
+inf = float('inf')
+
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def sortedArrayToBST(self, nums: list[int]) -> Optional[TreeNode]:
+        def dfs(l: int, r: int) -> Optional[TreeNode]:
+            if l > r:
+                return None
+            mid = (l + r) >> 1
+            return TreeNode(nums[mid], dfs(l, mid - 1), dfs(mid + 1, r))
+
+        return dfs(0, len(nums) - 1)
