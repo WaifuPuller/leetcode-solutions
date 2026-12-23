@@ -15,5 +15,11 @@
 | 392 Is Subsequence | Accepted | Accepted | Accepted | Accepted |
 | 11 Container With Most Water | Accepted | Accepted | Accepted | Accepted |
 | 1679 Max Number of K-Sum Pairs | Accepted | Accepted | Accepted | Accepted |
+| 643 Maximum Average Subarray I | Prepared | Prepared | Prepared | Prepared |
+| 1456 Maximum Number of Vowels in a Substring of Given Length | Prepared | Prepared | Prepared | Prepared |
+| 1004 Max Consecutive Ones III | Prepared | Prepared | Prepared | Prepared |
+| 1493 Longest Subarray of 1's After Deleting One Element | Prepared | Prepared | Prepared | Prepared |
+| 1732 Find the Highest Altitude | Prepared | Prepared | Prepared | Prepared |
+| 724 Find Pivot Index | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
