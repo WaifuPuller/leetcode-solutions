@@ -34,3 +34,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0367.Valid%20Perfect%20Square/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. A perfect square is the sum of consecutive odd numbers starting at 1.
+2. Subtract 1, then 3, then 5, continuing while the remaining number is positive.
+3. If the remainder becomes exactly zero, the number is a square. A negative remainder means it is not.
+
+**Example.** For 9, subtract 1, 3 and 5 to reach zero. For 8, the last subtraction goes below zero.

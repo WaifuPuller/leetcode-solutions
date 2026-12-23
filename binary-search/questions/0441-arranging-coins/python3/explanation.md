@@ -49,3 +49,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0441.Arranging%20Coins/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. A staircase with k rows uses k times (k + 1) divided by 2 coins.
+2. Search for the largest k whose required number of coins is at most n.
+3. If the middle row count fits, keep it and search higher. Otherwise search lower.
+
+**Example.** For n = 8, 3 rows use 6 coins and 4 rows need 10, so return 3.

@@ -40,3 +40,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0069.Sqrt(x)/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. The integer square root is the largest integer whose square is at most x.
+2. Search between 0 and x, choosing the upper middle so the range always shrinks.
+3. Compare the middle with x divided by the middle using integer division. Keep it if its square fits, otherwise lower the right boundary.
+
+**Example.** For x = 8, 2 fits but 3 does not, so return 2.

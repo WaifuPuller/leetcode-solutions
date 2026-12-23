@@ -50,3 +50,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0275.H-Index%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. For a candidate h, look at the h-th largest citation in the sorted array.
+2. If that citation is at least h, then at least h papers meet the threshold.
+3. Search for the largest feasible h. Use an upper middle to avoid getting stuck.
+
+**Example.** For [0, 1, 3, 5, 6], three papers have at least three citations, so h is 3.

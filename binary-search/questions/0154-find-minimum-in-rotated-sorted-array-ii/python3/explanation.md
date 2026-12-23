@@ -51,3 +51,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0154.Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Compare the middle value with the current rightmost value.
+2. If the middle is larger, move left past it. If smaller, keep the middle as a possible minimum.
+3. If they are equal, remove only the rightmost position. Duplicates make it unsafe to discard an entire half.
+
+**Example.** For [2, 2, 2, 0, 1], repeated equal values may force several single-position moves.

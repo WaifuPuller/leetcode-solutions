@@ -26,3 +26,11 @@ For [[1, 3, 5], [7, 9, 11]] and target 9, the flat indices run from 0 to 5. The 
 Time is O(log(rows × columns)). Extra space is O(1).
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0074.Search%20a%202D%20Matrix/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Worked explanation
+
+1. Treat the matrix as one sorted list with rows placed end to end.
+2. Search indices from 0 through rows times columns minus 1. Convert a middle index to row by division and column by remainder.
+3. Compare the cell with the target and discard the half that cannot contain it.
+
+**Example.** In a matrix with 3 columns, flat index 4 means row 1, column 1 using zero-based indices.

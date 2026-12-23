@@ -48,3 +48,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1500-1599/1539.Kth%20Missing%20Positive%20Number/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. At index i, the number of missing positive integers before or at arr[i] is arr[i] minus i minus 1.
+2. Search for the first index where the missing count reaches k.
+3. Use the preceding value and the number of missing values still needed to calculate the answer. If the first value is already beyond k, return k.
+
+**Example.** For [2, 3, 4, 7] and k = 2, the missing values begin 1, 5, 6, so return 5.

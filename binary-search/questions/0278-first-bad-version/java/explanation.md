@@ -42,3 +42,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0278.First%20Bad%20Version/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. The version checker changes from good to bad at a single boundary.
+2. Check the middle version. If it is bad, keep it as a possible first bad version.
+3. If it is good, move left past it. When the boundaries meet, return that version.
+
+**Example.** For versions 1 through 5 with the first bad version 4, the search returns 4.

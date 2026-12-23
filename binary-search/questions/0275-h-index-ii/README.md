@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0275.H-Index%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. For a candidate h, look at the h-th largest citation in the sorted array.
+2. If that citation is at least h, then at least h papers meet the threshold.
+3. Search for the largest feasible h. Use an upper middle to avoid getting stuck.
+
+**Example.** For [0, 1, 3, 5, 6], three papers have at least three citations, so h is 3.

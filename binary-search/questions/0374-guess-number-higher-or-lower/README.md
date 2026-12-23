@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0374.Guess%20Number%20Higher%20or%20Lower/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. The supplied guess function reports whether a guess is too high, too low, or correct.
+2. Search the numbers from 1 through n. A too-low guess rules out that number and everything smaller.
+3. A too-high guess rules out that number and everything larger. Return the matching number.
+
+**Example.** For n = 10 and hidden number 6, guessing 5 tells us to search above 5.

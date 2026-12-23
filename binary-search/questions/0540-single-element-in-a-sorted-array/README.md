@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0540.Single%20Element%20in%20a%20Sorted%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Every number except one appears twice in adjacent positions.
+2. Before the single number, pairs begin at even indices. The index paired with mid is mid XOR 1.
+3. If the two values match, the single number is farther right. Otherwise keep the left half including mid.
+
+**Example.** For [1, 1, 2, 3, 3], index 2 does not match its partner at index 3, so return 2.

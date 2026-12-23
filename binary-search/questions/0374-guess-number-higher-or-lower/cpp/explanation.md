@@ -50,3 +50,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0374.Guess%20Number%20Higher%20or%20Lower/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. The supplied guess function reports whether a guess is too high, too low, or correct.
+2. Search the numbers from 1 through n. A too-low guess rules out that number and everything smaller.
+3. A too-high guess rules out that number and everything larger. Return the matching number.
+
+**Example.** For n = 10 and hidden number 6, guessing 5 tells us to search above 5.
