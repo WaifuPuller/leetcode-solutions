@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0153.Find%20Minimum%20in%20Rotated%20Sorted%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Compare the middle value with the last value of the original array.
+2. If the middle value is larger, the minimum is to its right. Otherwise the middle can be the minimum.
+3. Shrink the range until one position remains and return its value.
+
+**Example.** For [4, 5, 1, 2, 3], the middle value 1 is below the last value 3, so keep the left part including 1.

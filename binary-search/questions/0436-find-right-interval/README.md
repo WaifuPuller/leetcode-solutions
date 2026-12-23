@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0436.Find%20Right%20Interval/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Pair each interval start with its original index, then sort these pairs by start.
+2. For each interval, search for the first start at least as large as its end.
+3. If a start exists, put its original index in the answer. Otherwise leave -1.
+
+**Example.** For [[1, 2], [2, 3]], the first interval points to index 1 and the second has no right interval.

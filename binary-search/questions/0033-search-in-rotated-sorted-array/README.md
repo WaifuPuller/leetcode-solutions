@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0033.Search%20in%20Rotated%20Sorted%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. The array is sorted and then rotated, so one side of the middle is always in sorted order.
+2. Compare the first value with the middle value to determine which side contains the rotation.
+3. Check whether the target lies in the sorted side. Keep that side if it can contain the target, otherwise search the other side.
+
+**Example.** For [4, 5, 6, 0, 1, 2] and target 1, the sorted right portion contains the target.

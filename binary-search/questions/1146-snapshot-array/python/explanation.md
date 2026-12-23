@@ -50,3 +50,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1100-1199/1146.Snapshot%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Keep a history of snapshot IDs and values for each array index.
+2. Set records the current snapshot ID with the new value. Snap returns that ID and advances the counter.
+3. Get searches the index history for the latest ID at most the requested snapshot ID. Return 0 if there is no entry.
+
+**Example.** If index 0 is set to 5 before snapshot 0 and later to 8, reading snapshot 0 still returns 5.

@@ -32,3 +32,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0035.Search%20Insert%20Position/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. The insertion position is the first index whose value is at least the target.
+2. Keep a half-open search range. If the middle value is smaller, search to its right. Otherwise keep the middle and everything before it.
+3. When the range is empty, its left boundary is the insertion index, even when it equals the array length.
+
+**Example.** For [1, 3, 5] and 4, the answer is 2, between 3 and 5.

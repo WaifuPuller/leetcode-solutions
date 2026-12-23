@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0034.Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Find the first position containing a value at least equal to the target.
+2. Find the first position containing a value greater than the target. For integer inputs this is the insertion point for target + 1.
+3. If the two positions are equal, the target is absent. Otherwise the last matching index is one before the second position.
+
+**Example.** For [1, 2, 2, 4] and 2, the boundaries are 1 and 3, so return [1, 2].

@@ -54,3 +54,11 @@ Use a sample from the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0900-0999/0981.Time%20Based%20Key-Value%20Store/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Keep a separate list of timestamp and value pairs for each key.
+2. Set appends a pair. The problem guarantees increasing timestamps for a key.
+3. Get searches for the last timestamp at most the requested time. Return its value, or an empty string if no such pair exists.
+
+**Example.** For values at times 1 and 4, a lookup at time 3 returns the value from time 1.

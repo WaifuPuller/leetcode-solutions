@@ -40,3 +40,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0700-0799/0704.Binary%20Search/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Start with the whole sorted array. The left and right positions mark the possible answers.
+2. Compare the middle value with the target. If it is smaller, move left past it. Otherwise keep the middle as a possible first match.
+3. When the positions meet, check that the value equals the target. Return its index or -1.
+
+**Example.** For [1, 3, 5, 8] and 5, the middle value 3 rules out the first two positions.

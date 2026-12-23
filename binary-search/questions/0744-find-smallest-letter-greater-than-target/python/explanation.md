@@ -42,3 +42,11 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0700-0799/0744.Find%20Smallest%20Letter%20Greater%20Than%20Target/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Worked explanation
+
+1. Find the first letter strictly greater than the target.
+2. When a middle letter is less than or equal to the target, discard it and everything before it. Otherwise keep it as a candidate.
+3. If the answer lies past the last letter, wrap to index 0 using the remainder operation.
+
+**Example.** For [c, f, j] and j, the search reaches the end and returns c.

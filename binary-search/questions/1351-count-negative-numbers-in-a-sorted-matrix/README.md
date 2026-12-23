@@ -52,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/1300-1399/1351.Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked explanation
+
+1. Start at the bottom-left cell of the matrix.
+2. If the cell is nonnegative, move right because every cell above it in that column is also nonnegative.
+3. If it is negative, every cell to its right in that row is negative. Add that count and move up.
+
+**Example.** For [[2, 0, -1], [-1, -2, -3]], count three in the bottom row and one in the top row.
