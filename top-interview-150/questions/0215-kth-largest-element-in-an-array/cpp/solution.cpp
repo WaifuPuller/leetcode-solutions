@@ -1,0 +1,21 @@
+// Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int findKthLargest(vector<int>& nums, int k) {
+        unordered_map<int, int> cnt;
+        int m = INT_MIN;
+        for (int x : nums) {
+            ++cnt[x];
+            m = max(m, x);
+        }
+        for (int i = m;; --i) {
+            k -= cnt[i];
+            if (k <= 0) {
+                return i;
+            }
+        }
+    }
+};
