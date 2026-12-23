@@ -28,4 +28,4 @@ O(1) amortized time per call because each pair is pushed and popped once. O(n) s
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

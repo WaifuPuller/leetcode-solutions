@@ -68,14 +68,14 @@
 | 1143 Longest Common Subsequence | Accepted | Accepted | Accepted | Accepted |
 | 714 Best Time to Buy and Sell Stock with Transaction Fee | Accepted | Accepted | Accepted | Accepted |
 | 72 Edit Distance | Accepted | Accepted | Accepted | Accepted |
-| 338 Counting Bits | Prepared | Prepared | Prepared | Prepared |
-| 136 Single Number | Prepared | Prepared | Prepared | Prepared |
-| 1318 Minimum Flips to Make a OR b Equal to c | Prepared | Prepared | Prepared | Prepared |
-| 208 Implement Trie (Prefix Tree) | Prepared | Prepared | Prepared | Prepared |
-| 1268 Search Suggestions System | Prepared | Prepared | Prepared | Prepared |
-| 435 Non-overlapping Intervals | Prepared | Prepared | Prepared | Prepared |
-| 452 Minimum Number of Arrows to Burst Balloons | Prepared | Prepared | Prepared | Prepared |
-| 739 Daily Temperatures | Prepared | Prepared | Prepared | Prepared |
-| 901 Online Stock Span | Prepared | Prepared | Prepared | Prepared |
+| 338 Counting Bits | Accepted | Accepted | Accepted | Accepted |
+| 136 Single Number | Accepted | Accepted | Accepted | Accepted |
+| 1318 Minimum Flips to Make a OR b Equal to c | Accepted | Accepted | Accepted | Accepted |
+| 208 Implement Trie (Prefix Tree) | Accepted | Accepted | Accepted | Accepted |
+| 1268 Search Suggestions System | Accepted | Accepted | Accepted | Accepted |
+| 435 Non-overlapping Intervals | Accepted | Accepted | Accepted | Accepted |
+| 452 Minimum Number of Arrows to Burst Balloons | Accepted | Accepted | Accepted | Accepted |
+| 739 Daily Temperatures | Accepted | Accepted | Accepted | Accepted |
+| 901 Online Stock Span | Accepted | Accepted | Accepted | Accepted |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.

@@ -28,4 +28,4 @@ O(1) time and space for the fixed 31 bit positions used here.
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

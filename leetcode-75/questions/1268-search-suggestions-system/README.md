@@ -28,4 +28,4 @@ Sorting takes O(n log n) string comparisons. Each of m prefixes takes O(log n) c
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).
