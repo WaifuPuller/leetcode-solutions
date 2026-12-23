@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `simplifyPath` and names the values it receives. |
-| 21 | Stores or updates a value with `stk = []`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `s in path.split('/')`. Each iteration updates the loop variables. |
-| 23 | Checks `not s or s == '.'`. The following branch runs only when this test is true. |
-| 24 | Skips to the next loop iteration. |
-| 25 | Checks `s == '..'`. The following branch runs only when this test is true. |
-| 26 | Checks `stk`. The following branch runs only when this test is true. |
-| 27 | Evaluates or continues `stk.pop()`. Read it together with the surrounding lines to see how the result is used. |
-| 28 | Runs the alternative branch when the preceding condition was false. |
-| 29 | Evaluates or continues `stk.append(s)`. Read it together with the surrounding lines to see how the result is used. |
-| 30 | Ends this function and gives back `'/' + '/'.join(stk)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `simplifyPath` and names the values it receives. |
+| 19 | Stores or updates a value with `stk = []`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `s in path.split('/')`. Each iteration updates the loop variables. |
+| 21 | Checks `not s or s == '.'`. The following branch runs only when this test is true. |
+| 22 | Skips to the next loop iteration. |
+| 23 | Checks `s == '..'`. The following branch runs only when this test is true. |
+| 24 | Checks `stk`. The following branch runs only when this test is true. |
+| 25 | Evaluates or continues `stk.pop()`. Read it together with the surrounding lines to see how the result is used. |
+| 26 | Runs the alternative branch when the preceding condition was false. |
+| 27 | Evaluates or continues `stk.append(s)`. Read it together with the surrounding lines to see how the result is used. |
+| 28 | Ends this function and gives back `'/' + '/'.join(stk)`. |
 
 ## Practice a trace
 

@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,35 +29,33 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `calculate` and names the values it receives. |
-| 21 | Stores or updates a value with `stk = []`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `ans, sign = (0, 1)`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `i, n = (0, len(s))`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps while `i < n` remains true. |
-| 25 | Checks `s[i].isdigit()`. The following branch runs only when this test is true. |
-| 26 | Stores or updates a value with `x = 0`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `j = i`. The expression on the right is evaluated before assignment. |
-| 28 | Repeats the enclosed steps while `j < n and s[j].isdigit()` remains true. |
-| 29 | Stores or updates a value with `x = x * 10 + int(s[j])`. The expression on the right is evaluated before assignment. |
-| 30 | Updates a value in place using `j += 1`. |
-| 31 | Updates a value in place using `ans += sign * x`. |
-| 32 | Stores or updates a value with `i = j - 1`. The expression on the right is evaluated before assignment. |
-| 33 | Checks `s[i] == '+'`. The following branch runs only when this test is true. |
-| 34 | Stores or updates a value with `sign = 1`. The expression on the right is evaluated before assignment. |
-| 35 | Checks `s[i] == '-'`. The following branch runs only when this test is true. |
-| 36 | Stores or updates a value with `sign = -1`. The expression on the right is evaluated before assignment. |
-| 37 | Checks `s[i] == '('`. The following branch runs only when this test is true. |
-| 38 | Evaluates or continues `stk.append(ans)`. Read it together with the surrounding lines to see how the result is used. |
-| 39 | Evaluates or continues `stk.append(sign)`. Read it together with the surrounding lines to see how the result is used. |
-| 40 | Stores or updates a value with `ans, sign = (0, 1)`. The expression on the right is evaluated before assignment. |
-| 41 | Checks `s[i] == ')'`. The following branch runs only when this test is true. |
-| 42 | Stores or updates a value with `ans = stk.pop() * ans + stk.pop()`. The expression on the right is evaluated before assignment. |
-| 43 | Updates a value in place using `i += 1`. |
-| 44 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `calculate` and names the values it receives. |
+| 19 | Stores or updates a value with `stk = []`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `ans, sign = (0, 1)`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `i, n = (0, len(s))`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps while `i < n` remains true. |
+| 23 | Checks `s[i].isdigit()`. The following branch runs only when this test is true. |
+| 24 | Stores or updates a value with `x = 0`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `j = i`. The expression on the right is evaluated before assignment. |
+| 26 | Repeats the enclosed steps while `j < n and s[j].isdigit()` remains true. |
+| 27 | Stores or updates a value with `x = x * 10 + int(s[j])`. The expression on the right is evaluated before assignment. |
+| 28 | Updates a value in place using `j += 1`. |
+| 29 | Updates a value in place using `ans += sign * x`. |
+| 30 | Stores or updates a value with `i = j - 1`. The expression on the right is evaluated before assignment. |
+| 31 | Checks `s[i] == '+'`. The following branch runs only when this test is true. |
+| 32 | Stores or updates a value with `sign = 1`. The expression on the right is evaluated before assignment. |
+| 33 | Checks `s[i] == '-'`. The following branch runs only when this test is true. |
+| 34 | Stores or updates a value with `sign = -1`. The expression on the right is evaluated before assignment. |
+| 35 | Checks `s[i] == '('`. The following branch runs only when this test is true. |
+| 36 | Evaluates or continues `stk.append(ans)`. Read it together with the surrounding lines to see how the result is used. |
+| 37 | Evaluates or continues `stk.append(sign)`. Read it together with the surrounding lines to see how the result is used. |
+| 38 | Stores or updates a value with `ans, sign = (0, 1)`. The expression on the right is evaluated before assignment. |
+| 39 | Checks `s[i] == ')'`. The following branch runs only when this test is true. |
+| 40 | Stores or updates a value with `ans = stk.pop() * ans + stk.pop()`. The expression on the right is evaluated before assignment. |
+| 41 | Updates a value in place using `i += 1`. |
+| 42 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

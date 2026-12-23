@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,28 +29,26 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `minWindow` and names the values it receives. |
-| 21 | Stores or updates a value with `need = Counter(t)`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `window = Counter()`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `cnt = l = 0`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `k, mi = (-1, inf)`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps using `r, c in enumerate(s)`. Each iteration updates the loop variables. |
-| 26 | Updates a value in place using `window[c] += 1`. |
-| 27 | Checks `need[c] >= window[c]`. The following branch runs only when this test is true. |
-| 28 | Updates a value in place using `cnt += 1`. |
-| 29 | Repeats the enclosed steps while `cnt == len(t)` remains true. |
-| 30 | Checks `r - l + 1 < mi`. The following branch runs only when this test is true. |
-| 31 | Stores or updates a value with `mi = r - l + 1`. The expression on the right is evaluated before assignment. |
-| 32 | Stores or updates a value with `k = l`. The expression on the right is evaluated before assignment. |
-| 33 | Checks `need[s[l]] >= window[s[l]]`. The following branch runs only when this test is true. |
-| 34 | Updates a value in place using `cnt -= 1`. |
-| 35 | Updates a value in place using `window[s[l]] -= 1`. |
-| 36 | Updates a value in place using `l += 1`. |
-| 37 | Ends this function and gives back `'' if k < 0 else s[k:k + mi]`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `minWindow` and names the values it receives. |
+| 19 | Stores or updates a value with `need = Counter(t)`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `window = Counter()`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `cnt = l = 0`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `k, mi = (-1, inf)`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps using `r, c in enumerate(s)`. Each iteration updates the loop variables. |
+| 24 | Updates a value in place using `window[c] += 1`. |
+| 25 | Checks `need[c] >= window[c]`. The following branch runs only when this test is true. |
+| 26 | Updates a value in place using `cnt += 1`. |
+| 27 | Repeats the enclosed steps while `cnt == len(t)` remains true. |
+| 28 | Checks `r - l + 1 < mi`. The following branch runs only when this test is true. |
+| 29 | Stores or updates a value with `mi = r - l + 1`. The expression on the right is evaluated before assignment. |
+| 30 | Stores or updates a value with `k = l`. The expression on the right is evaluated before assignment. |
+| 31 | Checks `need[s[l]] >= window[s[l]]`. The following branch runs only when this test is true. |
+| 32 | Updates a value in place using `cnt -= 1`. |
+| 33 | Updates a value in place using `window[s[l]] -= 1`. |
+| 34 | Updates a value in place using `l += 1`. |
+| 35 | Ends this function and gives back `'' if k < 0 else s[k:k + mi]`. |
 
 ## Practice a trace
 

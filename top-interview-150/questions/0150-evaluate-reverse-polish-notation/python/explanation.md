@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,9 +29,8 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Makes names from a library or namespace available to the solution. |
 | 18 | Defines a type that groups related data and operations. |
 | 20 | Defines the function `evalRPN` and names the values it receives. |
 | 21 | Stores or updates a value with `nums = []`. The expression on the right is evaluated before assignment. |
@@ -45,7 +45,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 30 | Checks `t == '*'`. The following branch runs only when this test is true. |
 | 31 | Updates a value in place using `nums[-2] *= nums[-1]`. |
 | 32 | Runs the alternative branch when the preceding condition was false. |
-| 33 | Stores or updates a value with `nums[-2] = int(nums[-2] / nums[-1])`. The expression on the right is evaluated before assignment. |
+| 33 | Stores or updates a value with `nums[-2] = int(truediv(nums[-2], nums[-1]))`. The expression on the right is evaluated before assignment. |
 | 34 | Evaluates or continues `nums.pop()`. Read it together with the surrounding lines to see how the result is used. |
 | 35 | Ends this function and gives back `nums[0]`. |
 

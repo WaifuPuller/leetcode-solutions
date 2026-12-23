@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -14,6 +12,8 @@ import bisect
 import math
 import collections
 inf = float('inf')
+
+from operator import truediv
 
 class Solution:
 
@@ -30,6 +30,6 @@ class Solution:
                 elif t == '*':
                     nums[-2] *= nums[-1]
                 else:
-                    nums[-2] = int(nums[-2] / nums[-1])
+                    nums[-2] = int(truediv(nums[-2], nums[-1]))
                 nums.pop()
         return nums[0]

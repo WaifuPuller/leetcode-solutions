@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,27 +29,25 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `spiralOrder` and names the values it receives. |
-| 21 | Stores or updates a value with `m, n = (len(matrix), len(matrix[0]))`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `dirs = (0, 1, 0, -1, 0)`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `i = j = k = 0`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps using `_ in range(m * n)`. Each iteration updates the loop variables. |
-| 26 | Evaluates or continues `ans.append(matrix[i][j])`. Read it together with the surrounding lines to see how the result is used. |
-| 27 | Updates a value in place using `matrix[i][j] += 300`. |
-| 28 | Stores or updates a value with `x, y = (i + dirs[k], j + dirs[k + 1])`. The expression on the right is evaluated before assignment. |
-| 29 | Checks `x < 0 or x >= m or y < 0 or (y >= n) or (matrix[x][y] > 100)`. The following branch runs only when this test is true. |
-| 30 | Stores or updates a value with `k = (k + 1) % 4`. The expression on the right is evaluated before assignment. |
-| 31 | Updates a value in place using `i += dirs[k]`. |
-| 32 | Updates a value in place using `j += dirs[k + 1]`. |
-| 33 | Repeats the enclosed steps using `i in range(m)`. Each iteration updates the loop variables. |
-| 34 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
-| 35 | Updates a value in place using `matrix[i][j] -= 300`. |
-| 36 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `spiralOrder` and names the values it receives. |
+| 19 | Stores or updates a value with `m, n = (len(matrix), len(matrix[0]))`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `dirs = (0, 1, 0, -1, 0)`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `i = j = k = 0`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps using `_ in range(m * n)`. Each iteration updates the loop variables. |
+| 24 | Evaluates or continues `ans.append(matrix[i][j])`. Read it together with the surrounding lines to see how the result is used. |
+| 25 | Updates a value in place using `matrix[i][j] += 300`. |
+| 26 | Stores or updates a value with `x, y = (i + dirs[k], j + dirs[k + 1])`. The expression on the right is evaluated before assignment. |
+| 27 | Checks `x < 0 or x >= m or y < 0 or (y >= n) or (matrix[x][y] > 100)`. The following branch runs only when this test is true. |
+| 28 | Stores or updates a value with `k = (k + 1) % 4`. The expression on the right is evaluated before assignment. |
+| 29 | Updates a value in place using `i += dirs[k]`. |
+| 30 | Updates a value in place using `j += dirs[k + 1]`. |
+| 31 | Repeats the enclosed steps using `i in range(m)`. Each iteration updates the loop variables. |
+| 32 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
+| 33 | Updates a value in place using `matrix[i][j] -= 300`. |
+| 34 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,28 +29,26 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `setZeroes` and names the values it receives. |
-| 21 | Stores or updates a value with `m, n = (len(matrix), len(matrix[0]))`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `i0 = any((v == 0 for v in matrix[0]))`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `j0 = any((matrix[i][0] == 0 for i in range(m)))`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
-| 25 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
-| 26 | Checks `matrix[i][j] == 0`. The following branch runs only when this test is true. |
-| 27 | Stores or updates a value with `matrix[i][0] = matrix[0][j] = 0`. The expression on the right is evaluated before assignment. |
-| 28 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
-| 29 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
-| 30 | Checks `matrix[i][0] == 0 or matrix[0][j] == 0`. The following branch runs only when this test is true. |
-| 31 | Stores or updates a value with `matrix[i][j] = 0`. The expression on the right is evaluated before assignment. |
-| 32 | Checks `i0`. The following branch runs only when this test is true. |
-| 33 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
-| 34 | Stores or updates a value with `matrix[0][j] = 0`. The expression on the right is evaluated before assignment. |
-| 35 | Checks `j0`. The following branch runs only when this test is true. |
-| 36 | Repeats the enclosed steps using `i in range(m)`. Each iteration updates the loop variables. |
-| 37 | Stores or updates a value with `matrix[i][0] = 0`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `setZeroes` and names the values it receives. |
+| 19 | Stores or updates a value with `m, n = (len(matrix), len(matrix[0]))`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `i0 = any((v == 0 for v in matrix[0]))`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `j0 = any((matrix[i][0] == 0 for i in range(m)))`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
+| 23 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
+| 24 | Checks `matrix[i][j] == 0`. The following branch runs only when this test is true. |
+| 25 | Stores or updates a value with `matrix[i][0] = matrix[0][j] = 0`. The expression on the right is evaluated before assignment. |
+| 26 | Repeats the enclosed steps using `i in range(1, m)`. Each iteration updates the loop variables. |
+| 27 | Repeats the enclosed steps using `j in range(1, n)`. Each iteration updates the loop variables. |
+| 28 | Checks `matrix[i][0] == 0 or matrix[0][j] == 0`. The following branch runs only when this test is true. |
+| 29 | Stores or updates a value with `matrix[i][j] = 0`. The expression on the right is evaluated before assignment. |
+| 30 | Checks `i0`. The following branch runs only when this test is true. |
+| 31 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
+| 32 | Stores or updates a value with `matrix[0][j] = 0`. The expression on the right is evaluated before assignment. |
+| 33 | Checks `j0`. The following branch runs only when this test is true. |
+| 34 | Repeats the enclosed steps using `i in range(m)`. Each iteration updates the loop variables. |
+| 35 | Stores or updates a value with `matrix[i][0] = 0`. The expression on the right is evaluated before assignment. |
 
 ## Practice a trace
 

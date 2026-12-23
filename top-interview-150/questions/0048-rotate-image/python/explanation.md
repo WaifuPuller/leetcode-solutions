@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,18 +29,16 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `rotate` and names the values it receives. |
-| 21 | Stores or updates a value with `n = len(matrix)`. The expression on the right is evaluated before assignment. |
-| 22 | Repeats the enclosed steps using `i in range(n >> 1)`. Each iteration updates the loop variables. |
-| 23 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
-| 24 | Stores or updates a value with `matrix[i][j], matrix[n - i - 1][j] = (matrix[n - i - 1][j], matrix[i][j])`. The expression on the right is evaluated before assignment. |
-| 25 | Repeats the enclosed steps using `i in range(n)`. Each iteration updates the loop variables. |
-| 26 | Repeats the enclosed steps using `j in range(i)`. Each iteration updates the loop variables. |
-| 27 | Stores or updates a value with `matrix[i][j], matrix[j][i] = (matrix[j][i], matrix[i][j])`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `rotate` and names the values it receives. |
+| 19 | Stores or updates a value with `n = len(matrix)`. The expression on the right is evaluated before assignment. |
+| 20 | Repeats the enclosed steps using `i in range(n >> 1)`. Each iteration updates the loop variables. |
+| 21 | Repeats the enclosed steps using `j in range(n)`. Each iteration updates the loop variables. |
+| 22 | Stores or updates a value with `matrix[i][j], matrix[n - i - 1][j] = (matrix[n - i - 1][j], matrix[i][j])`. The expression on the right is evaluated before assignment. |
+| 23 | Repeats the enclosed steps using `i in range(n)`. Each iteration updates the loop variables. |
+| 24 | Repeats the enclosed steps using `j in range(i)`. Each iteration updates the loop variables. |
+| 25 | Stores or updates a value with `matrix[i][j], matrix[j][i] = (matrix[j][i], matrix[i][j])`. The expression on the right is evaluated before assignment. |
 
 ## Practice a trace
 

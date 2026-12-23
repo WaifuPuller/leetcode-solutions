@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,28 +29,26 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `insert` and names the values it receives. |
-| 21 | Stores or updates a value with `st, ed = newInterval`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `insert = False`. The expression on the right is evaluated before assignment. |
-| 24 | Repeats the enclosed steps using `s, e in intervals`. Each iteration updates the loop variables. |
-| 25 | Checks `ed < s`. The following branch runs only when this test is true. |
-| 26 | Checks `not insert`. The following branch runs only when this test is true. |
-| 27 | Evaluates or continues `ans.append([st, ed])`. Read it together with the surrounding lines to see how the result is used. |
-| 28 | Stores or updates a value with `insert = True`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `insert` and names the values it receives. |
+| 19 | Stores or updates a value with `st, ed = newInterval`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `insert = False`. The expression on the right is evaluated before assignment. |
+| 22 | Repeats the enclosed steps using `s, e in intervals`. Each iteration updates the loop variables. |
+| 23 | Checks `ed < s`. The following branch runs only when this test is true. |
+| 24 | Checks `not insert`. The following branch runs only when this test is true. |
+| 25 | Evaluates or continues `ans.append([st, ed])`. Read it together with the surrounding lines to see how the result is used. |
+| 26 | Stores or updates a value with `insert = True`. The expression on the right is evaluated before assignment. |
+| 27 | Evaluates or continues `ans.append([s, e])`. Read it together with the surrounding lines to see how the result is used. |
+| 28 | Checks `e < st`. The following branch runs only when this test is true. |
 | 29 | Evaluates or continues `ans.append([s, e])`. Read it together with the surrounding lines to see how the result is used. |
-| 30 | Checks `e < st`. The following branch runs only when this test is true. |
-| 31 | Evaluates or continues `ans.append([s, e])`. Read it together with the surrounding lines to see how the result is used. |
-| 32 | Runs the alternative branch when the preceding condition was false. |
-| 33 | Stores or updates a value with `st = min(st, s)`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `ed = max(ed, e)`. The expression on the right is evaluated before assignment. |
-| 35 | Checks `not insert`. The following branch runs only when this test is true. |
-| 36 | Evaluates or continues `ans.append([st, ed])`. Read it together with the surrounding lines to see how the result is used. |
-| 37 | Ends this function and gives back `ans`. |
+| 30 | Runs the alternative branch when the preceding condition was false. |
+| 31 | Stores or updates a value with `st = min(st, s)`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `ed = max(ed, e)`. The expression on the right is evaluated before assignment. |
+| 33 | Checks `not insert`. The following branch runs only when this test is true. |
+| 34 | Evaluates or continues `ans.append([st, ed])`. Read it together with the surrounding lines to see how the result is used. |
+| 35 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

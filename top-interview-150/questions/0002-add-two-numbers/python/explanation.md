@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,21 +29,19 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `addTwoNumbers` and names the values it receives. |
-| 21 | Stores or updates a value with `dummy = ListNode()`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `carry, curr = (0, dummy)`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps while `l1 or l2 or carry` remains true. |
-| 24 | Stores or updates a value with `s = (l1.val if l1 else 0) + (l2.val if l2 else 0) + carry`. The expression on the right is evaluated before assignment. |
-| 25 | Stores or updates a value with `carry, val = divmod(s, 10)`. The expression on the right is evaluated before assignment. |
-| 26 | Stores or updates a value with `curr.next = ListNode(val)`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `curr = curr.next`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `l1 = l1.next if l1 else None`. The expression on the right is evaluated before assignment. |
-| 29 | Stores or updates a value with `l2 = l2.next if l2 else None`. The expression on the right is evaluated before assignment. |
-| 30 | Ends this function and gives back `dummy.next`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `addTwoNumbers` and names the values it receives. |
+| 19 | Stores or updates a value with `dummy = ListNode()`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `carry, curr = (0, dummy)`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps while `l1 or l2 or carry` remains true. |
+| 22 | Stores or updates a value with `s = (l1.val if l1 else 0) + (l2.val if l2 else 0) + carry`. The expression on the right is evaluated before assignment. |
+| 23 | Stores or updates a value with `carry, val = divmod(s, 10)`. The expression on the right is evaluated before assignment. |
+| 24 | Stores or updates a value with `curr.next = ListNode(val)`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `curr = curr.next`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `l1 = l1.next if l1 else None`. The expression on the right is evaluated before assignment. |
+| 27 | Stores or updates a value with `l2 = l2.next if l2 else None`. The expression on the right is evaluated before assignment. |
+| 28 | Ends this function and gives back `dummy.next`. |
 
 ## Practice a trace
 
