@@ -28,4 +28,4 @@ O(n + L·d) time as an upper bound for repeated copying, where L is output lengt
 
 ## Languages
 
-See each language folder for code and line-by-line explanations. Submission status is tracked in [Progress](../../PROGRESS.md).
+All four languages were accepted on LeetCode. See [Progress](../../PROGRESS.md).

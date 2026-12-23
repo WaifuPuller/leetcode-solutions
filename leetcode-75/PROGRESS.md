@@ -26,11 +26,17 @@
 | 1657 Determine if Two Strings Are Close | Accepted | Accepted | Accepted | Accepted |
 | 2352 Equal Row and Column Pairs | Accepted | Accepted | Accepted | Accepted |
 | 2390 Removing Stars From a String | Accepted | Accepted | Accepted | Accepted |
-| 735 Asteroid Collision | Prepared | Prepared | Prepared | Prepared |
-| 394 Decode String | Prepared | Prepared | Prepared | Prepared |
-| 933 Number of Recent Calls | Prepared | Prepared | Prepared | Prepared |
-| 649 Dota2 Senate | Prepared | Prepared | Prepared | Prepared |
-| 2095 Delete the Middle Node of a Linked List | Prepared | Prepared | Prepared | Prepared |
-| 328 Odd Even Linked List | Prepared | Prepared | Prepared | Prepared |
+| 735 Asteroid Collision | Accepted | Accepted | Accepted | Accepted |
+| 394 Decode String | Accepted | Accepted | Accepted | Accepted |
+| 933 Number of Recent Calls | Accepted | Accepted | Accepted | Accepted |
+| 649 Dota2 Senate | Accepted | Accepted | Accepted | Accepted |
+| 2095 Delete the Middle Node of a Linked List | Accepted | Accepted | Accepted | Accepted |
+| 328 Odd Even Linked List | Accepted | Accepted | Accepted | Accepted |
+| 206 Reverse Linked List | Prepared | Prepared | Prepared | Prepared |
+| 2130 Maximum Twin Sum of a Linked List | Prepared | Prepared | Prepared | Prepared |
+| 104 Maximum Depth of Binary Tree | Prepared | Prepared | Prepared | Prepared |
+| 872 Leaf-Similar Trees | Prepared | Prepared | Prepared | Prepared |
+| 1448 Count Good Nodes in Binary Tree | Prepared | Prepared | Prepared | Prepared |
+| 437 Path Sum III | Prepared | Prepared | Prepared | Prepared |
 
 Accepted means LeetCode returned Accepted for that language. Prepared means the code and explanations are ready and submission is pending.
