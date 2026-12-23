@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,32 +29,30 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `snakesAndLadders` and names the values it receives. |
-| 21 | Stores or updates a value with `n = len(board)`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `q = deque([1])`. The expression on the right is evaluated before assignment. |
-| 23 | Stores or updates a value with `vis = {1}`. The expression on the right is evaluated before assignment. |
-| 24 | Stores or updates a value with `ans = 0`. The expression on the right is evaluated before assignment. |
-| 25 | Stores or updates a value with `m = n * n`. The expression on the right is evaluated before assignment. |
-| 26 | Repeats the enclosed steps while `q` remains true. |
-| 27 | Repeats the enclosed steps using `_ in range(len(q))`. Each iteration updates the loop variables. |
-| 28 | Stores or updates a value with `x = q.popleft()`. The expression on the right is evaluated before assignment. |
-| 29 | Checks `x == m`. The following branch runs only when this test is true. |
-| 30 | Ends this function and gives back `ans`. |
-| 31 | Repeats the enclosed steps using `y in range(x + 1, min(x + 6, m) + 1)`. Each iteration updates the loop variables. |
-| 32 | Stores or updates a value with `i, j = divmod(y - 1, n)`. The expression on the right is evaluated before assignment. |
-| 33 | Checks `i & 1`. The following branch runs only when this test is true. |
-| 34 | Stores or updates a value with `j = n - j - 1`. The expression on the right is evaluated before assignment. |
-| 35 | Stores or updates a value with `i = n - i - 1`. The expression on the right is evaluated before assignment. |
-| 36 | Stores or updates a value with `z = y if board[i][j] == -1 else board[i][j]`. The expression on the right is evaluated before assignment. |
-| 37 | Checks `z not in vis`. The following branch runs only when this test is true. |
-| 38 | Evaluates or continues `vis.add(z)`. Read it together with the surrounding lines to see how the result is used. |
-| 39 | Evaluates or continues `q.append(z)`. Read it together with the surrounding lines to see how the result is used. |
-| 40 | Updates a value in place using `ans += 1`. |
-| 41 | Ends this function and gives back `-1`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `snakesAndLadders` and names the values it receives. |
+| 19 | Stores or updates a value with `n = len(board)`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `q = deque([1])`. The expression on the right is evaluated before assignment. |
+| 21 | Stores or updates a value with `vis = {1}`. The expression on the right is evaluated before assignment. |
+| 22 | Stores or updates a value with `ans = 0`. The expression on the right is evaluated before assignment. |
+| 23 | Stores or updates a value with `m = n * n`. The expression on the right is evaluated before assignment. |
+| 24 | Repeats the enclosed steps while `q` remains true. |
+| 25 | Repeats the enclosed steps using `_ in range(len(q))`. Each iteration updates the loop variables. |
+| 26 | Stores or updates a value with `x = q.popleft()`. The expression on the right is evaluated before assignment. |
+| 27 | Checks `x == m`. The following branch runs only when this test is true. |
+| 28 | Ends this function and gives back `ans`. |
+| 29 | Repeats the enclosed steps using `y in range(x + 1, min(x + 6, m) + 1)`. Each iteration updates the loop variables. |
+| 30 | Stores or updates a value with `i, j = divmod(y - 1, n)`. The expression on the right is evaluated before assignment. |
+| 31 | Checks `i & 1`. The following branch runs only when this test is true. |
+| 32 | Stores or updates a value with `j = n - j - 1`. The expression on the right is evaluated before assignment. |
+| 33 | Stores or updates a value with `i = n - i - 1`. The expression on the right is evaluated before assignment. |
+| 34 | Stores or updates a value with `z = y if board[i][j] == -1 else board[i][j]`. The expression on the right is evaluated before assignment. |
+| 35 | Checks `z not in vis`. The following branch runs only when this test is true. |
+| 36 | Evaluates or continues `vis.add(z)`. Read it together with the surrounding lines to see how the result is used. |
+| 37 | Evaluates or continues `q.append(z)`. Read it together with the surrounding lines to see how the result is used. |
+| 38 | Updates a value in place using `ans += 1`. |
+| 39 | Ends this function and gives back `-1`. |
 
 ## Practice a trace
 

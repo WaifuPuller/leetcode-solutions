@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -14,6 +12,8 @@ import bisect
 import math
 import collections
 inf = float('inf')
+
+from operator import truediv
 
 class Solution:
 
@@ -35,5 +35,5 @@ class Solution:
             if pa == pb:
                 continue
             p[pa] = pb
-            w[pa] = w[b] * v / w[a]
-        return [-1 if c not in p or d not in p or find(c) != find(d) else w[c] / w[d] for c, d in queries]
+            w[pa] = truediv(w[b] * v, w[a])
+        return [-1 if c not in p or d not in p or find(c) != find(d) else truediv(w[c], w[d]) for c, d in queries]

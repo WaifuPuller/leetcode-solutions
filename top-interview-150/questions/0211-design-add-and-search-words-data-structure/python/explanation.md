@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,39 +29,37 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `__init__` and names the values it receives. |
-| 21 | Stores or updates a value with `self.children = [None] * 26`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `self.is_end = False`. The expression on the right is evaluated before assignment. |
-| 24 | Defines a type that groups related data and operations. |
-| 26 | Defines the function `__init__` and names the values it receives. |
-| 27 | Stores or updates a value with `self.trie = Trie()`. The expression on the right is evaluated before assignment. |
-| 29 | Defines the function `addWord` and names the values it receives. |
-| 30 | Stores or updates a value with `node = self.trie`. The expression on the right is evaluated before assignment. |
-| 31 | Repeats the enclosed steps using `c in word`. Each iteration updates the loop variables. |
-| 32 | Stores or updates a value with `idx = ord(c) - ord('a')`. The expression on the right is evaluated before assignment. |
-| 33 | Checks `node.children[idx] is None`. The following branch runs only when this test is true. |
-| 34 | Stores or updates a value with `node.children[idx] = Trie()`. The expression on the right is evaluated before assignment. |
-| 35 | Stores or updates a value with `node = node.children[idx]`. The expression on the right is evaluated before assignment. |
-| 36 | Stores or updates a value with `node.is_end = True`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `__init__` and names the values it receives. |
+| 19 | Stores or updates a value with `self.children = [None] * 26`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `self.is_end = False`. The expression on the right is evaluated before assignment. |
+| 22 | Defines a type that groups related data and operations. |
+| 24 | Defines the function `__init__` and names the values it receives. |
+| 25 | Stores or updates a value with `self.trie = Trie()`. The expression on the right is evaluated before assignment. |
+| 27 | Defines the function `addWord` and names the values it receives. |
+| 28 | Stores or updates a value with `node = self.trie`. The expression on the right is evaluated before assignment. |
+| 29 | Repeats the enclosed steps using `c in word`. Each iteration updates the loop variables. |
+| 30 | Stores or updates a value with `idx = ord(c) - ord('a')`. The expression on the right is evaluated before assignment. |
+| 31 | Checks `node.children[idx] is None`. The following branch runs only when this test is true. |
+| 32 | Stores or updates a value with `node.children[idx] = Trie()`. The expression on the right is evaluated before assignment. |
+| 33 | Stores or updates a value with `node = node.children[idx]`. The expression on the right is evaluated before assignment. |
+| 34 | Stores or updates a value with `node.is_end = True`. The expression on the right is evaluated before assignment. |
+| 36 | Defines the function `search` and names the values it receives. |
 | 38 | Defines the function `search` and names the values it receives. |
-| 40 | Defines the function `search` and names the values it receives. |
-| 41 | Repeats the enclosed steps using `i in range(len(word))`. Each iteration updates the loop variables. |
-| 42 | Stores or updates a value with `c = word[i]`. The expression on the right is evaluated before assignment. |
-| 43 | Stores or updates a value with `idx = ord(c) - ord('a')`. The expression on the right is evaluated before assignment. |
-| 44 | Checks `c != '.' and node.children[idx] is None`. The following branch runs only when this test is true. |
-| 45 | Ends this function and gives back `False`. |
-| 46 | Checks `c == '.'`. The following branch runs only when this test is true. |
-| 47 | Repeats the enclosed steps using `child in node.children`. Each iteration updates the loop variables. |
-| 48 | Checks `child is not None and search(word[i + 1:], child)`. The following branch runs only when this test is true. |
-| 49 | Ends this function and gives back `True`. |
-| 50 | Ends this function and gives back `False`. |
-| 51 | Stores or updates a value with `node = node.children[idx]`. The expression on the right is evaluated before assignment. |
-| 52 | Ends this function and gives back `node.is_end`. |
-| 53 | Ends this function and gives back `search(word, self.trie)`. |
+| 39 | Repeats the enclosed steps using `i in range(len(word))`. Each iteration updates the loop variables. |
+| 40 | Stores or updates a value with `c = word[i]`. The expression on the right is evaluated before assignment. |
+| 41 | Stores or updates a value with `idx = ord(c) - ord('a')`. The expression on the right is evaluated before assignment. |
+| 42 | Checks `c != '.' and node.children[idx] is None`. The following branch runs only when this test is true. |
+| 43 | Ends this function and gives back `False`. |
+| 44 | Checks `c == '.'`. The following branch runs only when this test is true. |
+| 45 | Repeats the enclosed steps using `child in node.children`. Each iteration updates the loop variables. |
+| 46 | Checks `child is not None and search(word[i + 1:], child)`. The following branch runs only when this test is true. |
+| 47 | Ends this function and gives back `True`. |
+| 48 | Ends this function and gives back `False`. |
+| 49 | Stores or updates a value with `node = node.children[idx]`. The expression on the right is evaluated before assignment. |
+| 50 | Ends this function and gives back `node.is_end`. |
+| 51 | Ends this function and gives back `search(word, self.trie)`. |
 
 ## Practice a trace
 

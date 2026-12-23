@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,23 +29,21 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `minMutation` and names the values it receives. |
-| 21 | Stores or updates a value with `q = deque([(startGene, 0)])`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `vis = {startGene}`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps while `q` remains true. |
-| 24 | Stores or updates a value with `gene, depth = q.popleft()`. The expression on the right is evaluated before assignment. |
-| 25 | Checks `gene == endGene`. The following branch runs only when this test is true. |
-| 26 | Ends this function and gives back `depth`. |
-| 27 | Repeats the enclosed steps using `nxt in bank`. Each iteration updates the loop variables. |
-| 28 | Stores or updates a value with `diff = sum((a != b for a, b in zip(gene, nxt)))`. The expression on the right is evaluated before assignment. |
-| 29 | Checks `diff == 1 and nxt not in vis`. The following branch runs only when this test is true. |
-| 30 | Evaluates or continues `q.append((nxt, depth + 1))`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Evaluates or continues `vis.add(nxt)`. Read it together with the surrounding lines to see how the result is used. |
-| 32 | Ends this function and gives back `-1`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `minMutation` and names the values it receives. |
+| 19 | Stores or updates a value with `q = deque([(startGene, 0)])`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `vis = {startGene}`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps while `q` remains true. |
+| 22 | Stores or updates a value with `gene, depth = q.popleft()`. The expression on the right is evaluated before assignment. |
+| 23 | Checks `gene == endGene`. The following branch runs only when this test is true. |
+| 24 | Ends this function and gives back `depth`. |
+| 25 | Repeats the enclosed steps using `nxt in bank`. Each iteration updates the loop variables. |
+| 26 | Stores or updates a value with `diff = sum((a != b for a, b in zip(gene, nxt)))`. The expression on the right is evaluated before assignment. |
+| 27 | Checks `diff == 1 and nxt not in vis`. The following branch runs only when this test is true. |
+| 28 | Evaluates or continues `q.append((nxt, depth + 1))`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Evaluates or continues `vis.add(nxt)`. Read it together with the surrounding lines to see how the result is used. |
+| 30 | Ends this function and gives back `-1`. |
 
 ## Practice a trace
 

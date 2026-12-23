@@ -1,6 +1,4 @@
 # Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
-from __future__ import division
-
 from collections import *
 from heapq import *
 from bisect import *
@@ -14,6 +12,8 @@ import bisect
 import math
 import collections
 inf = float('inf')
+
+from operator import truediv
 
 class Solution:
 
@@ -33,4 +33,4 @@ class Solution:
         m, n = (len(nums1), len(nums2))
         a = f(0, 0, (m + n + 1) // 2)
         b = f(0, 0, (m + n + 2) // 2)
-        return (a + b) / 2
+        return truediv(a + b, 2)

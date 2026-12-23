@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,26 +29,24 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `letterCombinations` and names the values it receives. |
-| 22 | Defines the function `dfs` and names the values it receives. |
-| 23 | Checks `i >= len(digits)`. The following branch runs only when this test is true. |
-| 24 | Evaluates or continues `ans.append(''.join(t))`. Read it together with the surrounding lines to see how the result is used. |
-| 25 | Ends this function and gives back `no value`. |
-| 26 | Repeats the enclosed steps using `c in d[int(digits[i]) - 2]`. Each iteration updates the loop variables. |
-| 27 | Evaluates or continues `t.append(c)`. Read it together with the surrounding lines to see how the result is used. |
-| 28 | Evaluates or continues `dfs(i + 1)`. Read it together with the surrounding lines to see how the result is used. |
-| 29 | Evaluates or continues `t.pop()`. Read it together with the surrounding lines to see how the result is used. |
-| 30 | Checks `not digits`. The following branch runs only when this test is true. |
-| 31 | Ends this function and gives back `[]`. |
-| 32 | Stores or updates a value with `d = ['abc', 'def', 'ghi', 'jkl', 'mno', 'pqrs', 'tuv', 'wxyz']`. The expression on the right is evaluated before assignment. |
-| 33 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
-| 35 | Evaluates or continues `dfs(0)`. Read it together with the surrounding lines to see how the result is used. |
-| 36 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `letterCombinations` and names the values it receives. |
+| 20 | Defines the function `dfs` and names the values it receives. |
+| 21 | Checks `i >= len(digits)`. The following branch runs only when this test is true. |
+| 22 | Evaluates or continues `ans.append(''.join(t))`. Read it together with the surrounding lines to see how the result is used. |
+| 23 | Ends this function and gives back `no value`. |
+| 24 | Repeats the enclosed steps using `c in d[int(digits[i]) - 2]`. Each iteration updates the loop variables. |
+| 25 | Evaluates or continues `t.append(c)`. Read it together with the surrounding lines to see how the result is used. |
+| 26 | Evaluates or continues `dfs(i + 1)`. Read it together with the surrounding lines to see how the result is used. |
+| 27 | Evaluates or continues `t.pop()`. Read it together with the surrounding lines to see how the result is used. |
+| 28 | Checks `not digits`. The following branch runs only when this test is true. |
+| 29 | Ends this function and gives back `[]`. |
+| 30 | Stores or updates a value with `d = ['abc', 'def', 'ghi', 'jkl', 'mno', 'pqrs', 'tuv', 'wxyz']`. The expression on the right is evaluated before assignment. |
+| 31 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `t = []`. The expression on the right is evaluated before assignment. |
+| 33 | Evaluates or continues `dfs(0)`. Read it together with the surrounding lines to see how the result is used. |
+| 34 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

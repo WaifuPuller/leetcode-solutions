@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,27 +29,25 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `permute` and names the values it receives. |
-| 22 | Defines the function `dfs` and names the values it receives. |
-| 23 | Checks `i >= n`. The following branch runs only when this test is true. |
-| 24 | Evaluates or continues `ans.append(t[:])`. Read it together with the surrounding lines to see how the result is used. |
-| 25 | Ends this function and gives back `no value`. |
-| 26 | Repeats the enclosed steps using `j, x in enumerate(nums)`. Each iteration updates the loop variables. |
-| 27 | Checks `not vis[j]`. The following branch runs only when this test is true. |
-| 28 | Stores or updates a value with `vis[j] = True`. The expression on the right is evaluated before assignment. |
-| 29 | Stores or updates a value with `t[i] = x`. The expression on the right is evaluated before assignment. |
-| 30 | Evaluates or continues `dfs(i + 1)`. Read it together with the surrounding lines to see how the result is used. |
-| 31 | Stores or updates a value with `vis[j] = False`. The expression on the right is evaluated before assignment. |
-| 32 | Stores or updates a value with `n = len(nums)`. The expression on the right is evaluated before assignment. |
-| 33 | Stores or updates a value with `vis = [False] * n`. The expression on the right is evaluated before assignment. |
-| 34 | Stores or updates a value with `t = [0] * n`. The expression on the right is evaluated before assignment. |
-| 35 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
-| 36 | Evaluates or continues `dfs(0)`. Read it together with the surrounding lines to see how the result is used. |
-| 37 | Ends this function and gives back `ans`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `permute` and names the values it receives. |
+| 20 | Defines the function `dfs` and names the values it receives. |
+| 21 | Checks `i >= n`. The following branch runs only when this test is true. |
+| 22 | Evaluates or continues `ans.append(t[:])`. Read it together with the surrounding lines to see how the result is used. |
+| 23 | Ends this function and gives back `no value`. |
+| 24 | Repeats the enclosed steps using `j, x in enumerate(nums)`. Each iteration updates the loop variables. |
+| 25 | Checks `not vis[j]`. The following branch runs only when this test is true. |
+| 26 | Stores or updates a value with `vis[j] = True`. The expression on the right is evaluated before assignment. |
+| 27 | Stores or updates a value with `t[i] = x`. The expression on the right is evaluated before assignment. |
+| 28 | Evaluates or continues `dfs(i + 1)`. Read it together with the surrounding lines to see how the result is used. |
+| 29 | Stores or updates a value with `vis[j] = False`. The expression on the right is evaluated before assignment. |
+| 30 | Stores or updates a value with `n = len(nums)`. The expression on the right is evaluated before assignment. |
+| 31 | Stores or updates a value with `vis = [False] * n`. The expression on the right is evaluated before assignment. |
+| 32 | Stores or updates a value with `t = [0] * n`. The expression on the right is evaluated before assignment. |
+| 33 | Stores or updates a value with `ans = []`. The expression on the right is evaluated before assignment. |
+| 34 | Evaluates or continues `dfs(0)`. Read it together with the surrounding lines to see how the result is used. |
+| 35 | Ends this function and gives back `ans`. |
 
 ## Practice a trace
 

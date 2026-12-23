@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,20 +29,18 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 20 | Defines the function `maxSubarraySumCircular` and names the values it receives. |
-| 21 | Stores or updates a value with `pmi, pmx = (0, -inf)`. The expression on the right is evaluated before assignment. |
-| 22 | Stores or updates a value with `ans, s, smi = (-inf, 0, inf)`. The expression on the right is evaluated before assignment. |
-| 23 | Repeats the enclosed steps using `x in nums`. Each iteration updates the loop variables. |
-| 24 | Updates a value in place using `s += x`. |
-| 25 | Stores or updates a value with `ans = max(ans, s - pmi)`. The expression on the right is evaluated before assignment. |
-| 26 | Stores or updates a value with `smi = min(smi, s - pmx)`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `pmi = min(pmi, s)`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `pmx = max(pmx, s)`. The expression on the right is evaluated before assignment. |
-| 29 | Ends this function and gives back `max(ans, s - smi)`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 18 | Defines the function `maxSubarraySumCircular` and names the values it receives. |
+| 19 | Stores or updates a value with `pmi, pmx = (0, -inf)`. The expression on the right is evaluated before assignment. |
+| 20 | Stores or updates a value with `ans, s, smi = (-inf, 0, inf)`. The expression on the right is evaluated before assignment. |
+| 21 | Repeats the enclosed steps using `x in nums`. Each iteration updates the loop variables. |
+| 22 | Updates a value in place using `s += x`. |
+| 23 | Stores or updates a value with `ans = max(ans, s - pmi)`. The expression on the right is evaluated before assignment. |
+| 24 | Stores or updates a value with `smi = min(smi, s - pmx)`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `pmi = min(pmi, s)`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `pmx = max(pmx, s)`. The expression on the right is evaluated before assignment. |
+| 27 | Ends this function and gives back `max(ans, s - smi)`. |
 
 ## Practice a trace
 

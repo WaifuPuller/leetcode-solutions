@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,24 +29,22 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
-| 18 | Defines a type that groups related data and operations. |
-| 19 | Defines the function `exist` and names the values it receives. |
-| 20 | Stores or updates a value with `rows, cols = len(board), len(board[0])`. The expression on the right is evaluated before assignment. |
-| 21 | Defines the function `search` and names the values it receives. |
-| 22 | Checks `i == len(word)`. The following branch runs only when this test is true. |
-| 23 | Ends this function and gives back `True`. |
-| 24 | Checks `r < 0 or r >= rows or c < 0 or c >= cols or board[r][c] != word[i]`. The following branch runs only when this test is true. |
-| 25 | Ends this function and gives back `False`. |
-| 26 | Stores or updates a value with `old = board[r][c]`. The expression on the right is evaluated before assignment. |
-| 27 | Stores or updates a value with `board[r][c] = '#'`. The expression on the right is evaluated before assignment. |
-| 28 | Stores or updates a value with `found = (search(r + 1, c, i + 1) or search(r - 1, c, i + 1)`. The expression on the right is evaluated before assignment. |
-| 29 | Declares a method and its inputs. The statements inside its braces implement the operation. |
-| 30 | Stores or updates a value with `board[r][c] = old`. The expression on the right is evaluated before assignment. |
-| 31 | Ends this function and gives back `found`. |
-| 32 | Ends this function and gives back `any(search(r, c, 0) for r in range(rows) for c in range(cols))`. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Defines a type that groups related data and operations. |
+| 17 | Defines the function `exist` and names the values it receives. |
+| 18 | Stores or updates a value with `rows, cols = len(board), len(board[0])`. The expression on the right is evaluated before assignment. |
+| 19 | Defines the function `search` and names the values it receives. |
+| 20 | Checks `i == len(word)`. The following branch runs only when this test is true. |
+| 21 | Ends this function and gives back `True`. |
+| 22 | Checks `r < 0 or r >= rows or c < 0 or c >= cols or board[r][c] != word[i]`. The following branch runs only when this test is true. |
+| 23 | Ends this function and gives back `False`. |
+| 24 | Stores or updates a value with `old = board[r][c]`. The expression on the right is evaluated before assignment. |
+| 25 | Stores or updates a value with `board[r][c] = '#'`. The expression on the right is evaluated before assignment. |
+| 26 | Stores or updates a value with `found = (search(r + 1, c, i + 1) or search(r - 1, c, i + 1)`. The expression on the right is evaluated before assignment. |
+| 27 | Declares a method and its inputs. The statements inside its braces implement the operation. |
+| 28 | Stores or updates a value with `board[r][c] = old`. The expression on the right is evaluated before assignment. |
+| 29 | Ends this function and gives back `found`. |
+| 30 | Ends this function and gives back `any(search(r, c, 0) for r in range(rows) for c in range(cols))`. |
 
 ## Practice a trace
 

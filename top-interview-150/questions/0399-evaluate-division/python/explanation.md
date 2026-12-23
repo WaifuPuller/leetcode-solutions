@@ -18,6 +18,7 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 |---:|---|
 | 1 | A comment for the reader. The program does not execute it. |
 | 2 | Makes names from a library or namespace available to the solution. |
+| 3 | Makes names from a library or namespace available to the solution. |
 | 4 | Makes names from a library or namespace available to the solution. |
 | 5 | Makes names from a library or namespace available to the solution. |
 | 6 | Makes names from a library or namespace available to the solution. |
@@ -28,9 +29,8 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 11 | Makes names from a library or namespace available to the solution. |
 | 12 | Makes names from a library or namespace available to the solution. |
 | 13 | Makes names from a library or namespace available to the solution. |
-| 14 | Makes names from a library or namespace available to the solution. |
-| 15 | Makes names from a library or namespace available to the solution. |
-| 16 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 14 | Stores or updates a value with `inf = float('inf')`. The expression on the right is evaluated before assignment. |
+| 16 | Makes names from a library or namespace available to the solution. |
 | 18 | Defines a type that groups related data and operations. |
 | 20 | Defines the function `calcEquation` and names the values it receives. |
 | 22 | Defines the function `find` and names the values it receives. |
@@ -49,8 +49,8 @@ Line numbers refer to the adjacent code file. Indented statements belong to the 
 | 35 | Checks `pa == pb`. The following branch runs only when this test is true. |
 | 36 | Skips to the next loop iteration. |
 | 37 | Stores or updates a value with `p[pa] = pb`. The expression on the right is evaluated before assignment. |
-| 38 | Stores or updates a value with `w[pa] = w[b] * v / w[a]`. The expression on the right is evaluated before assignment. |
-| 39 | Ends this function and gives back `[-1 if c not in p or d not in p or find(c) != find(d) else w[c] / w[d] for c, d in queries]`. |
+| 38 | Stores or updates a value with `w[pa] = truediv(w[b] * v, w[a])`. The expression on the right is evaluated before assignment. |
+| 39 | Ends this function and gives back `[-1 if c not in p or d not in p or find(c) != find(d) else truediv(w[c], w[d]) for c, d in queries]`. |
 
 ## Practice a trace
 
