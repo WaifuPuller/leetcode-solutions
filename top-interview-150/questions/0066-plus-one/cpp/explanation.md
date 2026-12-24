@@ -39,3 +39,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0066.Plus%20One/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Start at the last decimal digit and add one.
+2. If the digit becomes 10, write 0 and carry the addition to the next digit on the left.
+3. Stop when a digit can hold the addition. If all digits were 9, prepend 1.
+
+**Example.** For [9,9], both digits become zero and the result is [1,0,0].

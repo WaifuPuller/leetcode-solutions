@@ -43,3 +43,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0050.Pow(x%2C%20n)/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. For a negative exponent, use the reciprocal of the positive power.
+2. Repeatedly square the base and halve the exponent. When the current exponent is odd, multiply the result by the current base.
+3. Stop when the exponent becomes zero. This uses the binary digits of the exponent.
+
+**Example.** For 2 to the fifth power, multiply 2 and 16 to get 32.

@@ -38,3 +38,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0137.Single%20Number%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track each bit position's count modulo three using two bit masks.
+2. Update the masks for every number so bits seen three times are cleared.
+3. The remaining mask contains the bits of the number that occurs once.
+
+**Example.** For [2,2,3,2], the three copies of 2 cancel and 3 remains.

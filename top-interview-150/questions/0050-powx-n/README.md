@@ -8,7 +8,9 @@ Compute x raised to an integer power.
 
 ## The idea
 
-Square the base repeatedly and multiply selected powers.
+For a negative exponent, use the reciprocal of the positive power. Repeatedly square the base and halve the exponent. When the current exponent is odd, multiply the result by the current base. Stop when the exponent becomes zero. This uses the binary digits of the exponent.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0050.Pow(x%2C%20n)/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. For a negative exponent, use the reciprocal of the positive power.
+2. Repeatedly square the base and halve the exponent. When the current exponent is odd, multiply the result by the current base.
+3. Stop when the exponent becomes zero. This uses the binary digits of the exponent.
+
+**Example.** For 2 to the fifth power, multiply 2 and 16 to get 32.

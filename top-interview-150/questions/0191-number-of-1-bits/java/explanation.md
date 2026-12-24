@@ -37,3 +37,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0191.Number%20of%201%20Bits/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. A set bit is a binary digit equal to 1.
+2. The expression n AND (n - 1) clears the lowest set bit.
+3. Repeat until n is zero, counting each cleared bit.
+
+**Example.** Binary 1011 becomes 1010, then 1000, then 0000, so the count is 3.

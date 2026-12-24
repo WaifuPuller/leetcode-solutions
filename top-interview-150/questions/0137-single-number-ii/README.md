@@ -8,7 +8,9 @@ Find the value occurring once when all others occur three times.
 
 ## The idea
 
-Count each bit modulo three or track bit states with masks.
+Track each bit position's count modulo three using two bit masks. Update the masks for every number so bits seen three times are cleared. The remaining mask contains the bits of the number that occurs once.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0137.Single%20Number%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track each bit position's count modulo three using two bit masks.
+2. Update the masks for every number so bits seen three times are cleared.
+3. The remaining mask contains the bits of the number that occurs once.
+
+**Example.** For [2,2,3,2], the three copies of 2 cancel and 3 remains.

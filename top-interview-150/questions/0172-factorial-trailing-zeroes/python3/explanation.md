@@ -46,3 +46,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0172.Factorial%20Trailing%20Zeroes/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. A trailing zero comes from a factor of 10, which needs a factor of 2 and a factor of 5.
+2. Factorials contain more factors of 2, so count factors of 5 by dividing n by 5 repeatedly.
+3. Add each quotient. Multiples of 25 contribute an extra factor of 5, and so on.
+
+**Example.** For 25!, the counts are 5 plus 1, giving 6 trailing zeros.

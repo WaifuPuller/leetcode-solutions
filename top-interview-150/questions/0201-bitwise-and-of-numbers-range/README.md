@@ -8,7 +8,9 @@ Compute the bitwise AND of an integer range.
 
 ## The idea
 
-Shift both endpoints until only their shared prefix remains.
+Compare the endpoints of the range. Bits that differ cannot stay set across every number in the range. Clear the lowest set bit of the right endpoint repeatedly until it no longer exceeds the left endpoint. The remaining value is the shared binary prefix with lower bits cleared.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0201.Bitwise%20AND%20of%20Numbers%20Range/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Compare the endpoints of the range. Bits that differ cannot stay set across every number in the range.
+2. Clear the lowest set bit of the right endpoint repeatedly until it no longer exceeds the left endpoint.
+3. The remaining value is the shared binary prefix with lower bits cleared.
+
+**Example.** For 5 through 7, binary 101, 110 and 111 have AND 100, which is 4.

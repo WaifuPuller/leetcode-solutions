@@ -37,3 +37,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0136.Single%20Number/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Use bitwise XOR to combine all numbers.
+2. A number XOR itself is zero, and XOR with zero leaves the other value unchanged.
+3. Every repeated pair cancels, leaving the number that occurs once.
+
+**Example.** For [4,1,2,1,2], the pairs cancel and 4 remains.

@@ -8,7 +8,9 @@ Add one to a number represented by digits.
 
 ## The idea
 
-Propagate a carry from the last digit toward the front.
+Start at the last decimal digit and add one. If the digit becomes 10, write 0 and carry the addition to the next digit on the left. Stop when a digit can hold the addition. If all digits were 9, prepend 1.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0066.Plus%20One/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Start at the last decimal digit and add one.
+2. If the digit becomes 10, write 0 and carry the addition to the next digit on the left.
+3. Stop when a digit can hold the addition. If all digits were 9, prepend 1.
+
+**Example.** For [9,9], both digits become zero and the result is [1,0,0].
