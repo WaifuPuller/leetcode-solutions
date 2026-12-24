@@ -8,7 +8,9 @@ Generate balanced parentheses.
 
 ## The idea
 
-Add an opening parenthesis while available and close only when an opening is unmatched.
+Track how many opening and closing parentheses have been added. Add an opening parenthesis only if fewer than n have been used. Add a closing one only if it will not outnumber openings. Save the string when both counts reach n. Discard invalid branches.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0022.Generate%20Parentheses/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track how many opening and closing parentheses have been added.
+2. Add an opening parenthesis only if fewer than n have been used. Add a closing one only if it will not outnumber openings.
+3. Save the string when both counts reach n. Discard invalid branches.
+
+**Example.** For n = 2, the strings are (()) and ()().

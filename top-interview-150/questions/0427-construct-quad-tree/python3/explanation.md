@@ -70,3 +70,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0427.Construct%20Quad%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Check whether every cell in the current square has the same value.
+2. If all values match, return a leaf node containing that value.
+3. Otherwise split the square into four equal quadrants, construct their nodes recursively and attach them to an internal node.
+
+**Example.** A 2 by 2 grid with three 1s and one 0 becomes an internal node with four leaves.

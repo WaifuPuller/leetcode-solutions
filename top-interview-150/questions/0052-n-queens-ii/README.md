@@ -8,7 +8,9 @@ Count valid n-queens arrangements.
 
 ## The idea
 
-Place one queen per row while tracking used columns and diagonals.
+Place one queen per row, tracking occupied columns and the two diagonal identifiers row minus column and row plus column. Skip any column that conflicts with an occupied line. Mark a valid placement and recurse to the next row. Count one solution after placing n queens. Remove the marks when returning to try another placement.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0052.N-Queens%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Place one queen per row, tracking occupied columns and the two diagonal identifiers row minus column and row plus column.
+2. Skip any column that conflicts with an occupied line. Mark a valid placement and recurse to the next row.
+3. Count one solution after placing n queens. Remove the marks when returning to try another placement.
+
+**Example.** For n = 4, there are two valid arrangements.

@@ -51,3 +51,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0052.N-Queens%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Place one queen per row, tracking occupied columns and the two diagonal identifiers row minus column and row plus column.
+2. Skip any column that conflicts with an occupied line. Mark a valid placement and recurse to the next row.
+3. Count one solution after placing n queens. Remove the marks when returning to try another placement.
+
+**Example.** For n = 4, there are two valid arrangements.

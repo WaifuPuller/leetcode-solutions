@@ -8,7 +8,9 @@ Check whether a word can be traced on a grid.
 
 ## The idea
 
-Search neighboring cells recursively, marking and restoring each visited cell.
+Try each board cell as the start of the word. Match the current character, mark the cell temporarily and search the four neighboring cells for the next character. Restore the cell after exploring. Return true when all characters have been matched.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0079.Word%20Search/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Try each board cell as the start of the word.
+2. Match the current character, mark the cell temporarily and search the four neighboring cells for the next character.
+3. Restore the cell after exploring. Return true when all characters have been matched.
+
+**Example.** On a board with AB in one row, the word AB can be found by moving right.

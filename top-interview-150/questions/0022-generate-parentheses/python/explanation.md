@@ -51,3 +51,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0022.Generate%20Parentheses/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track how many opening and closing parentheses have been added.
+2. Add an opening parenthesis only if fewer than n have been used. Add a closing one only if it will not outnumber openings.
+3. Save the string when both counts reach n. Discard invalid branches.
+
+**Example.** For n = 2, the strings are (()) and ()().

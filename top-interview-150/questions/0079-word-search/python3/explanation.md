@@ -54,3 +54,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0079.Word%20Search/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Try each board cell as the start of the word.
+2. Match the current character, mark the cell temporarily and search the four neighboring cells for the next character.
+3. Restore the cell after exploring. Return true when all characters have been matched.
+
+**Example.** On a board with AB in one row, the word AB can be found by moving right.

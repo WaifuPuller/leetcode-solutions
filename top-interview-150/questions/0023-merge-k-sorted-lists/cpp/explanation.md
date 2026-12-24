@@ -61,3 +61,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0023.Merge%20k%20Sorted%20Lists/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Put the head of every nonempty sorted list into a min-heap.
+2. Remove the smallest node, attach it to the result and insert its successor if one exists.
+3. Repeat until the heap is empty. A dummy head makes it easy to return the first real node.
+
+**Example.** Merging 1 → 4 and 2 → 3 produces 1 → 2 → 3 → 4.

@@ -8,7 +8,9 @@ Build a balanced BST from a sorted array.
 
 ## The idea
 
-Choose the middle value as root and recursively build both halves.
+Choose the middle value of the sorted array as the root of a subtree. Recursively build the left subtree from values before the middle and the right subtree from values after it. Return an empty subtree when the range is empty. Choosing the middle keeps the tree balanced.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0108.Convert%20Sorted%20Array%20to%20Binary%20Search%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Choose the middle value of the sorted array as the root of a subtree.
+2. Recursively build the left subtree from values before the middle and the right subtree from values after it.
+3. Return an empty subtree when the range is empty. Choosing the middle keeps the tree balanced.
+
+**Example.** For [-1,0,2], choose 0 as root with -1 and 2 as children.

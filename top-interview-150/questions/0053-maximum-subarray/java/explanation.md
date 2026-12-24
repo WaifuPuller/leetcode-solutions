@@ -53,3 +53,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0053.Maximum%20Subarray/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Split the array into left and right halves and find the best subarray in each.
+2. Also find the best suffix ending at the middle and the best prefix starting immediately after it.
+3. Add those two values for the best crossing subarray. Return the largest of the left, right and crossing answers.
+
+**Example.** For [-2,1,-3,4,-1,2,1,-5,4], the best subarray [4,-1,2,1] sums to 6.

@@ -8,7 +8,9 @@ Build a quad tree from a binary grid.
 
 ## The idea
 
-Return a leaf for a uniform square; otherwise split it into four quadrants.
+Check whether every cell in the current square has the same value. If all values match, return a leaf node containing that value. Otherwise split the square into four equal quadrants, construct their nodes recursively and attach them to an internal node.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0427.Construct%20Quad%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Check whether every cell in the current square has the same value.
+2. If all values match, return a leaf node containing that value.
+3. Otherwise split the square into four equal quadrants, construct their nodes recursively and attach them to an internal node.
+
+**Example.** A 2 by 2 grid with three 1s and one 0 becomes an internal node with four leaves.

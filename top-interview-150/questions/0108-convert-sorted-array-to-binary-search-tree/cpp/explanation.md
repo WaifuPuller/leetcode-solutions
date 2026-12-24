@@ -51,3 +51,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0108.Convert%20Sorted%20Array%20to%20Binary%20Search%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Choose the middle value of the sorted array as the root of a subtree.
+2. Recursively build the left subtree from values before the middle and the right subtree from values after it.
+3. Return an empty subtree when the range is empty. Choosing the middle keeps the tree balanced.
+
+**Example.** For [-1,0,2], choose 0 as root with -1 and 2 as children.

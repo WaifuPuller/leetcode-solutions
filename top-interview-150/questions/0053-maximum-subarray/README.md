@@ -8,7 +8,9 @@ Find the maximum sum of a contiguous subarray.
 
 ## The idea
 
-Track the best sum ending here and restart when extending is worse.
+Split the array into left and right halves and find the best subarray in each. Also find the best suffix ending at the middle and the best prefix starting immediately after it. Add those two values for the best crossing subarray. Return the largest of the left, right and crossing answers.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0053.Maximum%20Subarray/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Split the array into left and right halves and find the best subarray in each.
+2. Also find the best suffix ending at the middle and the best prefix starting immediately after it.
+3. Add those two values for the best crossing subarray. Return the largest of the left, right and crossing answers.
+
+**Example.** For [-2,1,-3,4,-1,2,1,-5,4], the best subarray [4,-1,2,1] sums to 6.

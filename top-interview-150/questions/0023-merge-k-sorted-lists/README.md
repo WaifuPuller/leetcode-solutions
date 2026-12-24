@@ -8,7 +8,9 @@ Merge k sorted linked lists.
 
 ## The idea
 
-Use a heap to repeatedly select the smallest available head.
+Put the head of every nonempty sorted list into a min-heap. Remove the smallest node, attach it to the result and insert its successor if one exists. Repeat until the heap is empty. A dummy head makes it easy to return the first real node.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0023.Merge%20k%20Sorted%20Lists/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Put the head of every nonempty sorted list into a min-heap.
+2. Remove the smallest node, attach it to the result and insert its successor if one exists.
+3. Repeat until the heap is empty. A dummy head makes it easy to return the first real node.
+
+**Example.** Merging 1 → 4 and 2 → 3 produces 1 → 2 → 3 → 4.
