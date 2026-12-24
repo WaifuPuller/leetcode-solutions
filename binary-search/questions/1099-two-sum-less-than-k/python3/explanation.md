@@ -1,0 +1,47 @@
+# Two Sum Less Than K — python3
+
+## What the code solves
+
+Find the largest sum of two distinct array positions that is strictly less than k. Return -1 if no pair qualifies.
+
+## How the search works
+
+1. Sort the numbers so moving a pointer right increases or preserves the sum.
+2. Start one pointer at each end. If the sum is at least k, move the right pointer left to reduce the sum.
+3. Otherwise record the sum if it improves the answer and move the left pointer right to look for a larger valid sum. Stop when the pointers meet.
+
+## Trace an example
+
+For [2, 4, 7] and k = 8, 2 + 7 is too large. Move right to 4; 2 + 4 = 6 is valid, so the answer is 6.
+
+## Reading the language
+
+Indentation groups statements. `self` refers to the current solution object, `//` divides and rounds down, and `return` sends a value back.
+
+## Read the code
+
+The line numbers refer to the adjacent [solution file](solution.py).
+
+| Line | Meaning |
+|---:|---|
+| 1 | Defines or closes a class or access block. |
+| 2 | Defines the method and its inputs. |
+| 3 | Sorts the values so the pointer comparisons are useful. |
+| 4 | Initializes or updates a value used by the search. |
+| 5 | Initializes or updates a value used by the search. |
+| 6 | Repeats the search while candidates remain. |
+| 7 | Initializes or updates a value used by the search. |
+| 8 | Chooses a branch according to the condition on this line. |
+| 9 | Initializes or updates a value used by the search. |
+| 10 | Initializes or updates a value used by the search. |
+| 11 | Chooses a branch according to the condition on this line. |
+| 12 | Initializes or updates a value used by the search. |
+| 13 | Sends the answer back and ends the method. |
+
+## Cost
+
+O(n log n) time for sorting and O(1) pointer storage, excluding the sorting implementation's workspace.
+
+## Verification
+
+Prepared independently. LeetCode Premium access is needed for an official submission. No accepted verdict has been observed.

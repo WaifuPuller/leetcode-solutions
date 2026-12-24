@@ -33,3 +33,11 @@ Each link opens an accepted LeetCode submission. Locked plan sections are exclud
 | [Random Pick with Weight](questions/0528-random-pick-with-weight/README.md) | [Accepted](https://leetcode.com/problems/random-pick-with-weight/submissions/2223502783/) | [Accepted](https://leetcode.com/problems/random-pick-with-weight/submissions/2223502393/) | [Accepted](https://leetcode.com/problems/random-pick-with-weight/submissions/2223503016/) | [Accepted](https://leetcode.com/problems/random-pick-with-weight/submissions/2223503325/) |
 | [Longest Increasing Subsequence](questions/0300-longest-increasing-subsequence/README.md) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504081/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223503681/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504493/) | [Accepted](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223504920/) |
 | [Russian Doll Envelopes](questions/0354-russian-doll-envelopes/README.md) | [Accepted](https://leetcode.com/problems/russian-doll-envelopes/submissions/2223505445/) | [Accepted](https://leetcode.com/problems/russian-doll-envelopes/submissions/2223505188/) | [Accepted](https://leetcode.com/problems/russian-doll-envelopes/submissions/2223505704/) | [Accepted](https://leetcode.com/problems/russian-doll-envelopes/submissions/2223505970/) |
+
+## Premium questions
+
+| Question | Python | Python 3 | Java | C++ |
+|---|---|---|---|---|
+| [Search in a Sorted Array of Unknown Size](questions/0702-search-in-a-sorted-array-of-unknown-size/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Find the Index of the Large Integer](questions/1533-find-the-index-of-the-large-integer/README.md) | Prepared | Prepared | Prepared | Prepared |
+| [Two Sum Less Than K](questions/1099-two-sum-less-than-k/README.md) | Prepared | Prepared | Prepared | Prepared |

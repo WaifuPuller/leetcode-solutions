@@ -38,4 +38,10 @@ Each question contains Python, Python 3, Java and C++ solutions with beginner ex
 
 ## Access limits
 
-The study plan advertises 42 questions. Three visible titles require Premium and two sections are locked on the current account. Their solutions and submissions are not included. Revisit when access is available.
+The study plan advertises 42 questions. Three visible titles require Premium and two sections are locked on the current account. Independent solutions for the three visible titles are included below. They have no official verdict until Premium access is available. The two hidden sections remain unidentified.
+
+## Premium questions with prepared solutions
+
+- [702. Search in a Sorted Array of Unknown Size](questions/0702-search-in-a-sorted-array-of-unknown-size/README.md)
+- [1533. Find the Index of the Large Integer](questions/1533-find-the-index-of-the-large-integer/README.md)
+- [1099. Two Sum Less Than K](questions/1099-two-sum-less-than-k/README.md)
