@@ -52,3 +52,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0097.Interleaving%20String/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. First check that the two source lengths add up to the target length.
+2. Track whether prefixes of the two strings can form the corresponding target prefix. Each next character may come from either source if it matches.
+3. Update the reachable states and return whether both full strings can be consumed.
+
+**Example.** For aab and aac, the target aacaab can be formed while preserving each source order.

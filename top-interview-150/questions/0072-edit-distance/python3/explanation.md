@@ -53,3 +53,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0072.Edit%20Distance/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Let the table entry for two prefixes hold the minimum edits needed to transform one into the other.
+2. If the last characters match, use the diagonal entry. Otherwise consider deletion, insertion and replacement.
+3. Add one to the smallest edit choice. The final table entry is the distance.
+
+**Example.** For horse to ros, replacing h, deleting r and deleting e takes three edits.

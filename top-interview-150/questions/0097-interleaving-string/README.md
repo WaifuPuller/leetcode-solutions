@@ -8,7 +8,9 @@ Check whether two strings interleave to form a third.
 
 ## The idea
 
-Track which prefixes of the first two strings can form each target prefix.
+First check that the two source lengths add up to the target length. Track whether prefixes of the two strings can form the corresponding target prefix. Each next character may come from either source if it matches. Update the reachable states and return whether both full strings can be consumed.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0097.Interleaving%20String/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. First check that the two source lengths add up to the target length.
+2. Track whether prefixes of the two strings can form the corresponding target prefix. Each next character may come from either source if it matches.
+3. Update the reachable states and return whether both full strings can be consumed.
+
+**Example.** For aab and aac, the target aacaab can be formed while preserving each source order.

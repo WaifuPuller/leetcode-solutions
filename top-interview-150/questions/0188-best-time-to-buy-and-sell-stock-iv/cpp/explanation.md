@@ -45,3 +45,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0188.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20IV/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track cash and holding states for each allowed transaction count.
+2. For each price, update the states from higher transaction counts downward so the previous count is available for buying.
+3. The cash state at k gives the best profit with at most k transactions.
+
+**Example.** For k = 2 and prices [3,2,6,5,0,3], the best profit is 7.

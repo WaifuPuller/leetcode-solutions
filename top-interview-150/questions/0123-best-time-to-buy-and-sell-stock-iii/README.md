@@ -8,7 +8,9 @@ Maximize stock profit with at most two transactions.
 
 ## The idea
 
-Track the best holding and cash states for each transaction count.
+Track the best profit after the first buy, first sell, second buy and second sell. For each price, update each state using either its previous value or the result of taking the next action. Return the best profit after the second sale. Zero-profit actions allow fewer than two useful transactions.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0123.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20III/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track the best profit after the first buy, first sell, second buy and second sell.
+2. For each price, update each state using either its previous value or the result of taking the next action.
+3. Return the best profit after the second sale. Zero-profit actions allow fewer than two useful transactions.
+
+**Example.** For [3,3,5,0,0,3,1,4], two transactions yield 6.

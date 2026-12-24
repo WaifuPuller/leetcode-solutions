@@ -8,7 +8,9 @@ Find the minimum edits between two strings.
 
 ## The idea
 
-Fill a table using insertion, deletion and replacement costs.
+Let the table entry for two prefixes hold the minimum edits needed to transform one into the other. If the last characters match, use the diagonal entry. Otherwise consider deletion, insertion and replacement. Add one to the smallest edit choice. The final table entry is the distance.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0072.Edit%20Distance/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Let the table entry for two prefixes hold the minimum edits needed to transform one into the other.
+2. If the last characters match, use the diagonal entry. Otherwise consider deletion, insertion and replacement.
+3. Add one to the smallest edit choice. The final table entry is the distance.
+
+**Example.** For horse to ros, replacing h, deleting r and deleting e takes three edits.

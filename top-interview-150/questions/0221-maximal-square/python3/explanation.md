@@ -50,3 +50,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0221.Maximal%20Square/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. For each cell containing 1, track the largest all-ones square ending there as its bottom-right corner.
+2. Its side length is one plus the minimum of the values above, left and diagonally above-left.
+3. Keep the largest side length seen and square it to return the area. Zero cells remain zero.
+
+**Example.** A 2 by 2 block of ones has side 2 and area 4.

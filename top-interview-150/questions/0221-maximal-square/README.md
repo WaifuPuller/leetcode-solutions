@@ -8,7 +8,9 @@ Find the largest all-ones square area.
 
 ## The idea
 
-For each cell, use the smallest of its upper, left and diagonal neighbors plus one.
+For each cell containing 1, track the largest all-ones square ending there as its bottom-right corner. Its side length is one plus the minimum of the values above, left and diagonally above-left. Keep the largest side length seen and square it to return the area. Zero cells remain zero.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0221.Maximal%20Square/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. For each cell containing 1, track the largest all-ones square ending there as its bottom-right corner.
+2. Its side length is one plus the minimum of the values above, left and diagonally above-left.
+3. Keep the largest side length seen and square it to return the area. Zero cells remain zero.
+
+**Example.** A 2 by 2 block of ones has side 2 and area 4.

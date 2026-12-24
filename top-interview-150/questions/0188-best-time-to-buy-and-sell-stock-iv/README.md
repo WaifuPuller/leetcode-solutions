@@ -8,7 +8,9 @@ Maximize stock profit with at most k transactions.
 
 ## The idea
 
-Update buy and sell states for each transaction count at each price.
+Track cash and holding states for each allowed transaction count. For each price, update the states from higher transaction counts downward so the previous count is available for buying. The cash state at k gives the best profit with at most k transactions.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0188.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20IV/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track cash and holding states for each allowed transaction count.
+2. For each price, update the states from higher transaction counts downward so the previous count is available for buying.
+3. The cash state at k gives the best profit with at most k transactions.
+
+**Example.** For k = 2 and prices [3,2,6,5,0,3], the best profit is 7.

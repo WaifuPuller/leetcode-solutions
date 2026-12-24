@@ -50,3 +50,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0005.Longest%20Palindromic%20Substring/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Treat each character and each gap between characters as a possible palindrome center.
+2. Expand outward while the characters match. This gives the length of the palindrome around that center.
+3. Remember the longest length and its starting position, then return that slice.
+
+**Example.** For babad, both bab and aba have length 3, so either is valid.

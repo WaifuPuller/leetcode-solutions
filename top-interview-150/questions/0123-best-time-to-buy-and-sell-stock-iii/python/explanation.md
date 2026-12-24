@@ -47,3 +47,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0123.Best%20Time%20to%20Buy%20and%20Sell%20Stock%20III/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track the best profit after the first buy, first sell, second buy and second sell.
+2. For each price, update each state using either its previous value or the result of taking the next action.
+3. Return the best profit after the second sale. Zero-profit actions allow fewer than two useful transactions.
+
+**Example.** For [3,3,5,0,0,3,1,4], two transactions yield 6.
