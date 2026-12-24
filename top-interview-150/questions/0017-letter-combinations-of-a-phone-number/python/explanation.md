@@ -55,3 +55,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0017.Letter%20Combinations%20of%20a%20Phone%20Number/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Map each digit from 2 through 9 to its letters.
+2. Build a partial string by choosing one letter for the current digit and recursing to the next digit.
+3. When all digits are used, save the string. Undo each choice before trying the next letter.
+
+**Example.** For 23, choosing one letter from abc and one from def produces nine strings.

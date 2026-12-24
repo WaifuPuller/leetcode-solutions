@@ -8,7 +8,9 @@ Find the shortest word transformation sequence.
 
 ## The idea
 
-Breadth-first search words reachable by changing one letter.
+Put dictionary words in a set and begin searches from both the start and end words. Expand the smaller frontier by replacing each character with each possible letter. Track the distance to each new word. When a generated word has already been reached from the opposite side, combine the distances and count the words.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0127.Word%20Ladder/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Put dictionary words in a set and begin searches from both the start and end words.
+2. Expand the smaller frontier by replacing each character with each possible letter. Track the distance to each new word.
+3. When a generated word has already been reached from the opposite side, combine the distances and count the words.
+
+**Example.** For hit to cog through hot, dot, dog, the ladder has five words.

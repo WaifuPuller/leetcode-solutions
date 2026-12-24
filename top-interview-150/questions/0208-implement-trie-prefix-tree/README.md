@@ -8,7 +8,9 @@ Implement a prefix tree.
 
 ## The idea
 
-Store one edge per letter and mark nodes that end a word.
+Each trie node stores up to 26 child links and a flag marking a complete word. Insert a word by following or creating a child for each character. Mark the final node as a word ending. Search follows the same links and checks the ending flag. Prefix search only requires the path to exist.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -40,3 +42,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0208.Implement%20Trie%20(Prefix%20Tree)/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Each trie node stores up to 26 child links and a flag marking a complete word.
+2. Insert a word by following or creating a child for each character. Mark the final node as a word ending.
+3. Search follows the same links and checks the ending flag. Prefix search only requires the path to exist.
+
+**Example.** After inserting apple, startsWith(app) is true but search(app) is false.

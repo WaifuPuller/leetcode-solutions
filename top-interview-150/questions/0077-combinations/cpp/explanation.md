@@ -50,3 +50,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0077.Combinations/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Build a list of selected numbers in increasing order.
+2. From the next available number, try each choice through n and recurse with a larger starting number.
+3. Save a copy when k numbers are selected, then undo the last choice.
+
+**Example.** For n = 3 and k = 2, the combinations are [1,2], [1,3] and [2,3].

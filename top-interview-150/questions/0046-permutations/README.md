@@ -8,7 +8,9 @@ List all permutations of distinct numbers.
 
 ## The idea
 
-Choose an unused value for each position and undo the choice afterward.
+Track which input positions have already been used in the current permutation. Choose an unused position for the next output slot and recursively fill the remaining slots. When every slot is filled, save a copy. Mark the chosen position unused when backtracking.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -50,3 +52,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0046.Permutations/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track which input positions have already been used in the current permutation.
+2. Choose an unused position for the next output slot and recursively fill the remaining slots.
+3. When every slot is filled, save a copy. Mark the chosen position unused when backtracking.
+
+**Example.** For [1,2], the outputs are [1,2] and [2,1].

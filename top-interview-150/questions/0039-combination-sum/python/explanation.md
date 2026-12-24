@@ -55,3 +55,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0039.Combination%20Sum/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Sort candidates and track the remaining target and current candidate index.
+2. Explore skipping the current candidate or taking it and keeping the same index so it can be reused.
+3. Save a copy when the remainder is zero. Stop when no candidate can fit, and undo each taken value.
+
+**Example.** For [2,3] and target 6, the answers are [2,2,2] and [3,3].

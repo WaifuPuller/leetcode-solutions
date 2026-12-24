@@ -53,3 +53,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0046.Permutations/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track which input positions have already been used in the current permutation.
+2. Choose an unused position for the next output slot and recursively fill the remaining slots.
+3. When every slot is filled, save a copy. Mark the chosen position unused when backtracking.
+
+**Example.** For [1,2], the outputs are [1,2] and [2,1].

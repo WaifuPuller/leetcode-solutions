@@ -82,3 +82,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0212.Word%20Search%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Insert the requested words into a trie so common prefixes share nodes.
+2. Start a search at each board cell. Follow matching trie links, mark the current cell as used and explore its neighbors.
+3. Record a word at an ending marker only once. Restore the board cell when returning so other paths can use it.
+
+**Example.** On a board containing o, a, t in a path, oat can be reported if it is in the dictionary.

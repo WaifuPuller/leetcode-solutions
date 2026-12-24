@@ -68,3 +68,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0127.Word%20Ladder/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Put dictionary words in a set and begin searches from both the start and end words.
+2. Expand the smaller frontier by replacing each character with each possible letter. Track the distance to each new word.
+3. When a generated word has already been reached from the opposite side, combine the distances and count the words.
+
+**Example.** For hit to cog through hot, dot, dog, the ladder has five words.

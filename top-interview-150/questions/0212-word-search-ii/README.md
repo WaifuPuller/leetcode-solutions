@@ -8,7 +8,9 @@ Find dictionary words on a letter board.
 
 ## The idea
 
-Search the board while following trie edges and avoiding reused cells.
+Insert the requested words into a trie so common prefixes share nodes. Start a search at each board cell. Follow matching trie links, mark the current cell as used and explore its neighbors. Record a word at an ending marker only once. Restore the board cell when returning so other paths can use it.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0212.Word%20Search%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Insert the requested words into a trie so common prefixes share nodes.
+2. Start a search at each board cell. Follow matching trie links, mark the current cell as used and explore its neighbors.
+3. Record a word at an ending marker only once. Restore the board cell when returning so other paths can use it.
+
+**Example.** On a board containing o, a, t in a path, oat can be reported if it is in the dictionary.

@@ -69,3 +69,13 @@ Use a sample from the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0208.Implement%20Trie%20(Prefix%20Tree)/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Each trie node stores up to 26 child links and a flag marking a complete word.
+2. Insert a word by following or creating a child for each character. Mark the final node as a word ending.
+3. Search follows the same links and checks the ending flag. Prefix search only requires the path to exist.
+
+**Example.** After inserting apple, startsWith(app) is true but search(app) is false.

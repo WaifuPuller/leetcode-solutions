@@ -8,7 +8,9 @@ Search words with a dot wildcard.
 
 ## The idea
 
-Store words in a trie and explore all children when the pattern contains a dot.
+Store added words in a trie, creating a child for each missing character. For an ordinary character, follow its matching child. For a dot, try every existing child recursively. A search succeeds only if it consumes all characters at a node marked as a word ending.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -38,3 +40,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0211.Design%20Add%20and%20Search%20Words%20Data%20Structure/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Store added words in a trie, creating a child for each missing character.
+2. For an ordinary character, follow its matching child. For a dot, try every existing child recursively.
+3. A search succeeds only if it consumes all characters at a node marked as a word ending.
+
+**Example.** After adding bad and dad, .ad matches either word while .aa matches neither.

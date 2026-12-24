@@ -76,3 +76,13 @@ Use a sample from the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0211.Design%20Add%20and%20Search%20Words%20Data%20Structure/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Store added words in a trie, creating a child for each missing character.
+2. For an ordinary character, follow its matching child. For a dot, try every existing child recursively.
+3. A search succeeds only if it consumes all characters at a node marked as a word ending.
+
+**Example.** After adding bad and dad, .ad matches either word while .aa matches neither.
