@@ -8,7 +8,9 @@ Traverse tree levels in alternating directions.
 
 ## The idea
 
-Collect each breadth-first level and reverse alternate levels.
+Traverse the tree one level at a time with a queue. Collect each level in left-to-right order. Reverse the collected values on alternate levels. Toggle the direction after each level, keeping the queue in normal child order.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0103.Binary%20Tree%20Zigzag%20Level%20Order%20Traversal/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Traverse the tree one level at a time with a queue.
+2. Collect each level in left-to-right order. Reverse the collected values on alternate levels.
+3. Toggle the direction after each level, keeping the queue in normal child order.
+
+**Example.** For [1,2,3,4,5], the levels are [1], [3,2], [4,5].

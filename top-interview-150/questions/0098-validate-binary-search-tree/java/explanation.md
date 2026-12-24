@@ -60,3 +60,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0098.Validate%20Binary%20Search%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Walk the tree in order using a stack, visiting the left subtree before the node and then the right subtree.
+2. Remember the last value visited. Every new value must be strictly greater.
+3. Return false on a repeated or smaller value. Return true after all nodes pass.
+
+**Example.** A root 5 with left child 6 fails because 6 is visited before 5.

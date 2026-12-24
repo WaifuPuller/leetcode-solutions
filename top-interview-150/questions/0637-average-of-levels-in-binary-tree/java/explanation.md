@@ -67,3 +67,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0637.Average%20of%20Levels%20in%20Binary%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track a sum and a node count for each depth.
+2. Visit each node and add its value to the sum for its depth, increasing the count by one.
+3. Divide each depth's sum by its count to produce the averages.
+
+**Example.** For levels [3], [9,20], [15,7], the averages are 3, 14.5 and 11.

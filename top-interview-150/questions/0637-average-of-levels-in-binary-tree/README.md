@@ -8,7 +8,9 @@ Average values at each tree level.
 
 ## The idea
 
-Sum the nodes of each breadth-first level and divide by its size.
+Track a sum and a node count for each depth. Visit each node and add its value to the sum for its depth, increasing the count by one. Divide each depth's sum by its count to produce the averages.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -54,3 +56,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0600-0699/0637.Average%20of%20Levels%20in%20Binary%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track a sum and a node count for each depth.
+2. Visit each node and add its value to the sum for its depth, increasing the count by one.
+3. Divide each depth's sum by its count to produce the averages.
+
+**Example.** For levels [3], [9,20], [15,7], the averages are 3, 14.5 and 11.

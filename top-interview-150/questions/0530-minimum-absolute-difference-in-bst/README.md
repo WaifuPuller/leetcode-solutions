@@ -8,7 +8,9 @@ Find the minimum difference between BST values.
 
 ## The idea
 
-Visit nodes in sorted order and compare adjacent values.
+Visit a binary search tree in sorted order using an explicit stack. Keep the previous value and compare it with the current value. In sorted order, the smallest gap occurs between neighbors. Update the minimum gap and continue to the right subtree.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0530.Minimum%20Absolute%20Difference%20in%20BST/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Visit a binary search tree in sorted order using an explicit stack.
+2. Keep the previous value and compare it with the current value. In sorted order, the smallest gap occurs between neighbors.
+3. Update the minimum gap and continue to the right subtree.
+
+**Example.** For sorted values [1,4,6], the gaps are 3 and 2, so return 2.

@@ -79,3 +79,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0230.Kth%20Smallest%20Element%20in%20a%20BST/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Count the number of nodes in each subtree and store those counts.
+2. At a node, compare k with the size of its left subtree plus one.
+3. If k matches, return the node. If k is larger, subtract the left size and one before moving right. Otherwise move left.
+
+**Example.** For root 3 with children 1 and 4 and right child of 1 equal to 2, k = 2 returns 2.

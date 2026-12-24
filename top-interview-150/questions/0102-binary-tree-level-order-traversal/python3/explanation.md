@@ -62,3 +62,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0102.Binary%20Tree%20Level%20Order%20Traversal/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Put the root in a queue if the tree is nonempty.
+2. At each level, save the current queue size. Remove exactly that many nodes, collecting their values and adding their children.
+3. Append the collected values as one level. Repeat until the queue is empty.
+
+**Example.** For [1,2,3], the first level is [1] and the next is [2,3].

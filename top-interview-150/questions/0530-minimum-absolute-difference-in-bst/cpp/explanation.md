@@ -62,3 +62,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0530.Minimum%20Absolute%20Difference%20in%20BST/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Visit a binary search tree in sorted order using an explicit stack.
+2. Keep the previous value and compare it with the current value. In sorted order, the smallest gap occurs between neighbors.
+3. Update the minimum gap and continue to the right subtree.
+
+**Example.** For sorted values [1,4,6], the gaps are 3 and 2, so return 2.

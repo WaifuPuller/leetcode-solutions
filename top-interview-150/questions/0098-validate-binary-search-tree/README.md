@@ -8,7 +8,9 @@ Check whether a tree is a valid BST.
 
 ## The idea
 
-Ensure inorder values strictly increase or pass valid bounds to children.
+Walk the tree in order using a stack, visiting the left subtree before the node and then the right subtree. Remember the last value visited. Every new value must be strictly greater. Return false on a repeated or smaller value. Return true after all nodes pass.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0098.Validate%20Binary%20Search%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Walk the tree in order using a stack, visiting the left subtree before the node and then the right subtree.
+2. Remember the last value visited. Every new value must be strictly greater.
+3. Return false on a repeated or smaller value. Return true after all nodes pass.
+
+**Example.** A root 5 with left child 6 fails because 6 is visited before 5.

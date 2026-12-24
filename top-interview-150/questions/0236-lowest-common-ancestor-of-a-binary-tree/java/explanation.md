@@ -48,3 +48,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0236.Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Return immediately when the current node is empty or equals either target.
+2. Search both child subtrees. A returned node means that subtree contains a target or its common ancestor.
+3. If both sides return a node, the current node is the answer. Otherwise return the nonempty side.
+
+**Example.** In a tree with root 3 and children 5 and 1, the ancestor of 5 and 1 is 3.

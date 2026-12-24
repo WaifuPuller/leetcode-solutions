@@ -69,3 +69,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0103.Binary%20Tree%20Zigzag%20Level%20Order%20Traversal/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Traverse the tree one level at a time with a queue.
+2. Collect each level in left-to-right order. Reverse the collected values on alternate levels.
+3. Toggle the direction after each level, keeping the queue in normal child order.
+
+**Example.** For [1,2,3,4,5], the levels are [1], [3,2], [4,5].

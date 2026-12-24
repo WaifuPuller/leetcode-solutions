@@ -8,7 +8,9 @@ Return tree values level by level.
 
 ## The idea
 
-Use a queue and process exactly the current level's nodes together.
+Put the root in a queue if the tree is nonempty. At each level, save the current queue size. Remove exactly that many nodes, collecting their values and adding their children. Append the collected values as one level. Repeat until the queue is empty.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0102.Binary%20Tree%20Level%20Order%20Traversal/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Put the root in a queue if the tree is nonempty.
+2. At each level, save the current queue size. Remove exactly that many nodes, collecting their values and adding their children.
+3. Append the collected values as one level. Repeat until the queue is empty.
+
+**Example.** For [1,2,3], the first level is [1] and the next is [2,3].

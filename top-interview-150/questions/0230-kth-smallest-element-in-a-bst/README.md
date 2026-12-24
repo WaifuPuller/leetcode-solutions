@@ -8,7 +8,9 @@ Find the kth smallest value in a BST.
 
 ## The idea
 
-Count nodes during an inorder traversal.
+Count the number of nodes in each subtree and store those counts. At a node, compare k with the size of its left subtree plus one. If k matches, return the node. If k is larger, subtract the left size and one before moving right. Otherwise move left.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0230.Kth%20Smallest%20Element%20in%20a%20BST/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Count the number of nodes in each subtree and store those counts.
+2. At a node, compare k with the size of its left subtree plus one.
+3. If k matches, return the node. If k is larger, subtract the left size and one before moving right. Otherwise move left.
+
+**Example.** For root 3 with children 1 and 4 and right child of 1 equal to 2, k = 2 returns 2.
