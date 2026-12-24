@@ -8,7 +8,9 @@ Find the minimum path sum through a triangle.
 
 ## The idea
 
-Work upward, adding the smaller of the two child costs.
+Start at the bottom of the triangle, where no further move is needed. For each value one row higher, add the smaller of the two reachable totals below it. Reuse a one-dimensional array for these totals. The top entry becomes the minimum path sum.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0120.Triangle/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Start at the bottom of the triangle, where no further move is needed.
+2. For each value one row higher, add the smaller of the two reachable totals below it.
+3. Reuse a one-dimensional array for these totals. The top entry becomes the minimum path sum.
+
+**Example.** For [[2],[3,4],[6,5,7]], the minimum path 2+3+5 sums to 10.

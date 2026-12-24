@@ -55,3 +55,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0149.Max%20Points%20on%20a%20Line/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Choose one point as an anchor and compute the coordinate difference to each later point.
+2. Divide both differences by their greatest common divisor to give the line direction a consistent representation.
+3. Count identical directions from the anchor. Add one for the anchor and keep the largest count.
+
+**Example.** For (0,0), (1,1), (2,2), both directions reduce to (1,1), giving three points.

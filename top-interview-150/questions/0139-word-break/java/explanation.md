@@ -67,3 +67,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0139.Word%20Break/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Insert dictionary words into a trie so their prefixes can be searched efficiently.
+2. Work backward through the string. For each start position, follow trie links while matching characters.
+3. Mark a position possible when a complete word ends there and the remaining suffix is already possible.
+
+**Example.** For catsanddog with cat, cats, and, sand and dog, a valid split is cats + and + dog.

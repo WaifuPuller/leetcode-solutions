@@ -8,7 +8,9 @@ Find the maximum number of collinear points.
 
 ## The idea
 
-Count matching slopes from each anchor point using reduced direction pairs.
+Choose one point as an anchor and compute the coordinate difference to each later point. Divide both differences by their greatest common divisor to give the line direction a consistent representation. Count identical directions from the anchor. Add one for the anchor and keep the largest count.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0149.Max%20Points%20on%20a%20Line/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Choose one point as an anchor and compute the coordinate difference to each later point.
+2. Divide both differences by their greatest common divisor to give the line direction a consistent representation.
+3. Count identical directions from the anchor. Add one for the anchor and keep the largest count.
+
+**Example.** For (0,0), (1,1), (2,2), both directions reduce to (1,1), giving three points.

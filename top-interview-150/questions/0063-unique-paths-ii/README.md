@@ -8,7 +8,9 @@ Count paths through a grid with obstacles.
 
 ## The idea
 
-Set blocked cells to zero and add paths from above and left elsewhere.
+Store the number of paths reaching each cell, with zero paths through obstacles. Initialize the first row and column only until an obstacle blocks them. For every open interior cell, add the counts from above and left. Return the bottom-right count.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0063.Unique%20Paths%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Store the number of paths reaching each cell, with zero paths through obstacles.
+2. Initialize the first row and column only until an obstacle blocks them.
+3. For every open interior cell, add the counts from above and left. Return the bottom-right count.
+
+**Example.** For [[0,0,0],[0,1,0],[0,0,0]], the two routes around the obstacle give 2.

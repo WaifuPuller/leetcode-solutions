@@ -56,3 +56,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0063.Unique%20Paths%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Store the number of paths reaching each cell, with zero paths through obstacles.
+2. Initialize the first row and column only until an obstacle blocks them.
+3. For every open interior cell, add the counts from above and left. Return the bottom-right count.
+
+**Example.** For [[0,0,0],[0,1,0],[0,0,0]], the two routes around the obstacle give 2.

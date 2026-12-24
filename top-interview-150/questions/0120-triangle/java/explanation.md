@@ -38,3 +38,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0120.Triangle/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Start at the bottom of the triangle, where no further move is needed.
+2. For each value one row higher, add the smaller of the two reachable totals below it.
+3. Reuse a one-dimensional array for these totals. The top entry becomes the minimum path sum.
+
+**Example.** For [[2],[3,4],[6,5,7]], the minimum path 2+3+5 sums to 10.

@@ -39,3 +39,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0198.House%20Robber/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track the best amount when the current house is skipped and when it is robbed.
+2. Skipping permits either previous state. Robbing requires the previous house to be skipped.
+3. Update both states together for each house and return the larger final amount.
+
+**Example.** For [2,7,9,3,1], robbing 2, 9 and 1 gives 12.

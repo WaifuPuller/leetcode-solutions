@@ -45,3 +45,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0064.Minimum%20Path%20Sum/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Set the starting cell to its own cost. Fill the first row and first column by accumulating their only possible paths.
+2. For each remaining cell, choose the cheaper total from above or from the left.
+3. Add the current cell's cost and return the total at the bottom-right corner.
+
+**Example.** For [[1,3],[1,1]], the cheaper path goes down then right and costs 3.

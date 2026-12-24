@@ -42,3 +42,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0322.Coin%20Change/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Let the table entry for each amount hold the fewest coins needed. Amount zero needs zero coins.
+2. For each coin, consider every amount at least as large as that coin. Compare the existing answer with one plus the answer for the remaining amount.
+3. Return -1 when the target entry is still unreachable.
+
+**Example.** For coins [1,3,4] and amount 6, two 3s are optimal.

@@ -8,7 +8,9 @@ Find the fewest coins needed for an amount.
 
 ## The idea
 
-Build the minimum coin count for each amount from smaller amounts.
+Let the table entry for each amount hold the fewest coins needed. Amount zero needs zero coins. For each coin, consider every amount at least as large as that coin. Compare the existing answer with one plus the answer for the remaining amount. Return -1 when the target entry is still unreachable.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0322.Coin%20Change/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Let the table entry for each amount hold the fewest coins needed. Amount zero needs zero coins.
+2. For each coin, consider every amount at least as large as that coin. Compare the existing answer with one plus the answer for the remaining amount.
+3. Return -1 when the target entry is still unreachable.
+
+**Example.** For coins [1,3,4] and amount 6, two 3s are optimal.

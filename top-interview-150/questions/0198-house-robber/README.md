@@ -8,7 +8,9 @@ Maximize money from nonadjacent houses.
 
 ## The idea
 
-At each house compare skipping it with taking it plus the best two positions earlier.
+Track the best amount when the current house is skipped and when it is robbed. Skipping permits either previous state. Robbing requires the previous house to be skipped. Update both states together for each house and return the larger final amount.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0198.House%20Robber/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track the best amount when the current house is skipped and when it is robbed.
+2. Skipping permits either previous state. Robbing requires the previous house to be skipped.
+3. Update both states together for each house and return the larger final amount.
+
+**Example.** For [2,7,9,3,1], robbing 2, 9 and 1 gives 12.

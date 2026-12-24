@@ -44,3 +44,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0070.Climbing%20Stairs/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. There is one way to stand at step zero and one way to reach step one.
+2. To reach each later step, add the ways to reach the previous step and the step before that.
+3. Keep only the two most recent counts and return the count for n.
+
+**Example.** For n = 3, the ways are 1+1 = 2 for step 2 and 2+1 = 3 for step 3.

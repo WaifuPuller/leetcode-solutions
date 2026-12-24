@@ -8,7 +8,9 @@ Count ways to climb using one or two steps.
 
 ## The idea
 
-Each count is the sum of the previous two counts.
+There is one way to stand at step zero and one way to reach step one. To reach each later step, add the ways to reach the previous step and the step before that. Keep only the two most recent counts and return the count for n.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0070.Climbing%20Stairs/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. There is one way to stand at step zero and one way to reach step one.
+2. To reach each later step, add the ways to reach the previous step and the step before that.
+3. Keep only the two most recent counts and return the count for n.
+
+**Example.** For n = 3, the ways are 1+1 = 2 for step 2 and 2+1 = 3 for step 3.

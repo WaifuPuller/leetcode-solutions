@@ -8,7 +8,9 @@ Determine whether a string can be split into dictionary words.
 
 ## The idea
 
-Mark each reachable prefix length using earlier reachable prefixes.
+Insert dictionary words into a trie so their prefixes can be searched efficiently. Work backward through the string. For each start position, follow trie links while matching characters. Mark a position possible when a complete word ends there and the remaining suffix is already possible.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0139.Word%20Break/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Insert dictionary words into a trie so their prefixes can be searched efficiently.
+2. Work backward through the string. For each start position, follow trie links while matching characters.
+3. Mark a position possible when a complete word ends there and the remaining suffix is already possible.
+
+**Example.** For catsanddog with cat, cats, and, sand and dog, a valid split is cats + and + dog.
