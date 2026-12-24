@@ -8,7 +8,9 @@ Count islands in a grid.
 
 ## The idea
 
-Flood-fill each unvisited land region and count how many fills start.
+Scan each grid cell and start a new island count whenever unvisited land is found. Mark the land as water and use a stack to visit its horizontal and vertical neighbors. Mark each neighbor when adding it to the stack so the same land cannot be counted twice.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -57,3 +59,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0200.Number%20of%20Islands/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Scan each grid cell and start a new island count whenever unvisited land is found.
+2. Mark the land as water and use a stack to visit its horizontal and vertical neighbors.
+3. Mark each neighbor when adding it to the stack so the same land cannot be counted twice.
+
+**Example.** A row [1,1,0,1] contains two islands.

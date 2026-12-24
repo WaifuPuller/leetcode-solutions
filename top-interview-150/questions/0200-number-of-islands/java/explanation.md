@@ -57,3 +57,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0200.Number%20of%20Islands/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Scan each grid cell and start a new island count whenever unvisited land is found.
+2. Mark the land as water and use a stack to visit its horizontal and vertical neighbors.
+3. Mark each neighbor when adding it to the stack so the same land cannot be counted twice.
+
+**Example.** A row [1,1,0,1] contains two islands.

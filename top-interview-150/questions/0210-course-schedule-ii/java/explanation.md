@@ -56,3 +56,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0210.Course%20Schedule%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Build the prerequisite graph and count incoming edges for each course.
+2. Take a course with zero remaining prerequisites, append it to the answer and reduce the counts of its neighbors.
+3. If the answer contains every course, return it. Otherwise a cycle prevents a valid order, so return an empty list.
+
+**Example.** For [[1,0]], [0,1] is a valid order.

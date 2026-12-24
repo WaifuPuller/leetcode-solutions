@@ -8,7 +8,9 @@ Capture regions of O surrounded by X.
 
 ## The idea
 
-Mark O cells reachable from the boundary, then flip only unmarked cells.
+Find boundary cells containing O and mark them temporarily. Explore adjacent O cells from the boundary, marking every reachable cell as safe. Replace unmarked O cells with X and restore safe marks to O.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0130.Surrounded%20Regions/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Find boundary cells containing O and mark them temporarily.
+2. Explore adjacent O cells from the boundary, marking every reachable cell as safe.
+3. Replace unmarked O cells with X and restore safe marks to O.
+
+**Example.** In a board of X cells, a single interior O becomes X unless connected to the edge.

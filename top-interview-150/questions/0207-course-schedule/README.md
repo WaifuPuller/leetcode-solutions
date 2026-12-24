@@ -8,7 +8,9 @@ Determine whether all courses can be completed.
 
 ## The idea
 
-Topologically remove courses with no remaining prerequisites and detect a cycle.
+Build a directed graph from each prerequisite to the course that depends on it. Count incoming edges for each course. Start with courses having zero incoming edges. Remove one course at a time and reduce the counts of its outgoing neighbors. Add newly available courses to the queue. All courses can be finished exactly when every course is removed.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0207.Course%20Schedule/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Build a directed graph from each prerequisite to the course that depends on it. Count incoming edges for each course.
+2. Start with courses having zero incoming edges. Remove one course at a time and reduce the counts of its outgoing neighbors.
+3. Add newly available courses to the queue. All courses can be finished exactly when every course is removed.
+
+**Example.** With prerequisites [[1,0],[2,1]], courses 0, 1 and 2 can be removed in order.

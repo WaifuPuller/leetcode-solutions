@@ -8,7 +8,9 @@ Return a valid course order.
 
 ## The idea
 
-Use prerequisite counts and a queue to build a topological ordering.
+Build the prerequisite graph and count incoming edges for each course. Take a course with zero remaining prerequisites, append it to the answer and reduce the counts of its neighbors. If the answer contains every course, return it. Otherwise a cycle prevents a valid order, so return an empty list.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0210.Course%20Schedule%20II/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Build the prerequisite graph and count incoming edges for each course.
+2. Take a course with zero remaining prerequisites, append it to the answer and reduce the counts of its neighbors.
+3. If the answer contains every course, return it. Otherwise a cycle prevents a valid order, so return an empty list.
+
+**Example.** For [[1,0]], [0,1] is a valid order.

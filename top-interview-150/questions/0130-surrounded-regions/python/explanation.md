@@ -58,3 +58,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0130.Surrounded%20Regions/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Find boundary cells containing O and mark them temporarily.
+2. Explore adjacent O cells from the boundary, marking every reachable cell as safe.
+3. Replace unmarked O cells with X and restore safe marks to O.
+
+**Example.** In a board of X cells, a single interior O becomes X unless connected to the edge.

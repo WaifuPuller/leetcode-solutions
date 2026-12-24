@@ -59,3 +59,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0399.Evaluate%20Division/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Represent each variable by a parent and a weight relating it to its parent.
+2. Find and compress parent paths while multiplying weights. Merge the roots of variables in each known equation using the given ratio.
+3. For a query, return -1 if either variable is unknown or their roots differ. Otherwise divide their weights.
+
+**Example.** If a/b = 2 and b/c = 3, then a/c = 6.

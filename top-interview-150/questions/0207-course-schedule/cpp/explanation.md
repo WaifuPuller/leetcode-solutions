@@ -56,3 +56,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0207.Course%20Schedule/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Build a directed graph from each prerequisite to the course that depends on it. Count incoming edges for each course.
+2. Start with courses having zero incoming edges. Remove one course at a time and reduce the counts of its outgoing neighbors.
+3. Add newly available courses to the queue. All courses can be finished exactly when every course is removed.
+
+**Example.** With prerequisites [[1,0],[2,1]], courses 0, 1 and 2 can be removed in order.

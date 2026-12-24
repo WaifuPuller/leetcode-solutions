@@ -53,3 +53,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0433.Minimum%20Genetic%20Mutation/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Place the starting gene and distance zero in a queue.
+2. From each gene, consider bank entries that differ in exactly one character and have not been visited.
+3. Enqueue them with distance one greater. Return the distance when the end gene is reached or -1 if none is reachable.
+
+**Example.** Changing AACCGGTT to AACCGGTA takes one mutation if the latter is in the bank.

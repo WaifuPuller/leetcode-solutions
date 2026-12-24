@@ -68,3 +68,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0133.Clone%20Graph/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Keep a map from each original graph node to its copy.
+2. Create and record a copy before visiting neighbors. This prevents infinite recursion around cycles.
+3. For each neighbor, attach its existing or newly created copy to the current copy.
+
+**Example.** For two nodes connected to each other, the map ensures the copy points back to the same copied node.

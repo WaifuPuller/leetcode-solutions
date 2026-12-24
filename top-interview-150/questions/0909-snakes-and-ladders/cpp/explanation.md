@@ -59,3 +59,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0900-0999/0909.Snakes%20and%20Ladders/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Number the squares from the bottom row upward in alternating directions.
+2. Use a queue to explore all positions reachable in one dice roll. Convert each square number to its row and column, then follow any snake or ladder.
+3. Mark destinations visited and count breadth-first levels. The first time the final square is reached gives the minimum rolls.
+
+**Example.** On a 2 by 2 board without jumps, square 4 is reachable in one roll.

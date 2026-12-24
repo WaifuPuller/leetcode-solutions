@@ -8,7 +8,9 @@ Find the shortest mutation sequence.
 
 ## The idea
 
-Breadth-first search valid gene strings one character change at a time.
+Place the starting gene and distance zero in a queue. From each gene, consider bank entries that differ in exactly one character and have not been visited. Enqueue them with distance one greater. Return the distance when the end gene is reached or -1 if none is reachable.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0400-0499/0433.Minimum%20Genetic%20Mutation/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Place the starting gene and distance zero in a queue.
+2. From each gene, consider bank entries that differ in exactly one character and have not been visited.
+3. Enqueue them with distance one greater. Return the distance when the end gene is reached or -1 if none is reachable.
+
+**Example.** Changing AACCGGTT to AACCGGTA takes one mutation if the latter is in the bank.
