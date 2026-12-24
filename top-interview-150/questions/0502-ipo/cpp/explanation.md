@@ -51,3 +51,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0502.IPO/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Keep projects ordered by required capital and available profits in a max-heap.
+2. Move every project affordable with current capital into the profit heap.
+3. Choose the largest available profit, add it to capital and repeat up to k times. Stop if no project is affordable.
+
+**Example.** With capital 0 and an available profit of 1, taking it may unlock a project requiring 1.

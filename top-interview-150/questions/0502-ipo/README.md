@@ -8,7 +8,9 @@ Maximize project profit under a capital limit.
 
 ## The idea
 
-Add affordable projects to a max-heap and select the most profitable next.
+Keep projects ordered by required capital and available profits in a max-heap. Move every project affordable with current capital into the profit heap. Choose the largest available profit, add it to capital and repeat up to k times. Stop if no project is affordable.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -48,3 +50,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0500-0599/0502.IPO/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Keep projects ordered by required capital and available profits in a max-heap.
+2. Move every project affordable with current capital into the profit heap.
+3. Choose the largest available profit, add it to capital and repeat up to k times. Stop if no project is affordable.
+
+**Example.** With capital 0 and an available profit of 1, taking it may unlock a project requiring 1.

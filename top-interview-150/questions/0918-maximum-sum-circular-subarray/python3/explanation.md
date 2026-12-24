@@ -50,3 +50,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0900-0999/0918.Maximum%20Sum%20Circular%20Subarray/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Track the total sum along with the best ordinary subarray and the smallest ordinary subarray.
+2. A wrapping subarray can be formed by removing a minimum-sum middle segment from the total.
+3. Compare the ordinary maximum with the wrapping candidate. Handle the all-negative case so an empty subarray is not chosen.
+
+**Example.** For [5,-3,5], removing -3 leaves a wrapping sum of 10.

@@ -53,3 +53,13 @@ Use a sample from the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0295.Find%20Median%20from%20Data%20Stream/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Keep a lower half and an upper half in two heaps. The lower heap is represented with negated values in Python.
+2. Insert each number into the appropriate half and rebalance so their sizes differ by at most one.
+3. If sizes match, average the two boundary values. Otherwise use the boundary of the larger half.
+
+**Example.** After adding 1, 2 and 3, the median is 2. After adding 4, it is 2.5.

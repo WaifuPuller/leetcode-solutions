@@ -45,3 +45,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0215.Kth%20Largest%20Element%20in%20an%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Count how often each number occurs.
+2. Walk downward from the largest value, subtracting each value's count from k.
+3. When k reaches zero or less, the current value is the kth largest, counting duplicates.
+
+**Example.** For [3,2,1,5,6,4] and k = 2, 6 is first and 5 is second.

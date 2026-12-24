@@ -50,3 +50,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0300-0399/0373.Find%20K%20Pairs%20with%20Smallest%20Sums/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Treat each first-array value paired with the second array as a sorted row of sums.
+2. Put the first pair of each relevant row in a min-heap, storing its indices.
+3. Pop the smallest sum, record its pair and push the next pair in that row. Stop after k pairs or an empty heap.
+
+**Example.** For [1,7] and [2,4], the first two pairs are [1,2] and [1,4].

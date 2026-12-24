@@ -8,7 +8,9 @@ Find a peak element.
 
 ## The idea
 
-Binary-search toward the side that rises.
+Compare the middle value with the value immediately to its right. If the slope rises, move the left boundary past the middle. If it falls, keep the middle and search left. When the boundaries meet, return that position. The array edges count as having smaller outside neighbors.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0162.Find%20Peak%20Element/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Compare the middle value with the value immediately to its right.
+2. If the slope rises, move the left boundary past the middle. If it falls, keep the middle and search left.
+3. When the boundaries meet, return that position. The array edges count as having smaller outside neighbors.
+
+**Example.** For [1,2,1,3,5,6,4], index 5 is a peak.

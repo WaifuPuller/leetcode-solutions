@@ -8,7 +8,9 @@ Find the maximum circular subarray sum.
 
 ## The idea
 
-Compare the ordinary maximum with total minus the minimum subarray, handling all-negative input.
+Track the total sum along with the best ordinary subarray and the smallest ordinary subarray. A wrapping subarray can be formed by removing a minimum-sum middle segment from the total. Compare the ordinary maximum with the wrapping candidate. Handle the all-negative case so an empty subarray is not chosen.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0900-0999/0918.Maximum%20Sum%20Circular%20Subarray/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Track the total sum along with the best ordinary subarray and the smallest ordinary subarray.
+2. A wrapping subarray can be formed by removing a minimum-sum middle segment from the total.
+3. Compare the ordinary maximum with the wrapping candidate. Handle the all-negative case so an empty subarray is not chosen.
+
+**Example.** For [5,-3,5], removing -3 leaves a wrapping sum of 10.

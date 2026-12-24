@@ -8,7 +8,9 @@ Add two binary strings.
 
 ## The idea
 
-Add bits from right to left while carrying overflow.
+Start at the right ends of both binary strings with a carry of zero. Add the available bits and the carry. The remainder after division by two is the next output bit, and the quotient is the new carry. Continue while bits or carry remain, then reverse the collected bits.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0000-0099/0067.Add%20Binary/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Start at the right ends of both binary strings with a carry of zero.
+2. Add the available bits and the carry. The remainder after division by two is the next output bit, and the quotient is the new carry.
+3. Continue while bits or carry remain, then reverse the collected bits.
+
+**Example.** For 11 plus 1, the result is 100.

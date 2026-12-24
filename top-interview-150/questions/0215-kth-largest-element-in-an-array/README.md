@@ -8,7 +8,9 @@ Find the kth largest value.
 
 ## The idea
 
-Partition values around a pivot until the pivot reaches the desired rank.
+Count how often each number occurs. Walk downward from the largest value, subtracting each value's count from k. When k reaches zero or less, the current value is the kth largest, counting duplicates.
+
+The Python 3 implementation is the reference for these steps. Other languages may use a different implementation of the same idea.
 
 ## Work through an example
 
@@ -52,3 +54,11 @@ Prepared for submission. See the plan's [progress tracker](../../PROGRESS.md) fo
 ## Attribution
 
 Solution code is adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0200-0299/0215.Kth%20Largest%20Element%20in%20an%20Array/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include language compatibility adjustments and beginner explanations.
+
+## Worked example and reasoning
+
+1. Count how often each number occurs.
+2. Walk downward from the largest value, subtracting each value's count from k.
+3. When k reaches zero or less, the current value is the kth largest, counting duplicates.
+
+**Example.** For [3,2,1,5,6,4] and k = 2, 6 is first and 5 is second.

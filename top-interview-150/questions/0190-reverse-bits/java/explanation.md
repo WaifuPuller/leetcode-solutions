@@ -37,3 +37,13 @@ Use the sample in the [question guide](../README.md). Write down the variables o
 ## Attribution
 
 Code adapted from [Doocs LeetCode](https://github.com/doocs/leetcode/blob/main/solution/0100-0199/0190.Reverse%20Bits/README_EN.md) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the question guide for changes.
+
+## Conceptual walkthrough
+
+These steps describe the Python 3 reference approach. Compare the adjacent code for language-specific implementation details.
+
+1. Read the lowest bit of the input using a bitwise AND with 1.
+2. Place that bit in the corresponding position from the opposite end of the 32-bit result.
+3. Shift the input right and repeat 32 times, including leading zero bits.
+
+**Example.** A value with only its lowest bit set becomes a value with only bit 31 set.
