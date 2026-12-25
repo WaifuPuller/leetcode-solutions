@@ -18,7 +18,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | [Previously accepted](../top-interview-150/questions/0034-find-first-and-last-position-of-element-in-sorted-array/README.md) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Previously accepted](../top-interview-150/questions/0035-search-insert-position/README.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [Previously accepted](../top-interview-150/questions/0036-valid-sudoku/README.md) |
-| 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | Pending |
+| 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | [Accepted](questions/0037-sudoku-solver/README.md) · [Python](https://leetcode.com/problems/sudoku-solver/submissions/2224563586/) · [Python3](https://leetcode.com/problems/sudoku-solver/submissions/2224563748/) · [Java](https://leetcode.com/problems/sudoku-solver/submissions/2224563898/) · [C++](https://leetcode.com/problems/sudoku-solver/submissions/2224564019/) |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | [Previously accepted](../top-interview-150/questions/0039-combination-sum/README.md) |
 | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Pending |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | Pending |
