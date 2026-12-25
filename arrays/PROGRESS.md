@@ -9,7 +9,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Previously accepted](../top-interview-150/questions/0011-container-with-most-water/README.md) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Previously accepted](../top-interview-150/questions/0014-longest-common-prefix/README.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [Previously accepted](../top-interview-150/questions/0015-3sum/README.md) |
-| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Pending |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | [Accepted](questions/0016-3sum-closest/README.md) · [Python](https://leetcode.com/problems/3sum-closest/submissions/2224559387/) · [Python3](https://leetcode.com/problems/3sum-closest/submissions/2224559509/) · [Java](https://leetcode.com/problems/3sum-closest/submissions/2224559586/) · [C++](https://leetcode.com/problems/3sum-closest/submissions/2224559671/) |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Pending |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [Previously accepted](../top-interview-150/questions/0026-remove-duplicates-from-sorted-array/README.md) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [Previously accepted](../top-interview-150/questions/0027-remove-element/README.md) |
