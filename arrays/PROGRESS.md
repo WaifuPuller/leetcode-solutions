@@ -156,7 +156,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 335 | [Self Crossing](https://leetcode.com/problems/self-crossing/) | Hard | [Accepted](questions/0335-self-crossing/README.md) · [Python](https://leetcode.com/problems/self-crossing/submissions/2224603774/) · [Python3](https://leetcode.com/problems/self-crossing/submissions/2224603896/) · [Java](https://leetcode.com/problems/self-crossing/submissions/2224604041/) · [C++](https://leetcode.com/problems/self-crossing/submissions/2224604163/) |
 | 336 | [Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/) | Hard | Pending |
 | 346 | [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/) | Easy | Premium |
-| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Pending |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [Accepted](questions/0347-top-k-frequent-elements/README.md) · [Python](https://leetcode.com/problems/top-k-frequent-elements/submissions/2224604467/) · [Python3](https://leetcode.com/problems/top-k-frequent-elements/submissions/2224605013/) · [Java](https://leetcode.com/problems/top-k-frequent-elements/submissions/2224605089/) · [C++](https://leetcode.com/problems/top-k-frequent-elements/submissions/2224605226/) |
 | 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Premium |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Pending |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Pending |
