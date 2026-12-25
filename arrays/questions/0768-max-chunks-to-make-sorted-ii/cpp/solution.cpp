@@ -1,0 +1,21 @@
+// Adapted from Doocs LeetCode, CC BY-SA 4.0. See ../README.md.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int maxChunksToSorted(vector<int>& arr) {
+        stack<int> stk;
+        for (int& v : arr) {
+            if (stk.empty() || stk.top() <= v)
+                stk.push(v);
+            else {
+                int mx = stk.top();
+                stk.pop();
+                while (!stk.empty() && stk.top() > v) stk.pop();
+                stk.push(mx);
+            }
+        }
+        return stk.size();
+    }
+};

@@ -345,21 +345,21 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | [Accepted](questions/0746-min-cost-climbing-stairs/README.md) · [Prior record](../leetcode-75/questions/0746-min-cost-climbing-stairs/README.md) |
 | 747 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | Easy | [Accepted](questions/0747-largest-number-at-least-twice-of-others/README.md) · [Python](https://leetcode.com/problems/largest-number-at-least-twice-of-others/submissions/2224720937/) · [Python3](https://leetcode.com/problems/largest-number-at-least-twice-of-others/submissions/2224721060/) · [Java](https://leetcode.com/problems/largest-number-at-least-twice-of-others/submissions/2224721162/) · [C++](https://leetcode.com/problems/largest-number-at-least-twice-of-others/submissions/2224721281/) |
 | 748 | [Shortest Completing Word](https://leetcode.com/problems/shortest-completing-word/) | Easy | [Accepted](questions/0748-shortest-completing-word/README.md) · [Python](https://leetcode.com/problems/shortest-completing-word/submissions/2224721690/) · [Python3](https://leetcode.com/problems/shortest-completing-word/submissions/2224721793/) · [Java](https://leetcode.com/problems/shortest-completing-word/submissions/2224721912/) · [C++](https://leetcode.com/problems/shortest-completing-word/submissions/2224722083/) |
-| 749 | [Contain Virus](https://leetcode.com/problems/contain-virus/) | Hard | Pending |
+| 749 | [Contain Virus](https://leetcode.com/problems/contain-virus/) | Hard | [Draft](questions/0749-contain-virus/README.md) · Verification pending |
 | 750 | [Number Of Corner Rectangles](https://leetcode.com/problems/number-of-corner-rectangles/) | Medium | Premium |
-| 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium | Pending |
+| 752 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium | [Draft](questions/0752-open-the-lock/README.md) · Verification pending |
 | 755 | [Pour Water](https://leetcode.com/problems/pour-water/) | Medium | Premium |
-| 757 | [Set Intersection Size At Least Two](https://leetcode.com/problems/set-intersection-size-at-least-two/) | Hard | Pending |
+| 757 | [Set Intersection Size At Least Two](https://leetcode.com/problems/set-intersection-size-at-least-two/) | Hard | [Draft](questions/0757-set-intersection-size-at-least-two/README.md) · Verification pending |
 | 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | Medium | Premium |
 | 759 | [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | Hard | Premium |
 | 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | Easy | Premium |
-| 764 | [Largest Plus Sign](https://leetcode.com/problems/largest-plus-sign/) | Medium | Pending |
-| 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | Pending |
-| 768 | [Max Chunks To Make Sorted II](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/) | Hard | Pending |
-| 769 | [Max Chunks To Make Sorted](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Medium | Pending |
-| 773 | [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/) | Hard | Pending |
+| 764 | [Largest Plus Sign](https://leetcode.com/problems/largest-plus-sign/) | Medium | [Draft](questions/0764-largest-plus-sign/README.md) · Verification pending |
+| 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | [Draft](questions/0766-toeplitz-matrix/README.md) · Verification pending |
+| 768 | [Max Chunks To Make Sorted II](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/) | Hard | [Draft](questions/0768-max-chunks-to-make-sorted-ii/README.md) · Verification pending |
+| 769 | [Max Chunks To Make Sorted](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Medium | [Draft](questions/0769-max-chunks-to-make-sorted/README.md) · Verification pending |
+| 773 | [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/) | Hard | [Draft](questions/0773-sliding-puzzle/README.md) · Verification pending |
 | 774 | [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) | Hard | Premium |
-| 775 | [Global and Local Inversions](https://leetcode.com/problems/global-and-local-inversions/) | Medium | Pending |
+| 775 | [Global and Local Inversions](https://leetcode.com/problems/global-and-local-inversions/) | Medium | [Draft](questions/0775-global-and-local-inversions/README.md) · Verification pending |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | Pending |
 | 781 | [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest/) | Medium | Pending |
 | 782 | [Transform to Chessboard](https://leetcode.com/problems/transform-to-chessboard/) | Hard | Pending |
