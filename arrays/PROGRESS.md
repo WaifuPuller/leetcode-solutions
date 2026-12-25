@@ -369,15 +369,15 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 794 | [Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/) | Medium | [Draft](questions/0794-valid-tic-tac-toe-state/README.md) · Verification pending |
 | 795 | [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) | Medium | [Draft](questions/0795-number-of-subarrays-with-bounded-maximum/README.md) · Verification pending |
 | 798 | [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) | Hard | [Draft](questions/0798-smallest-rotation-with-highest-score/README.md) · Verification pending |
-| 801 | [Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/) | Hard | Pending |
-| 803 | [Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/) | Hard | Pending |
-| 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | Easy | Pending |
-| 805 | [Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) | Hard | Pending |
-| 806 | [Number of Lines To Write String](https://leetcode.com/problems/number-of-lines-to-write-string/) | Easy | Pending |
-| 807 | [Max Increase to Keep City Skyline](https://leetcode.com/problems/max-increase-to-keep-city-skyline/) | Medium | Pending |
-| 809 | [Expressive Words](https://leetcode.com/problems/expressive-words/) | Medium | Pending |
-| 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | Hard | Pending |
-| 811 | [Subdomain Visit Count](https://leetcode.com/problems/subdomain-visit-count/) | Medium | Pending |
+| 801 | [Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/) | Hard | [Draft](questions/0801-minimum-swaps-to-make-sequences-increasing/README.md) · Verification pending |
+| 803 | [Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/) | Hard | [Draft](questions/0803-bricks-falling-when-hit/README.md) · Verification pending |
+| 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | Easy | [Draft](questions/0804-unique-morse-code-words/README.md) · Verification pending |
+| 805 | [Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) | Hard | [Draft](questions/0805-split-array-with-same-average/README.md) · Verification pending |
+| 806 | [Number of Lines To Write String](https://leetcode.com/problems/number-of-lines-to-write-string/) | Easy | [Draft](questions/0806-number-of-lines-to-write-string/README.md) · Verification pending |
+| 807 | [Max Increase to Keep City Skyline](https://leetcode.com/problems/max-increase-to-keep-city-skyline/) | Medium | [Draft](questions/0807-max-increase-to-keep-city-skyline/README.md) · Verification pending |
+| 809 | [Expressive Words](https://leetcode.com/problems/expressive-words/) | Medium | [Draft](questions/0809-expressive-words/README.md) · Verification pending |
+| 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | Hard | [Draft](questions/0810-chalkboard-xor-game/README.md) · Verification pending |
+| 811 | [Subdomain Visit Count](https://leetcode.com/problems/subdomain-visit-count/) | Medium | [Draft](questions/0811-subdomain-visit-count/README.md) · Verification pending |
 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy | Pending |
 | 813 | [Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) | Medium | Pending |
 | 815 | [Bus Routes](https://leetcode.com/problems/bus-routes/) | Hard | Pending |
