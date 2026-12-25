@@ -268,7 +268,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | Easy | [Accepted](questions/0575-distribute-candies/README.md) · [Python](https://leetcode.com/problems/distribute-candies/submissions/2224666401/) · [Python3](https://leetcode.com/problems/distribute-candies/submissions/2224667106/) · [Java](https://leetcode.com/problems/distribute-candies/submissions/2224667202/) · [C++](https://leetcode.com/problems/distribute-candies/submissions/2224667282/) |
 | 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | Medium | Pending |
 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | Medium | Premium |
-| 587 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard | Pending |
+| 587 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard | [Accepted](questions/0587-erect-the-fence/README.md) · [Python](https://leetcode.com/problems/erect-the-fence/submissions/2224668444/) · [Python3](https://leetcode.com/problems/erect-the-fence/submissions/2224668578/) · [Java](https://leetcode.com/problems/erect-the-fence/submissions/2224668741/) · [C++](https://leetcode.com/problems/erect-the-fence/submissions/2224668960/) |
 | 594 | [Longest Harmonious Subsequence](https://leetcode.com/problems/longest-harmonious-subsequence/) | Easy | Pending |
 | 598 | [Range Addition II](https://leetcode.com/problems/range-addition-ii/) | Easy | Pending |
 | 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | Easy | Pending |
