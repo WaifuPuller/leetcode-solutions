@@ -331,7 +331,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 722 | [Remove Comments](https://leetcode.com/problems/remove-comments/) | Medium | [Accepted](questions/0722-remove-comments/README.md) · [Python](https://leetcode.com/problems/remove-comments/submissions/2224713144/) · [Python3](https://leetcode.com/problems/remove-comments/submissions/2224713275/) · [Java](https://leetcode.com/problems/remove-comments/submissions/2224713399/) · [C++](https://leetcode.com/problems/remove-comments/submissions/2224713575/) |
 | 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | Medium | Premium |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Accepted](questions/0724-find-pivot-index/README.md) · [Prior record](../leetcode-75/questions/0724-find-pivot-index/README.md) |
-| 729 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | Pending |
+| 729 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | [Accepted](questions/0729-my-calendar-i/README.md) · [Python](https://leetcode.com/problems/my-calendar-i/submissions/2224714092/) · [Python3](https://leetcode.com/problems/my-calendar-i/submissions/2224714224/) · [Java](https://leetcode.com/problems/my-calendar-i/submissions/2224714333/) · [C++](https://leetcode.com/problems/my-calendar-i/submissions/2224714472/) |
 | 731 | [My Calendar II](https://leetcode.com/problems/my-calendar-ii/) | Medium | Pending |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Pending |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | Easy | Premium |
