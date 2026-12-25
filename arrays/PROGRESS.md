@@ -225,7 +225,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 487 | [Max Consecutive Ones II](https://leetcode.com/problems/max-consecutive-ones-ii/) | Medium | Premium |
 | 490 | [The Maze](https://leetcode.com/problems/the-maze/) | Medium | Premium |
 | 491 | [Non-decreasing Subsequences](https://leetcode.com/problems/non-decreasing-subsequences/) | Medium | [Accepted](questions/0491-non-decreasing-subsequences/README.md) · [Python](https://leetcode.com/problems/non-decreasing-subsequences/submissions/2224640821/) · [Python3](https://leetcode.com/problems/non-decreasing-subsequences/submissions/2224640907/) · [Java](https://leetcode.com/problems/non-decreasing-subsequences/submissions/2224641027/) · [C++](https://leetcode.com/problems/non-decreasing-subsequences/submissions/2224641178/) |
-| 493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | Pending |
+| 493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | [Accepted](questions/0493-reverse-pairs/README.md) · [Python](https://leetcode.com/problems/reverse-pairs/submissions/2224641493/) · [Python3](https://leetcode.com/problems/reverse-pairs/submissions/2224641651/) · [Java](https://leetcode.com/problems/reverse-pairs/submissions/2224641804/) · [C++](https://leetcode.com/problems/reverse-pairs/submissions/2224641945/) |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Pending |
 | 495 | [Teemo Attacking](https://leetcode.com/problems/teemo-attacking/) | Easy | Pending |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Pending |
