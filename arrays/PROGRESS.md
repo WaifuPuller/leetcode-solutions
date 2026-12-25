@@ -378,7 +378,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 809 | [Expressive Words](https://leetcode.com/problems/expressive-words/) | Medium | [Draft](questions/0809-expressive-words/README.md) · Verification pending |
 | 810 | [Chalkboard XOR Game](https://leetcode.com/problems/chalkboard-xor-game/) | Hard | [Draft](questions/0810-chalkboard-xor-game/README.md) · Verification pending |
 | 811 | [Subdomain Visit Count](https://leetcode.com/problems/subdomain-visit-count/) | Medium | [Draft](questions/0811-subdomain-visit-count/README.md) · Verification pending |
-| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy | Pending |
+| 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy | [Draft](questions/0812-largest-triangle-area/README.md) · Verification pending |
 | 813 | [Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) | Medium | Pending |
 | 815 | [Bus Routes](https://leetcode.com/problems/bus-routes/) | Hard | Pending |
 | 817 | [Linked List Components](https://leetcode.com/problems/linked-list-components/) | Medium | Pending |
