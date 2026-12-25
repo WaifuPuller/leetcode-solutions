@@ -1,0 +1,50 @@
+# Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+from collections import *
+from heapq import *
+from bisect import *
+from itertools import *
+from functools import *
+from math import *
+import random
+from random import choice, randint, randrange, shuffle, sample
+import heapq
+import bisect
+import math
+import collections
+inf = float('inf')
+
+class Trie:
+
+    def __init__(self):
+        self.children = [None] * 26
+        self.isEnd = False
+
+    def insert(self, w):
+        node = self
+        for c in w:
+            idx = ord(c) - ord('a')
+            if not node.children[idx]:
+                node.children[idx] = Trie()
+            node = node.children[idx]
+        node.isEnd = True
+
+class Solution:
+
+    def wordBreak(self, s, wordDict):
+        trie = Trie()
+        for w in wordDict:
+            trie.insert(w)
+        n = len(s)
+        f = [False] * (n + 1)
+        f[n] = True
+        for i in range(n - 1, -1, -1):
+            node = trie
+            for j in range(i, n):
+                idx = ord(s[j]) - ord('a')
+                if not node.children[idx]:
+                    break
+                node = node.children[idx]
+                if node.isEnd and f[j + 1]:
+                    f[i] = True
+                    break
+        return f[0]
