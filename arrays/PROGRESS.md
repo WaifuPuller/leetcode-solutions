@@ -1,6 +1,6 @@
 # Array progress
 
-Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhang20/leetcode-clusters/blob/main/data/problems.json). Chrome currently shows 2,280 Array questions; this snapshot contains 2,273. The remaining differences still need reconciliation. Previously accepted solutions link to their existing folders.
+Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/leetcode-question-data/blob/main/data/leetcode_s.json). The 2,280 entries match the count shown in Chrome when this section was started. Previously accepted solutions are linked below.
 
 | ID | Question | Difficulty | Status |
 |---:|---|---|---|
@@ -2277,3 +2277,10 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 4067 | [Longest Subarray With Restricted Pair Sums](https://leetcode.com/problems/longest-subarray-with-restricted-pair-sums/) | Medium | Pending |
 | 4068 | [Maximize Meeting Earnings with Idle Gaps](https://leetcode.com/problems/maximize-meeting-earnings-with-idle-gaps/) | Hard | Pending |
 | 4069 | [Best Time to Buy and Sell Stock with Cooldown II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown-ii/) | Medium | Premium |
+| 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | Medium | Pending |
+| 4100 | [Minimum Cost Path With Even XOR Parity](https://leetcode.com/problems/minimum-cost-path-with-even-xor-parity/) | Hard | Pending |
+| 4101 | [Find All Numbers Disappeared in an Array III](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-iii/) | Medium | Premium |
+| 4103 | [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | Medium | Pending |
+| 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) | Medium | Pending |
+| 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) | Hard | Pending |
+| 4110 | [Find the Maximum Length of Valid Subsequence III](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-iii/) | Medium | Premium |
