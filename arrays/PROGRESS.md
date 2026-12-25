@@ -41,7 +41,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | [Previously accepted](../top-interview-150/questions/0068-text-justification/README.md) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | [Previously accepted](../top-interview-150/questions/0073-set-matrix-zeroes/README.md) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [Previously accepted](../top-interview-150/questions/0074-search-a-2d-matrix/README.md) |
-| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Pending |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Accepted](questions/0075-sort-colors/README.md) · [Python](https://leetcode.com/problems/sort-colors/submissions/2224567340/) · [Python3](https://leetcode.com/problems/sort-colors/submissions/2224567445/) · [Java](https://leetcode.com/problems/sort-colors/submissions/2224567526/) · [C++](https://leetcode.com/problems/sort-colors/submissions/2224567625/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | Pending |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | [Previously accepted](../top-interview-150/questions/0079-word-search/README.md) |
 | 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Medium | [Previously accepted](../top-interview-150/questions/0080-remove-duplicates-from-sorted-array-ii/README.md) |
