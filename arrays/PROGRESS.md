@@ -733,7 +733,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 1491 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | Pending |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | [Accepted](questions/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) · [Prior record](../leetcode-75/questions/1493-longest-subarray-of-1s-after-deleting-one-element/README.md) |
 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | Medium | Pending |
-| 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | [Previously accepted](../binary-search/questions/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md) |
+| 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | [Accepted](questions/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/README.md) · [Python](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/submissions/2223501559/) · [Python3](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/submissions/2223501311/) · [Java](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/submissions/2223501872/) · [C++](https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/submissions/2223502162/) |
 | 1499 | [Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | Hard | Pending |
 | 1502 | [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | Easy | Pending |
 | 1503 | [Last Moment Before All Ants Fall Out of a Plank](https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/) | Medium | Pending |
@@ -753,7 +753,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 1536 | [Minimum Swaps to Arrange a Binary Grid](https://leetcode.com/problems/minimum-swaps-to-arrange-a-binary-grid/) | Medium | Pending |
 | 1537 | [Get the Maximum Score](https://leetcode.com/problems/get-the-maximum-score/) | Hard | Pending |
 | 1538 | [Guess the Majority in a Hidden Array](https://leetcode.com/problems/guess-the-majority-in-a-hidden-array/) | Medium | Premium |
-| 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | Easy | [Previously accepted](../binary-search/questions/1539-kth-missing-positive-number/README.md) |
+| 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | Easy | [Accepted](questions/1539-kth-missing-positive-number/README.md) · [Python](https://leetcode.com/problems/kth-missing-positive-number/submissions/2223489285/) · [Python3](https://leetcode.com/problems/kth-missing-positive-number/submissions/2223489051/) · [Java](https://leetcode.com/problems/kth-missing-positive-number/submissions/2223489527/) · [C++](https://leetcode.com/problems/kth-missing-positive-number/submissions/2223489818/) |
 | 1546 | [Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](https://leetcode.com/problems/maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/) | Medium | Pending |
 | 1547 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | Hard | Pending |
 | 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | Hard | Premium |
@@ -827,7 +827,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 1673 | [Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/) | Medium | Pending |
 | 1674 | [Minimum Moves to Make Array Complementary](https://leetcode.com/problems/minimum-moves-to-make-array-complementary/) | Medium | Pending |
 | 1675 | [Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/) | Hard | Pending |
-| 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | [Previously accepted](../leetcode-75/questions/1679-max-number-of-k-sum-pairs/README.md) |
+| 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | [Accepted](questions/1679-max-number-of-k-sum-pairs/README.md) · [Prior record](../leetcode-75/questions/1679-max-number-of-k-sum-pairs/README.md) |
 | 1681 | [Minimum Incompatibility](https://leetcode.com/problems/minimum-incompatibility/) | Hard | Pending |
 | 1684 | [Count the Number of Consistent Strings](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | Pending |
 | 1685 | [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) | Medium | Pending |
@@ -860,7 +860,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 1727 | [Largest Submatrix With Rearrangements](https://leetcode.com/problems/largest-submatrix-with-rearrangements/) | Medium | Pending |
 | 1728 | [Cat and Mouse II](https://leetcode.com/problems/cat-and-mouse-ii/) | Hard | Pending |
 | 1730 | [Shortest Path to Get Food](https://leetcode.com/problems/shortest-path-to-get-food/) | Medium | Premium |
-| 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | [Previously accepted](../leetcode-75/questions/1732-find-the-highest-altitude/README.md) |
+| 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | [Accepted](questions/1732-find-the-highest-altitude/README.md) · [Prior record](../leetcode-75/questions/1732-find-the-highest-altitude/README.md) |
 | 1733 | [Minimum Number of People to Teach](https://leetcode.com/problems/minimum-number-of-people-to-teach/) | Medium | Pending |
 | 1734 | [Decode XORed Permutation](https://leetcode.com/problems/decode-xored-permutation/) | Medium | Pending |
 | 1735 | [Count Ways to Make Array With Product](https://leetcode.com/problems/count-ways-to-make-array-with-product/) | Hard | Pending |
@@ -970,7 +970,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 1921 | [Eliminate Maximum Number of Monsters](https://leetcode.com/problems/eliminate-maximum-number-of-monsters/) | Medium | Pending |
 | 1923 | [Longest Common Subpath](https://leetcode.com/problems/longest-common-subpath/) | Hard | Pending |
 | 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | Hard | Premium |
-| 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Medium | [Previously accepted](../leetcode-75/questions/1926-nearest-exit-from-entrance-in-maze/README.md) |
+| 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Medium | [Accepted](questions/1926-nearest-exit-from-entrance-in-maze/README.md) · [Prior record](../leetcode-75/questions/1926-nearest-exit-from-entrance-in-maze/README.md) |
 | 1928 | [Minimum Cost to Reach Destination in Time](https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time/) | Hard | Pending |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending |
 | 1932 | [Merge BSTs to Create Single BST](https://leetcode.com/problems/merge-bsts-to-create-single-bst/) | Hard | Pending |
@@ -1144,7 +1144,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 2212 | [Maximum Points in an Archery Competition](https://leetcode.com/problems/maximum-points-in-an-archery-competition/) | Medium | Pending |
 | 2213 | [Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | Hard | Pending |
 | 2214 | [Minimum Health to Beat Game](https://leetcode.com/problems/minimum-health-to-beat-game/) | Medium | Premium |
-| 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | [Previously accepted](../leetcode-75/questions/2215-find-the-difference-of-two-arrays/README.md) |
+| 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | [Accepted](questions/2215-find-the-difference-of-two-arrays/README.md) · [Prior record](../leetcode-75/questions/2215-find-the-difference-of-two-arrays/README.md) |
 | 2216 | [Minimum Deletions to Make Array Beautiful](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/) | Medium | Pending |
 | 2217 | [Find Palindrome With Fixed Length](https://leetcode.com/problems/find-palindrome-with-fixed-length/) | Medium | Pending |
 | 2218 | [Maximum Value of K Coins From Piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles/) | Hard | Pending |
@@ -1193,7 +1193,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 2294 | [Partition Array Such That Maximum Difference Is K](https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k/) | Medium | Pending |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Pending |
 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | Medium | Premium |
-| 2300 | [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | [Previously accepted](../binary-search/questions/2300-successful-pairs-of-spells-and-potions/README.md) |
+| 2300 | [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | [Accepted](questions/2300-successful-pairs-of-spells-and-potions/README.md) · [Python](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/submissions/2223500464/) · [Python3](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/submissions/2223500010/) · [Java](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/submissions/2223500717/) · [C++](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/submissions/2223501001/) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Pending |
 | 2302 | [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k/) | Hard | Pending |
 | 2303 | [Calculate Amount Paid in Taxes](https://leetcode.com/problems/calculate-amount-paid-in-taxes/) | Easy | Pending |
@@ -1222,7 +1222,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 2347 | [Best Poker Hand](https://leetcode.com/problems/best-poker-hand/) | Easy | Pending |
 | 2348 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | Medium | Pending |
 | 2350 | [Shortest Impossible Sequence of Rolls](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/) | Hard | Pending |
-| 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Medium | [Previously accepted](../leetcode-75/questions/2352-equal-row-and-column-pairs/README.md) |
+| 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Medium | [Accepted](questions/2352-equal-row-and-column-pairs/README.md) · [Prior record](../leetcode-75/questions/2352-equal-row-and-column-pairs/README.md) |
 | 2353 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | Medium | Pending |
 | 2354 | [Number of Excellent Pairs](https://leetcode.com/problems/number-of-excellent-pairs/) | Hard | Pending |
 | 2355 | [Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/) | Hard | Premium |
@@ -1296,7 +1296,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 2459 | [Sort Array by Moving Items to Empty Space](https://leetcode.com/problems/sort-array-by-moving-items-to-empty-space/) | Hard | Premium |
 | 2460 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array/) | Easy | Pending |
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | Pending |
-| 2462 | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | Medium | [Previously accepted](../leetcode-75/questions/2462-total-cost-to-hire-k-workers/README.md) |
+| 2462 | [Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | Medium | [Accepted](questions/2462-total-cost-to-hire-k-workers/README.md) · [Prior record](../leetcode-75/questions/2462-total-cost-to-hire-k-workers/README.md) |
 | 2463 | [Minimum Total Distance Traveled](https://leetcode.com/problems/minimum-total-distance-traveled/) | Hard | Pending |
 | 2464 | [Minimum Subarrays in a Valid Split](https://leetcode.com/problems/minimum-subarrays-in-a-valid-split/) | Medium | Premium |
 | 2465 | [Number of Distinct Averages](https://leetcode.com/problems/number-of-distinct-averages/) | Easy | Pending |
@@ -1341,7 +1341,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 2538 | [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) | Hard | Pending |
 | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | Pending |
 | 2541 | [Minimum Operations to Make Array Equal II](https://leetcode.com/problems/minimum-operations-to-make-array-equal-ii/) | Medium | Pending |
-| 2542 | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | Medium | [Previously accepted](../leetcode-75/questions/2542-maximum-subsequence-score/README.md) |
+| 2542 | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | Medium | [Accepted](questions/2542-maximum-subsequence-score/README.md) · [Prior record](../leetcode-75/questions/2542-maximum-subsequence-score/README.md) |
 | 2545 | [Sort the Students by Their Kth Score](https://leetcode.com/problems/sort-the-students-by-their-kth-score/) | Medium | Pending |
 | 2547 | [Minimum Cost to Split an Array](https://leetcode.com/problems/minimum-cost-to-split-an-array/) | Hard | Pending |
 | 2548 | [Maximum Price to Fill a Bag](https://leetcode.com/problems/maximum-price-to-fill-a-bag/) | Medium | Premium |
