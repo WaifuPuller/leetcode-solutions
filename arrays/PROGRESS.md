@@ -195,15 +195,15 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | Medium | Pending |
 | 422 | [Valid Word Square](https://leetcode.com/problems/valid-word-square/) | Easy | Premium |
 | 425 | [Word Squares](https://leetcode.com/problems/word-squares/) | Hard | Premium |
-| 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | [Previously accepted](../top-interview-150/questions/0427-construct-quad-tree/README.md) |
-| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [Previously accepted](../leetcode-75/questions/0435-non-overlapping-intervals/README.md) |
-| 436 | [Find Right Interval](https://leetcode.com/problems/find-right-interval/) | Medium | [Previously accepted](../binary-search/questions/0436-find-right-interval/README.md) |
+| 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | [Accepted](questions/0427-construct-quad-tree/README.md) · [Python](https://leetcode.com/problems/construct-quad-tree/submissions/2224171980/) · [Python3](https://leetcode.com/problems/construct-quad-tree/submissions/2224172136/) · [Java](https://leetcode.com/problems/construct-quad-tree/submissions/2224172342/) · [C++](https://leetcode.com/problems/construct-quad-tree/submissions/2224172546/) |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [Accepted](questions/0435-non-overlapping-intervals/README.md) · [Prior record](../leetcode-75/questions/0435-non-overlapping-intervals/README.md) |
+| 436 | [Find Right Interval](https://leetcode.com/problems/find-right-interval/) | Medium | [Accepted](questions/0436-find-right-interval/README.md) · [Python](https://leetcode.com/problems/find-right-interval/submissions/2223461057/) · [Python3](https://leetcode.com/problems/find-right-interval/submissions/2223460657/) · [Java](https://leetcode.com/problems/find-right-interval/submissions/2223461376/) · [C++](https://leetcode.com/problems/find-right-interval/submissions/2223461782/) |
 | 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | Pending |
 | 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) | Medium | Premium |
 | 446 | [Arithmetic Slices II - Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/) | Hard | Pending |
 | 447 | [Number of Boomerangs](https://leetcode.com/problems/number-of-boomerangs/) | Medium | Pending |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Pending |
-| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [Previously accepted](../top-interview-150/questions/0452-minimum-number-of-arrows-to-burst-balloons/README.md) |
+| 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [Accepted](questions/0452-minimum-number-of-arrows-to-burst-balloons/README.md) · [Python](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/submissions/2223547666/) · [Python3](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/submissions/2223547544/) · [Java](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/submissions/2223547794/) · [C++](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/submissions/2223547881/) |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Medium | Pending |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Pending |
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | Pending |
@@ -233,7 +233,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Pending |
 | 499 | [The Maze III](https://leetcode.com/problems/the-maze-iii/) | Hard | Premium |
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | Easy | Pending |
-| 502 | [IPO](https://leetcode.com/problems/ipo/) | Hard | [Previously accepted](../top-interview-150/questions/0502-ipo/README.md) |
+| 502 | [IPO](https://leetcode.com/problems/ipo/) | Hard | [Accepted](questions/0502-ipo/README.md) · [Python](https://leetcode.com/problems/ipo/submissions/2224179677/) · [Python3](https://leetcode.com/problems/ipo/submissions/2224179822/) · [Java](https://leetcode.com/problems/ipo/submissions/2224179972/) · [C++](https://leetcode.com/problems/ipo/submissions/2224180123/) |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | Medium | Pending |
 | 505 | [The Maze II](https://leetcode.com/problems/the-maze-ii/) | Medium | Premium |
 | 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | Easy | Pending |
@@ -245,13 +245,13 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Pending |
 | 526 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/) | Medium | Pending |
 | 527 | [Word Abbreviation](https://leetcode.com/problems/word-abbreviation/) | Hard | Premium |
-| 528 | [Random Pick with Weight](https://leetcode.com/problems/random-pick-with-weight/) | Medium | [Previously accepted](../binary-search/questions/0528-random-pick-with-weight/README.md) |
+| 528 | [Random Pick with Weight](https://leetcode.com/problems/random-pick-with-weight/) | Medium | [Accepted](questions/0528-random-pick-with-weight/README.md) · [Python](https://leetcode.com/problems/random-pick-with-weight/submissions/2223502783/) · [Python3](https://leetcode.com/problems/random-pick-with-weight/submissions/2223502393/) · [Java](https://leetcode.com/problems/random-pick-with-weight/submissions/2223503016/) · [C++](https://leetcode.com/problems/random-pick-with-weight/submissions/2223503325/) |
 | 529 | [Minesweeper](https://leetcode.com/problems/minesweeper/) | Medium | Pending |
 | 531 | [Lonely Pixel I](https://leetcode.com/problems/lonely-pixel-i/) | Medium | Premium |
 | 532 | [K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/) | Medium | Pending |
 | 533 | [Lonely Pixel II](https://leetcode.com/problems/lonely-pixel-ii/) | Medium | Premium |
 | 539 | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | Medium | Pending |
-| 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | [Previously accepted](../binary-search/questions/0540-single-element-in-a-sorted-array/README.md) |
+| 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | [Accepted](questions/0540-single-element-in-a-sorted-array/README.md) · [Python](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2223492189/) · [Python3](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2223491876/) · [Java](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2223492507/) · [C++](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2223492789/) |
 | 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Pending |
 | 546 | [Remove Boxes](https://leetcode.com/problems/remove-boxes/) | Hard | Pending |
 | 548 | [Split Array with Equal Sum](https://leetcode.com/problems/split-array-with-equal-sum/) | Hard | Premium |
@@ -273,9 +273,9 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 598 | [Range Addition II](https://leetcode.com/problems/range-addition-ii/) | Easy | Pending |
 | 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | Easy | Pending |
 | 604 | [Design Compressed String Iterator](https://leetcode.com/problems/design-compressed-string-iterator/) | Easy | Premium |
-| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | [Previously accepted](../leetcode-75/questions/0605-can-place-flowers/README.md) |
+| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | [Accepted](questions/0605-can-place-flowers/README.md) · [Prior record](../leetcode-75/questions/0605-can-place-flowers/README.md) |
 | 609 | [Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/) | Medium | Pending |
-| 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | Medium | [Previously accepted](../binary-search/questions/0611-valid-triangle-number/README.md) |
+| 611 | [Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number/) | Medium | [Accepted](questions/0611-valid-triangle-number/README.md) · [Python](https://leetcode.com/problems/valid-triangle-number/submissions/2223497018/) · [Python3](https://leetcode.com/problems/valid-triangle-number/submissions/2223496665/) · [Java](https://leetcode.com/problems/valid-triangle-number/submissions/2223497353/) · [C++](https://leetcode.com/problems/valid-triangle-number/submissions/2223497684/) |
 | 616 | [Add Bold Tag in String](https://leetcode.com/problems/add-bold-tag-in-string/) | Medium | Premium |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | Pending |
 | 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Pending |
@@ -287,14 +287,14 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 636 | [Exclusive Time of Functions](https://leetcode.com/problems/exclusive-time-of-functions/) | Medium | Pending |
 | 638 | [Shopping Offers](https://leetcode.com/problems/shopping-offers/) | Medium | Pending |
 | 641 | [Design Circular Deque](https://leetcode.com/problems/design-circular-deque/) | Medium | Pending |
-| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Previously accepted](../leetcode-75/questions/0643-maximum-average-subarray-i/README.md) |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Accepted](questions/0643-maximum-average-subarray-i/README.md) · [Prior record](../leetcode-75/questions/0643-maximum-average-subarray-i/README.md) |
 | 644 | [Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/) | Hard | Premium |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | Pending |
 | 646 | [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/) | Medium | Pending |
 | 648 | [Replace Words](https://leetcode.com/problems/replace-words/) | Medium | Pending |
 | 654 | [Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/) | Medium | Pending |
 | 656 | [Coin Path](https://leetcode.com/problems/coin-path/) | Hard | Premium |
-| 658 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) | Medium | [Previously accepted](../binary-search/questions/0658-find-k-closest-elements/README.md) |
+| 658 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) | Medium | [Accepted](questions/0658-find-k-closest-elements/README.md) · [Python](https://leetcode.com/problems/find-k-closest-elements/submissions/2223494533/) · [Python3](https://leetcode.com/problems/find-k-closest-elements/submissions/2223494245/) · [Java](https://leetcode.com/problems/find-k-closest-elements/submissions/2223495188/) · [C++](https://leetcode.com/problems/find-k-closest-elements/submissions/2223495473/) |
 | 659 | [Split Array into Consecutive Subsequences](https://leetcode.com/problems/split-array-into-consecutive-subsequences/) | Medium | Pending |
 | 661 | [Image Smoother](https://leetcode.com/problems/image-smoother/) | Easy | Pending |
 | 665 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | Medium | Pending |
@@ -316,13 +316,13 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 698 | [Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Medium | Pending |
 | 699 | [Falling Squares](https://leetcode.com/problems/falling-squares/) | Hard | Pending |
 | 702 | [Search in a Sorted Array of Unknown Size](https://leetcode.com/problems/search-in-a-sorted-array-of-unknown-size/) | Medium | Premium |
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Previously accepted](../binary-search/questions/0704-binary-search/README.md) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Accepted](questions/0704-binary-search/README.md) · [Python](https://leetcode.com/problems/binary-search/submissions/2223454774/) · [Python3](https://leetcode.com/problems/binary-search/submissions/2223454088/) · [Java](https://leetcode.com/problems/binary-search/submissions/2223455125/) · [C++](https://leetcode.com/problems/binary-search/submissions/2223455421/) |
 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Pending |
 | 706 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | Pending |
 | 710 | [Random Pick with Blacklist](https://leetcode.com/problems/random-pick-with-blacklist/) | Hard | Pending |
 | 711 | [Number of Distinct Islands II](https://leetcode.com/problems/number-of-distinct-islands-ii/) | Hard | Premium |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | Pending |
-| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium | [Previously accepted](../leetcode-75/questions/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md) |
+| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium | [Accepted](questions/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md) · [Prior record](../leetcode-75/questions/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/README.md) |
 | 717 | [1-bit and 2-bit Characters](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | Easy | Pending |
 | 718 | [Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Medium | Pending |
 | 719 | [Find K-th Smallest Pair Distance](https://leetcode.com/problems/find-k-th-smallest-pair-distance/) | Hard | Pending |
@@ -330,12 +330,12 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 721 | [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | Pending |
 | 722 | [Remove Comments](https://leetcode.com/problems/remove-comments/) | Medium | Pending |
 | 723 | [Candy Crush](https://leetcode.com/problems/candy-crush/) | Medium | Premium |
-| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Previously accepted](../leetcode-75/questions/0724-find-pivot-index/README.md) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Accepted](questions/0724-find-pivot-index/README.md) · [Prior record](../leetcode-75/questions/0724-find-pivot-index/README.md) |
 | 729 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | Pending |
 | 731 | [My Calendar II](https://leetcode.com/problems/my-calendar-ii/) | Medium | Pending |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Pending |
 | 734 | [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) | Easy | Premium |
-| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [Previously accepted](../leetcode-75/questions/0735-asteroid-collision/README.md) |
+| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [Accepted](questions/0735-asteroid-collision/README.md) · [Prior record](../leetcode-75/questions/0735-asteroid-collision/README.md) |
 | 737 | [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) | Medium | Premium |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [Previously accepted](../leetcode-75/questions/0739-daily-temperatures/README.md) |
 | 740 | [Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium | Pending |
