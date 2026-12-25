@@ -1,0 +1,16 @@
+// Adapted from Doocs LeetCode, CC BY-SA 4.0. See ../README.md.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int minMoves2(vector<int>& nums) {
+        sort(nums.begin(), nums.end());
+        int k = nums[nums.size() >> 1];
+        int ans = 0;
+        for (int& v : nums) {
+            ans += abs(v - k);
+        }
+        return ans;
+    }
+};
