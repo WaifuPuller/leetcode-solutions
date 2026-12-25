@@ -1,0 +1,15 @@
+// Adapted from doocs/leetcode, CC BY-SA 4.0. See ../README.md for attribution.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    vector<int> searchRange(vector<int>& nums, int target) {
+        int l = lower_bound(nums.begin(), nums.end(), target) - nums.begin();
+        int r = lower_bound(nums.begin(), nums.end(), target + 1) - nums.begin();
+        if (l == r) {
+            return {-1, -1};
+        }
+        return {l, r - 1};
+    }
+};
