@@ -114,7 +114,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 255 | [Verify Preorder Sequence in Binary Search Tree](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/) | Medium | Premium |
 | 256 | [Paint House](https://leetcode.com/problems/paint-house/) | Medium | Premium |
 | 259 | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) | Medium | Premium |
-| 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium | Pending |
+| 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium | [Accepted](questions/0260-single-number-iii/README.md) · [Python](https://leetcode.com/problems/single-number-iii/submissions/2224587688/) · [Python3](https://leetcode.com/problems/single-number-iii/submissions/2224587774/) · [Java](https://leetcode.com/problems/single-number-iii/submissions/2224587855/) · [C++](https://leetcode.com/problems/single-number-iii/submissions/2224587967/) |
 | 265 | [Paint House II](https://leetcode.com/problems/paint-house-ii/) | Hard | Premium |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Pending |
 | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | Hard | Premium |
