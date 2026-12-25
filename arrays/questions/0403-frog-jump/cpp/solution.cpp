@@ -1,0 +1,30 @@
+// Adapted from Doocs LeetCode, CC BY-SA 4.0. See ../README.md.
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    bool canCross(vector<int>& stones) {
+        int n = stones.size();
+        vector<vector<int>> f(n, vector<int>(n, -1));
+        unordered_map<int, int> pos;
+        for (int i = 0; i < n; ++i) {
+            pos[stones[i]] = i;
+        }
+        function<bool(int, int)> dfs = [&](int i, int k) -> bool {
+            if (i == n - 1) {
+                return true;
+            }
+            if (f[i][k] != -1) {
+                return f[i][k];
+            }
+            for (int j = k - 1; j <= k + 1; ++j) {
+                if (j > 0 && pos.count(stones[i] + j) && dfs(pos[stones[i] + j], j)) {
+                    return f[i][k] = true;
+                }
+            }
+            return f[i][k] = false;
+        };
+        return dfs(0, 0);
+    }
+};
