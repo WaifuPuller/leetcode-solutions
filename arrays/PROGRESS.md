@@ -25,7 +25,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Previously accepted](../top-interview-150/questions/0042-trapping-rain-water/README.md) |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | [Previously accepted](../top-interview-150/questions/0045-jump-game-ii/README.md) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [Previously accepted](../top-interview-150/questions/0046-permutations/README.md) |
-| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | Pending |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | [Accepted](questions/0047-permutations-ii/README.md) · [Python](https://leetcode.com/problems/permutations-ii/submissions/2224565464/) · [Python3](https://leetcode.com/problems/permutations-ii/submissions/2224565542/) · [Java](https://leetcode.com/problems/permutations-ii/submissions/2224565650/) · [C++](https://leetcode.com/problems/permutations-ii/submissions/2224565762/) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | [Previously accepted](../top-interview-150/questions/0048-rotate-image/README.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [Previously accepted](../top-interview-150/questions/0049-group-anagrams/README.md) |
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Pending |
