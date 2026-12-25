@@ -2,6 +2,10 @@
 
 A beginner-friendly collection of worked LeetCode solutions.
 
+## Topics
+
+- [Arrays](arrays/README.md)
+
 ## Study plans
 
 - [LeetCode 75](leetcode-75/README.md)
