@@ -34,7 +34,7 @@ Catalog snapshot from [LeetCode problem metadata](https://github.com/WilliamZhan
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | [Previously accepted](../top-interview-150/questions/0055-jump-game/README.md) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | [Previously accepted](../top-interview-150/questions/0056-merge-intervals/README.md) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | [Previously accepted](../top-interview-150/questions/0057-insert-interval/README.md) |
-| 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Pending |
+| 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | [Accepted](questions/0059-spiral-matrix-ii/README.md) · [Python](https://leetcode.com/problems/spiral-matrix-ii/submissions/2224566733/) · [Python3](https://leetcode.com/problems/spiral-matrix-ii/submissions/2224566847/) · [Java](https://leetcode.com/problems/spiral-matrix-ii/submissions/2224566950/) · [C++](https://leetcode.com/problems/spiral-matrix-ii/submissions/2224567062/) |
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [Previously accepted](../top-interview-150/questions/0063-unique-paths-ii/README.md) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [Previously accepted](../top-interview-150/questions/0064-minimum-path-sum/README.md) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | [Previously accepted](../top-interview-150/questions/0066-plus-one/README.md) |
