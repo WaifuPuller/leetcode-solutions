@@ -360,15 +360,15 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 773 | [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/) | Hard | [Draft](questions/0773-sliding-puzzle/README.md) · Verification pending |
 | 774 | [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) | Hard | Premium |
 | 775 | [Global and Local Inversions](https://leetcode.com/problems/global-and-local-inversions/) | Medium | [Draft](questions/0775-global-and-local-inversions/README.md) · Verification pending |
-| 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | Pending |
-| 781 | [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest/) | Medium | Pending |
-| 782 | [Transform to Chessboard](https://leetcode.com/problems/transform-to-chessboard/) | Hard | Pending |
-| 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | Medium | Pending |
-| 789 | [Escape The Ghosts](https://leetcode.com/problems/escape-the-ghosts/) | Medium | Pending |
-| 792 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences/) | Medium | Pending |
-| 794 | [Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/) | Medium | Pending |
-| 795 | [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) | Medium | Pending |
-| 798 | [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) | Hard | Pending |
+| 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [Draft](questions/0778-swim-in-rising-water/README.md) · Verification pending |
+| 781 | [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest/) | Medium | [Draft](questions/0781-rabbits-in-forest/README.md) · Verification pending |
+| 782 | [Transform to Chessboard](https://leetcode.com/problems/transform-to-chessboard/) | Hard | [Draft](questions/0782-transform-to-chessboard/README.md) · Verification pending |
+| 786 | [K-th Smallest Prime Fraction](https://leetcode.com/problems/k-th-smallest-prime-fraction/) | Medium | [Draft](questions/0786-k-th-smallest-prime-fraction/README.md) · Verification pending |
+| 789 | [Escape The Ghosts](https://leetcode.com/problems/escape-the-ghosts/) | Medium | [Draft](questions/0789-escape-the-ghosts/README.md) · Verification pending |
+| 792 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences/) | Medium | [Draft](questions/0792-number-of-matching-subsequences/README.md) · Verification pending |
+| 794 | [Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/) | Medium | [Draft](questions/0794-valid-tic-tac-toe-state/README.md) · Verification pending |
+| 795 | [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) | Medium | [Draft](questions/0795-number-of-subarrays-with-bounded-maximum/README.md) · Verification pending |
+| 798 | [Smallest Rotation with Highest Score](https://leetcode.com/problems/smallest-rotation-with-highest-score/) | Hard | [Draft](questions/0798-smallest-rotation-with-highest-score/README.md) · Verification pending |
 | 801 | [Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/) | Hard | Pending |
 | 803 | [Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/) | Hard | Pending |
 | 804 | [Unique Morse Code Words](https://leetcode.com/problems/unique-morse-code-words/) | Easy | Pending |
