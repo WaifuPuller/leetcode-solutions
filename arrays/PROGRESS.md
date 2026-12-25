@@ -214,7 +214,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 465 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/) | Hard | Premium |
 | 469 | [Convex Polygon](https://leetcode.com/problems/convex-polygon/) | Medium | Premium |
 | 472 | [Concatenated Words](https://leetcode.com/problems/concatenated-words/) | Hard | [Accepted](questions/0472-concatenated-words/README.md) · [Python](https://leetcode.com/problems/concatenated-words/submissions/2224635591/) · [Python3](https://leetcode.com/problems/concatenated-words/submissions/2224635726/) · [Java](https://leetcode.com/problems/concatenated-words/submissions/2224635843/) · [C++](https://leetcode.com/problems/concatenated-words/submissions/2224635957/) |
-| 473 | [Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square/) | Medium | Pending |
+| 473 | [Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square/) | Medium | [Accepted](questions/0473-matchsticks-to-square/README.md) · [Python](https://leetcode.com/problems/matchsticks-to-square/submissions/2224636248/) · [Python3](https://leetcode.com/problems/matchsticks-to-square/submissions/2224636354/) · [Java](https://leetcode.com/problems/matchsticks-to-square/submissions/2224636478/) · [C++](https://leetcode.com/problems/matchsticks-to-square/submissions/2224636613/) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Pending |
 | 475 | [Heaters](https://leetcode.com/problems/heaters/) | Medium | Pending |
 | 477 | [Total Hamming Distance](https://leetcode.com/problems/total-hamming-distance/) | Medium | Pending |
