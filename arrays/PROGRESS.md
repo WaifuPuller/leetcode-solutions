@@ -124,7 +124,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 280 | [Wiggle Sort](https://leetcode.com/problems/wiggle-sort/) | Medium | Premium |
 | 281 | [Zigzag Iterator](https://leetcode.com/problems/zigzag-iterator/) | Medium | Premium |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Accepted](questions/0283-move-zeroes/README.md) · [Prior record](../leetcode-75/questions/0283-move-zeroes/README.md) |
-| 284 | [Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | Medium | Pending |
+| 284 | [Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | Medium | [Accepted](questions/0284-peeking-iterator/README.md) · [Python](https://leetcode.com/problems/peeking-iterator/submissions/2224589810/) · [Python3](https://leetcode.com/problems/peeking-iterator/submissions/2224589913/) · [Java](https://leetcode.com/problems/peeking-iterator/submissions/2224590039/) · [C++](https://leetcode.com/problems/peeking-iterator/submissions/2224590178/) |
 | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | Medium | Premium |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Pending |
 | 288 | [Unique Word Abbreviation](https://leetcode.com/problems/unique-word-abbreviation/) | Medium | Premium |
