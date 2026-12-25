@@ -265,7 +265,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | [Accepted](questions/0566-reshape-the-matrix/README.md) · [Python](https://leetcode.com/problems/reshape-the-matrix/submissions/2224665667/) · [Python3](https://leetcode.com/problems/reshape-the-matrix/submissions/2224665768/) · [Java](https://leetcode.com/problems/reshape-the-matrix/submissions/2224665877/) · [C++](https://leetcode.com/problems/reshape-the-matrix/submissions/2224665986/) |
 | 568 | [Maximum Vacation Days](https://leetcode.com/problems/maximum-vacation-days/) | Hard | Premium |
 | 573 | [Squirrel Simulation](https://leetcode.com/problems/squirrel-simulation/) | Medium | Premium |
-| 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | Easy | Pending |
+| 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies/) | Easy | [Accepted](questions/0575-distribute-candies/README.md) · [Python](https://leetcode.com/problems/distribute-candies/submissions/2224666401/) · [Python3](https://leetcode.com/problems/distribute-candies/submissions/2224667106/) · [Java](https://leetcode.com/problems/distribute-candies/submissions/2224667202/) · [C++](https://leetcode.com/problems/distribute-candies/submissions/2224667282/) |
 | 581 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | Medium | Pending |
 | 582 | [Kill Process](https://leetcode.com/problems/kill-process/) | Medium | Premium |
 | 587 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard | Pending |
