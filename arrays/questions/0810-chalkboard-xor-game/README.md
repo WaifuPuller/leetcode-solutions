@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/chalkboard-xor-game/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Determine whether the first player wins an XOR removal game under optimal play.
@@ -30,10 +28,10 @@ For an odd length with nonzero XOR, removing a number cannot leave zero unless t
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/chalkboard-xor-game/submissions/2225655253/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/chalkboard-xor-game/submissions/2225654581/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/chalkboard-xor-game/submissions/2225654883/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/chalkboard-xor-game/submissions/2225654221/)
 
 ## Attribution
 
