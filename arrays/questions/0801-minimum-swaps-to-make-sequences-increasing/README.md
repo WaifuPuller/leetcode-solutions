@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the minimum swaps at matching indices of two arrays needed to make both strictly increasing.
@@ -31,10 +29,10 @@ The input guarantees at least one valid arrangement.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/submissions/2225641544/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/submissions/2225641873/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/submissions/2225642260/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/submissions/2225642693/)
 
 ## Attribution
 
