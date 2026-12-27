@@ -480,7 +480,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | Partial · [Python accepted](https://leetcode.com/problems/subarray-sums-divisible-by-k/submissions/2225836041/) · Other languages pending |
 | 975 | [Odd Even Jump](https://leetcode.com/problems/odd-even-jump/) | Hard | Draft · Submissions pending |
 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | Easy | Draft · Submissions pending |
-| 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Pending |
+| 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Draft · Submissions pending |
 | 978 | [Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray/) | Medium | Pending |
 | 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | Hard | Pending |
 | 982 | [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | Hard | Pending |
