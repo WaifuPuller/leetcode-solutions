@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/valid-tic-tac-toe-state/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Determine whether a tic-tac-toe board can result from alternating turns starting with X and stopping after a win.
@@ -30,10 +28,10 @@ The count checks also rule out simultaneous wins.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/valid-tic-tac-toe-state/submissions/2225636710/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/valid-tic-tac-toe-state/submissions/2225636316/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/valid-tic-tac-toe-state/submissions/2225635924/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/valid-tic-tac-toe-state/submissions/2225635494/)
 
 ## Attribution
 
