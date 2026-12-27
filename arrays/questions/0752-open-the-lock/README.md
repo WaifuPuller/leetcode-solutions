@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/open-the-lock/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the fewest single-wheel turns to reach a four-digit target from 0000 while avoiding forbidden combinations.
@@ -31,10 +29,10 @@ Mark states visited when enqueuing to avoid repeated work.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/open-the-lock/submissions/2225532001/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/open-the-lock/submissions/2225533207/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/open-the-lock/submissions/2225534453/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/open-the-lock/submissions/2225530530/)
 
 ## Attribution
 
