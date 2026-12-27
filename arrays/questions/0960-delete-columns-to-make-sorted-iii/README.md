@@ -16,7 +16,7 @@ Let longest[r] be the maximum number of kept columns in a valid subsequence endi
 
 ## Example
 
-For ["babca","bbazb"], columns 1,2,3 can be kept because each row is nondecreasing across those positions. Keeping three of five columns deletes two.
+For ["bab","bcb"], keep columns 0 and 2. Both resulting rows are "bb", so deleting column 1 is sufficient.
 
 ## Cost
 
