@@ -15,7 +15,7 @@ Count triples of indices i < j < k whose values add to target. Different index t
 
 ## Trace an example
 
-For [1,1,2,2,3] and target 5, the two 1s can each pair with either 2 and the final 2? More directly, each 1 combines with either 2 and the 2? The valid values are 1,2,2, giving two triples because there are two choices of 1. The answer is 2.
+For [1,1,2,2,3] and target 5, two triples use one 1 and both 2s. One more triple uses both 1s and the 3. The answer is 3.
 
 ## Language details
 
