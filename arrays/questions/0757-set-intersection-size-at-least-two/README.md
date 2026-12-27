@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/set-intersection-size-at-least-two/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the smallest set of integers containing at least two numbers from every inclusive interval.
@@ -31,10 +29,10 @@ Choosing points near the right edge preserves opportunities for future intervals
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/set-intersection-size-at-least-two/submissions/2225539362/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/set-intersection-size-at-least-two/submissions/2225540432/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/set-intersection-size-at-least-two/submissions/2225538110/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/set-intersection-size-at-least-two/submissions/2225541477/)
 
 ## Attribution
 
