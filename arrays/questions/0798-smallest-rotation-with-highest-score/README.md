@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/smallest-rotation-with-highest-score/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the rotation index that maximizes the number of positions whose value is at most their index, breaking ties by the smallest rotation.
@@ -30,10 +28,10 @@ Only relative scores matter, so a common offset can be omitted.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/smallest-rotation-with-highest-score/submissions/2225640138/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/smallest-rotation-with-highest-score/submissions/2225639804/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/smallest-rotation-with-highest-score/submissions/2225639469/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/smallest-rotation-with-highest-score/submissions/2225639151/)
 
 ## Attribution
 
