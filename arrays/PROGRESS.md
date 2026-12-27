@@ -485,9 +485,9 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | Hard | Draft · [Solutions](questions/0980-unique-paths-iii/README.md) · Submissions pending |
 | 982 | [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | Hard | Draft · [Solutions](questions/0982-triples-with-bitwise-and-equal-to-zero/README.md) · Submissions pending |
 | 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | Medium | Draft · [Solutions](questions/0983-minimum-cost-for-tickets/README.md) · Submissions pending |
-| 985 | [Sum of Even Numbers After Queries](https://leetcode.com/problems/sum-of-even-numbers-after-queries/) | Medium | Pending |
-| 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Pending |
-| 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | Pending |
+| 985 | [Sum of Even Numbers After Queries](https://leetcode.com/problems/sum-of-even-numbers-after-queries/) | Medium | Draft · [Solutions](questions/0985-sum-of-even-numbers-after-queries/README.md) · Submissions pending |
+| 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Draft · [Solutions](questions/0986-interval-list-intersections/README.md) · Submissions pending |
+| 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | Draft · [Solutions](questions/0989-add-to-array-form-of-integer/README.md) · Submissions pending |
 | 990 | [Satisfiability of Equality Equations](https://leetcode.com/problems/satisfiability-of-equality-equations/) | Medium | Pending |
 | 992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | Pending |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | [Accepted](questions/0994-rotting-oranges/README.md) · [Prior record](../leetcode-75/questions/0994-rotting-oranges/README.md) |
