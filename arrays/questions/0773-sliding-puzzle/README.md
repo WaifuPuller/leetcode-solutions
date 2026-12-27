@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/sliding-puzzle/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the fewest moves to solve a 2 by 3 sliding puzzle, or −1 if impossible.
@@ -31,10 +29,10 @@ A visited set prevents cycling back to earlier boards.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/sliding-puzzle/submissions/2225610380/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/sliding-puzzle/submissions/2225609351/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/sliding-puzzle/submissions/2225607989/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/sliding-puzzle/submissions/2225606975/)
 
 ## Attribution
 
