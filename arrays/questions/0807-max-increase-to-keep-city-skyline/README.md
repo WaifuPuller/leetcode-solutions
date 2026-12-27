@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/max-increase-to-keep-city-skyline/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Maximize the total height increase of a grid while preserving its row and column skylines.
@@ -30,10 +28,10 @@ The minimum bound preserves both skylines.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/max-increase-to-keep-city-skyline/submissions/2225651763/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/max-increase-to-keep-city-skyline/submissions/2225651446/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/max-increase-to-keep-city-skyline/submissions/2225651075/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/max-increase-to-keep-city-skyline/submissions/2225650646/)
 
 ## Attribution
 
