@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/transform-to-chessboard/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the minimum row and column swaps needed to turn a binary square board into a chessboard, or −1 if impossible.
@@ -31,10 +29,10 @@ A swap exchanges two misplaced rows or columns.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/transform-to-chessboard/submissions/2225625052/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/transform-to-chessboard/submissions/2225622844/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/transform-to-chessboard/submissions/2225623620/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/transform-to-chessboard/submissions/2225624341/)
 
 ## Attribution
 
