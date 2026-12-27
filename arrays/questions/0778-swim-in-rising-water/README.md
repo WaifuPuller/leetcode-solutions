@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/swim-in-rising-water/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the earliest water level at which a path connects the top-left and bottom-right cells of a square elevation grid.
@@ -31,10 +29,10 @@ Python searches by the smallest maximum elevation along a path. Java and C++ act
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/swim-in-rising-water/submissions/2225615131/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/swim-in-rising-water/submissions/2225615799/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/swim-in-rising-water/submissions/2225616577/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/swim-in-rising-water/submissions/2225617843/)
 
 ## Attribution
 
