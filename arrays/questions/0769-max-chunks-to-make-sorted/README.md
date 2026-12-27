@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/max-chunks-to-make-sorted/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Find the maximum number of sortable chunks in a permutation of 0 through n−1.
@@ -30,10 +28,10 @@ The permutation condition ensures a prefix with maximum i contains exactly 0 thr
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted/submissions/2225604590/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted/submissions/2225605031/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted/submissions/2225605463/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted/submissions/2225605935/)
 
 ## Attribution
 
