@@ -482,9 +482,9 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | Easy | Draft · Submissions pending |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Draft · Submissions pending |
 | 978 | [Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray/) | Medium | Draft · Submissions pending |
-| 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | Hard | Pending |
-| 982 | [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | Hard | Pending |
-| 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | Medium | Pending |
+| 980 | [Unique Paths III](https://leetcode.com/problems/unique-paths-iii/) | Hard | Draft · [Solutions](questions/0980-unique-paths-iii/README.md) · Submissions pending |
+| 982 | [Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | Hard | Draft · [Solutions](questions/0982-triples-with-bitwise-and-equal-to-zero/README.md) · Submissions pending |
+| 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | Medium | Draft · [Solutions](questions/0983-minimum-cost-for-tickets/README.md) · Submissions pending |
 | 985 | [Sum of Even Numbers After Queries](https://leetcode.com/problems/sum-of-even-numbers-after-queries/) | Medium | Pending |
 | 986 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Pending |
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | Pending |
