@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/toeplitz-matrix/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Check whether every top-left to bottom-right diagonal of a matrix has a constant value.
@@ -30,10 +28,10 @@ The first row and column start diagonals and need no predecessor.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/toeplitz-matrix/submissions/2225599134/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/toeplitz-matrix/submissions/2225598584/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/toeplitz-matrix/submissions/2225597139/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/toeplitz-matrix/submissions/2225599644/)
 
 ## Attribution
 
