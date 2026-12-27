@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Split an array into the maximum number of chunks that can be sorted independently to sort the entire array.
@@ -30,10 +28,10 @@ Duplicate values are allowed.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/submissions/2225603229/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/submissions/2225602162/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/submissions/2225602687/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/submissions/2225601532/)
 
 ## Attribution
 
