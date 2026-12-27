@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/contain-virus/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Simulate a grid of infected cells. Each round, isolate the region threatening the most uninfected cells, then spread the other regions. Count the walls built.
@@ -34,7 +32,7 @@ The grid uses 1 for active cells and −1 for isolated cells. This is an abstrac
 - [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/contain-virus/submissions/2224722478/)
 - [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/contain-virus/submissions/2224722694/)
 - [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/contain-virus/submissions/2224722905/)
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/contain-virus/submissions/2225527386/)
 
 ## Attribution
 
