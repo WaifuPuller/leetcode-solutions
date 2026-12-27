@@ -353,7 +353,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 758 | [Bold Words in String](https://leetcode.com/problems/bold-words-in-string/) | Medium | Premium |
 | 759 | [Employee Free Time](https://leetcode.com/problems/employee-free-time/) | Hard | Premium |
 | 760 | [Find Anagram Mappings](https://leetcode.com/problems/find-anagram-mappings/) | Easy | Premium |
-| 764 | [Largest Plus Sign](https://leetcode.com/problems/largest-plus-sign/) | Medium | [Draft](questions/0764-largest-plus-sign/README.md) · Verification pending |
+| 764 | [Largest Plus Sign](https://leetcode.com/problems/largest-plus-sign/) | Medium | [Accepted](questions/0764-largest-plus-sign/README.md) · [Python](https://leetcode.com/problems/largest-plus-sign/submissions/2225575647/) · [Python3](https://leetcode.com/problems/largest-plus-sign/submissions/2225574786/) · [Java](https://leetcode.com/problems/largest-plus-sign/submissions/2225576494/) · [C++](https://leetcode.com/problems/largest-plus-sign/submissions/2225573456/) |
 | 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | [Draft](questions/0766-toeplitz-matrix/README.md) · Verification pending |
 | 768 | [Max Chunks To Make Sorted II](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/) | Hard | [Draft](questions/0768-max-chunks-to-make-sorted-ii/README.md) · Verification pending |
 | 769 | [Max Chunks To Make Sorted](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Medium | [Draft](questions/0769-max-chunks-to-make-sorted/README.md) · Verification pending |
