@@ -1,4 +1,6 @@
 # Adapted from Doocs LeetCode, CC BY-SA 4.0. See ../README.md.
+from heapq import heapify, heappop, heappush
+
 class Solution:
     def kthSmallestPrimeFraction(self, arr, k):
         h = [(1.0 / y, 0, j + 1) for j, y in enumerate(arr[1:])]
