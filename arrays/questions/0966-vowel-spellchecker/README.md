@@ -16,7 +16,7 @@ Store all exact words in a set. Build maps from lowercase and vowel-masked forms
 
 ## Example
 
-With wordlist ["KiTe","kite"], query "kite" is an exact match. Query "KITE" returns "KiTe", the first case-insensitive match. Query "keto" has no match because its consonants differ.
+With wordlist ["KiTe","kite"], query "kite" is an exact match. Query "KITE" returns "KiTe", the first case-insensitive match. Query "keto" returns "KiTe" after vowel masking. Query "cake" has no match.
 
 ## Cost
 

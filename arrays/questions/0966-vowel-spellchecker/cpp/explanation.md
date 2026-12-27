@@ -15,7 +15,7 @@ For each query, find the first matching word in wordlist. Prefer an exact match,
 
 ## Trace an example
 
-With wordlist ["KiTe","kite"], query "kite" is an exact match. Query "KITE" returns "KiTe", the first case-insensitive match. Query "keto" has no match because its consonants differ.
+With wordlist ["KiTe","kite"], query "kite" is an exact match. Query "KITE" returns "KiTe", the first case-insensitive match. Query "keto" returns "KiTe" after vowel masking. Query "cake" has no match.
 
 ## Language details
 
