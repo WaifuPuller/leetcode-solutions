@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/number-of-matching-subsequences/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Count how many words are subsequences of a given string.
@@ -30,10 +28,10 @@ Process only the bucket's original size so a word cannot use the same character 
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/number-of-matching-subsequences/submissions/2225633689/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/number-of-matching-subsequences/submissions/2225634170/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/number-of-matching-subsequences/submissions/2225634527/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/number-of-matching-subsequences/submissions/2225634915/)
 
 ## Attribution
 
