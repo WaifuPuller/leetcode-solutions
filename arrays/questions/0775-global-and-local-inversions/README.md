@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/global-and-local-inversions/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 Determine whether every inversion in a permutation is local, meaning the inverted elements are adjacent.
@@ -31,10 +29,10 @@ The input is a permutation of 0 through n−1.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/global-and-local-inversions/submissions/2225614009/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/global-and-local-inversions/submissions/2225613401/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/global-and-local-inversions/submissions/2225612772/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/global-and-local-inversions/submissions/2225612197/)
 
 ## Attribution
 
