@@ -2,8 +2,6 @@
 
 [Open on LeetCode](https://leetcode.com/problems/bricks-falling-when-hit/)
 
-**Verification pending.** Only languages explicitly marked Accepted have a confirmed LeetCode submission.
-
 ## The problem
 
 After each brick removal, count bricks that fall because they no longer connect to the top row.
@@ -31,10 +29,10 @@ Repeated hits and empty cells must be handled carefully.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Verification pending
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Verification pending
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Verification pending
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Verification pending
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/bricks-falling-when-hit/submissions/2225644576/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted](https://leetcode.com/problems/bricks-falling-when-hit/submissions/2225644155/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/bricks-falling-when-hit/submissions/2225643748/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted](https://leetcode.com/problems/bricks-falling-when-hit/submissions/2225643351/)
 
 ## Attribution
 
