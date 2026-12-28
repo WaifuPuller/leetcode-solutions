@@ -1,29 +1,33 @@
 # Python walkthrough
 
-## What to solve
+## Understand the task
 
-Mark travel days on a calendar. Work backwards, storing the minimum cost from each day to year end. On a non-travel day copy tomorrow's cost. On a travel day compare buying a 1-, 7-, or 30-day pass and then paying the optimal cost starting after it expires.
+The input lists the days on which you need to travel. A pass covers consecutive calendar days starting on its purchase day. The three prices correspond to 1, 7, and 30 days. Find the smallest total price that covers every travel day.
 
 ## Read the code in order
 
-1. Create a Boolean calendar and mark each travel day.
-2. Initialize future costs to zero. Work from day 365 down to day 1, so every later cost is already known.
-3. On a day without travel, use tomorrow's cost.
-4. On a travel day, compare the price of each pass plus the cost after that pass expires. A pass starting today covers today through day + duration - 1.
-5. Return the cost from day 1. The extra array cells represent days beyond the year and cost zero.
-
-## Language notes
-
-The Boolean list marks travel days. Extra zero entries allow passes that extend beyond day 365.
+1. Create a calendar of false flags. Mark each day in `days` as a travel day.
+2. Create `dp`, where `dp[day]` means the minimum cost of covering all travel from that day onward. Extra entries after day 365 stay zero because no travel remains.
+3. Visit days backward. If a day has no travel, copy the answer for the next day.
+4. On a travel day, compare three totals. A 1-day pass costs `costs[0]` plus the answer for day + 1. A 7-day pass uses `costs[1]` plus day + 7. A 30-day pass uses `costs[2]` plus day + 30.
+5. Store the smallest total and continue backward. Return the answer at day 1.
 
 ## Trace an example
 
-For days [1,4,6,7,8,20] and costs [2,7,15], a 1-day pass on day 1, a 7-day pass on day 4 and a 1-day pass on day 20 cost 11.
+For days `[1, 4, 6, 7, 8, 20]` and costs `[2, 7, 15]`, a 1-day pass on day 1 costs 2. A 7-day pass starting on day 4 covers days 4 through 10 for 7. A 1-day pass on day 20 costs 2. The total is 11.
 
-## Complexity
+## Why the recurrence works
 
-O(D) time and O(D + 30) space for D = 365 calendar days.
+On the first uncovered travel day, one of the three passes must cover it. Buying a pass on that day covers as many future days as buying it earlier would, without losing coverage of any remaining travel. After the pass expires, the stored answer gives the cheapest way to cover the remaining days. Comparing all three choices finds the minimum.
+
+## Language details
+
+Python's `[False] * 366` creates a calendar indexed by day number. `range(365, 0, -1)` counts backward through day 1. `min` selects the cheapest of the three choices.
+
+## Cost
+
+For a calendar of D days, the backward scan takes O(D) time. The calendar and answer arrays use O(D + 30) space.
 
 ## Verification
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/minimum-cost-for-tickets/submissions/2226554588/).

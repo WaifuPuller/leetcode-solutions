@@ -15,4 +15,4 @@ public:
         }
         return dp[1];
     }
-}
+};
