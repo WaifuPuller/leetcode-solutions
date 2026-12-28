@@ -22,13 +22,17 @@ For [-4,-1,0,3,10], the largest square is 100 from the right. Next 16 comes from
 
 The two pointers visit each value once, so time is O(n). The output uses O(n) space.
 
+## Why the two pointers work
+
+The array is sorted, so the largest distance from zero must be at one of the two ends. Compare those distances, put the larger square in the last unfilled output position, and move that pointer inward. Repeating this fills the output from largest to smallest while leaving it sorted from left to right.
+
 ## Verification status
 
-Draft solutions. All LeetCode submissions are pending verification.
+All four solutions were accepted on LeetCode.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Submission pending verification
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Submission pending verification
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Submission pending verification
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Submission pending verification
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2226542068/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2226541595/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2226541034/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2226540195/)
