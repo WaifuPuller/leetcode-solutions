@@ -1,28 +1,33 @@
 # C++ walkthrough
 
-## What to solve
+## Understand the task
 
-Count the bitwise AND result for every ordered pair. Then compute subset sums over the 16-bit masks. For each third number x, the valid pair masks are exactly the submasks of the 16-bit complement of x. Add their counts.
+A bit is a binary digit, 0 or 1. Bitwise AND compares corresponding bits and keeps a 1 only when both are 1. Count ordered index triples whose three values have AND equal to zero. The same index may be used more than once.
 
 ## Read the code in order
 
-1. Allocate one counter per possible 16-bit number. For every ordered pair a, b, increment the counter for a & b.
-2. For each bit, visit masks containing that bit and add the count for the mask with that bit removed. After all bits, each counter contains the sum over all its submasks.
-3. For each third value x, flip its 16 bits using 65535 XOR x. A pair mask gives zero with x exactly when it is a submask of that flipped value.
-4. Add the matching counter for every x. Repeated indices are permitted, so every ordered pair and every third index is counted.
-
-## Language notes
-
-The complement is restricted to 16 bits with XOR against 65,535. The maximum answer is n³, at most one billion.
+1. Make a count array with one entry per 16-bit mask. A mask is an integer representing a set of bit positions. The input values are smaller than 2 to the power 16.
+2. For each ordered pair of values, compute their AND and increment the count for that exact result. This groups all pairs with the same result.
+3. For each bit, visit masks containing that bit. Add the count for the mask with that bit removed. After all 16 passes, each entry holds the sum of counts for every submask of that entry.
+4. For each third value `x`, flip its 16 bits to form its complement. A pair AND can produce zero with `x` exactly when it uses only bits in this complement.
+5. Add the count at that complement to the answer. Return the total after all third values have been considered.
 
 ## Trace an example
 
-For [1,2], six ordered triples have AND zero. The only invalid triples are (1,1,1) and (2,2,2).
+For `[1, 2]`, the four ordered pairs produce AND values 1, 0, 0, and 2. With third value 1, the two zero pairs and the pair with result 2 are valid. With third value 2, the two zero pairs and the pair with result 1 are valid. The total is 3 + 3 = 6.
 
-## Complexity
+## Why the sums work
 
-O(n² + 16 × 2^16) time and O(2^16) space. Indices may repeat.
+A submask uses only bit positions present in its parent mask. Each bit pass includes the choices where that bit is absent as well as those where it is present. After all passes, every submask has been counted once. A pair mask sharing any set bit with `x` would make the final AND nonzero, so only submasks of the complement are valid.
+
+## Language details
+
+C++'s `vector<int> counts(size)` initializes counts to zero. Range-based loops visit the values. `++counts[a & b]` increases the exact-mask count by one. The signed integer counts fit the given bounds.
+
+## Cost
+
+The pair loops take O(n²) time. The 16 passes take O(16 × 2^16) time, and the count array uses O(2^16) space.
 
 ## Verification
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/submissions/2226551702/).
