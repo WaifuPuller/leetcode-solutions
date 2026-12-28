@@ -625,7 +625,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1272 | [Remove Interval](https://leetcode.com/problems/remove-interval/) | Medium | Premium |
 | 1273 | [Delete Tree Nodes](https://leetcode.com/problems/delete-tree-nodes/) | Medium | Premium |
 | 1274 | [Number of Ships in a Rectangle](https://leetcode.com/problems/number-of-ships-in-a-rectangle/) | Hard | Premium |
-| 1275 | [Find Winner on a Tic Tac Toe Game](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/) | Easy | Pending |
+| 1275 | [Find Winner on a Tic Tac Toe Game](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/) | Easy | [Python accepted](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/submissions/2226941059/) · [Python3 accepted](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/submissions/2226941136/) · [Java accepted](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/submissions/2226941334/) · [C++ accepted](https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/submissions/2226941426/) |
 | 1277 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | Medium | Pending |
 | 1282 | [Group the People Given the Group Size They Belong To](https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/) | Medium | Pending |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | Medium | Pending |
