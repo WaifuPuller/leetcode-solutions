@@ -1,0 +1,19 @@
+#include <vector>
+using namespace std;
+
+class Solution {
+public:
+    vector<vector<int>> shiftGrid(vector<vector<int>>& grid, int k) {
+        int rows = grid.size(), cols = grid[0].size();
+        int size = rows * cols;
+        k %= size;
+        vector<vector<int>> result(rows, vector<int>(cols));
+        for (int r = 0; r < rows; ++r) {
+            for (int c = 0; c < cols; ++c) {
+                int target = (r * cols + c + k) % size;
+                result[target / cols][target % cols] = grid[r][c];
+            }
+        }
+        return result;
+    }
+};
