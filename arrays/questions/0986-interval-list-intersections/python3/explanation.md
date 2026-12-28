@@ -1,28 +1,33 @@
 # Python 3 walkthrough
 
-## What to solve
+## Understand the task
 
-Walk through both sorted lists with two pointers. The overlap starts at the larger start and ends at the smaller end. Save it when the start is at most the end. Advance the interval that ends first.
+An interval [a, b] contains all values from a through b, including both endpoints. Each input list contains sorted, non-overlapping intervals. Return every overlap between one interval from each list.
 
 ## Read the code in order
 
-1. Start one pointer at the beginning of each list.
-2. The intersection starts at max of the two starts and ends at min of the two ends. Add it if start <= end.
-3. Advance the interval with the smaller end because it cannot overlap any later interval in the other list.
-4. When ends match, advance both pointers. Stop when either list is exhausted.
-
-## Language notes
-
-Tuple unpacking reads each interval's endpoints. Two independent if statements handle equal end values.
+1. Set indices i and j to zero. They identify the current interval in each list. Start with an empty answer.
+2. While both indices are within their lists, read the current intervals [a, b] and [c, d].
+3. The overlap starts at max(a, c) and ends at min(b, d). If start is at most end, add the overlap to the answer. Equal endpoints form a valid one-point overlap.
+4. Advance the interval with the smaller end. If the ends match, advance both.
+5. Return the answer when either list is exhausted.
 
 ## Trace an example
 
-For [[0,2],[5,10]] and [[1,5],[8,12]], the intersections are [[1,2],[5,5],[8,10]]. Endpoints count because intervals are closed.
+For [[0,2],[5,10]] and [[1,5],[8,12]], compare [0,2] and [1,5] to get [1,2]. Advance the first list. Compare [5,10] and [1,5] to get [5,5]. Advance the second list. Finally [5,10] and [8,12] overlap at [8,10].
 
-## Complexity
+## Why advancing works
 
-O(m + n) time and O(1) extra space excluding the output.
+The interval that ends first cannot overlap any later interval in the other sorted list. Moving its pointer therefore skips no possible overlap.
+
+## Language details
+
+Python 3's `while` checks both indices before accessing the lists. `append` adds a two-number list to the result. Incrementing the smaller end discards an interval that cannot overlap any later interval in the other list.
+
+## Cost
+
+Each pointer moves forward at most the length of its list. Time is O(m + n), with O(1) extra space excluding the answer.
 
 ## Verification
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/interval-list-intersections/submissions/2226764399/).
