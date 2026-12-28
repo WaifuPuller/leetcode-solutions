@@ -1,0 +1,27 @@
+# Greatest Sum Divisible by Three in Python3
+
+## What the input means
+
+Choose any subset of the numbers. Return the largest possible sum divisible by three. Choosing no numbers gives a sum of zero.
+
+## Code walkthrough
+
+1. A number divided by three has remainder 0, 1 or 2. Keep the largest achievable sum for each remainder in best.
+2. Initially best is [0, -1, -1]. Zero is achievable by choosing nothing, and -1 means a remainder is not yet possible.
+3. For each value, copy best to previous. This ensures the same input value is used at most once.
+4. For each achievable previous sum, add the current value. Find the new remainder and keep the larger of the old and new sums for that remainder.
+5. Keeping the old sums also represents skipping the value. Return best[0], the largest sum with remainder zero.
+
+## Language notes
+
+The loop reads the snapshot of the three sums, so a number cannot be reused.
+
+## Example
+
+For [3, 6, 5, 1, 8], choosing 3, 6, 1 and 8 gives 18. Its remainder on division by 3 is zero. The maximum achievable divisible sum is 18.
+
+## Time and space
+
+Time O(n) because each number checks three states. Extra space O(1) for two arrays of length three.
+
+[Accepted on LeetCode](https://leetcode.com/problems/greatest-sum-divisible-by-three/submissions/2226936872/).
