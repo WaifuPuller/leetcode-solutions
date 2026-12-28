@@ -543,7 +543,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | Easy | Premium |
 | 1086 | [High Five](https://leetcode.com/problems/high-five/) | Easy | Premium |
 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros/) | Easy | [Python accepted](https://leetcode.com/problems/duplicate-zeros/submissions/2226857223/) · [Python3 accepted](https://leetcode.com/problems/duplicate-zeros/submissions/2226857395/) · [Java accepted](https://leetcode.com/problems/duplicate-zeros/submissions/2226857052/) · [C++ accepted](https://leetcode.com/problems/duplicate-zeros/submissions/2226857667/) |
-| 1090 | [Largest Values From Labels](https://leetcode.com/problems/largest-values-from-labels/) | Medium | Pending |
+| 1090 | [Largest Values From Labels](https://leetcode.com/problems/largest-values-from-labels/) | Medium | [Python accepted](https://leetcode.com/problems/largest-values-from-labels/submissions/2226858995/) · [Python3 accepted](https://leetcode.com/problems/largest-values-from-labels/submissions/2226859196/) · [Java accepted](https://leetcode.com/problems/largest-values-from-labels/submissions/2226859363/) · [C++ accepted](https://leetcode.com/problems/largest-values-from-labels/submissions/2226858757/) |
 | 1091 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium | Pending |
 | 1093 | [Statistics from a Large Sample](https://leetcode.com/problems/statistics-from-a-large-sample/) | Medium | Pending |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Pending |
