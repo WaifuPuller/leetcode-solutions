@@ -24,11 +24,11 @@ The scan takes O(n) time. At most k different remainders are stored, using O(k) 
 
 ## Verification status
 
-Python was accepted. Python3, Java and C++ are drafted and await verified submissions.
+Python and Java were accepted. Python3 and C++ await verified submissions.
 
 ## Solutions
 
 - [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted](https://leetcode.com/problems/subarray-sums-divisible-by-k/submissions/2225836041/)
 - [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Submission pending verification
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Submission pending verification
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted](https://leetcode.com/problems/subarray-sums-divisible-by-k/submissions/2226485465/)
 - [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Submission pending verification
