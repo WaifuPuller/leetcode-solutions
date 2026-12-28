@@ -537,7 +537,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1064 | [Fixed Point](https://leetcode.com/problems/fixed-point/) | Easy | Premium |
 | 1065 | [Index Pairs of a String](https://leetcode.com/problems/index-pairs-of-a-string/) | Easy | Premium |
 | 1066 | [Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) | Medium | Premium |
-| 1072 | [Flip Columns For Maximum Number of Equal Rows](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/) | Medium | Pending |
+| 1072 | [Flip Columns For Maximum Number of Equal Rows](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/) | Medium | [Python accepted](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/submissions/2226852424/) · [Python3 accepted](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/submissions/2226852687/) · [Java accepted](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/submissions/2226852877/) · [C++ accepted](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/submissions/2226852222/) |
 | 1073 | [Adding Two Negabinary Numbers](https://leetcode.com/problems/adding-two-negabinary-numbers/) | Medium | Pending |
 | 1074 | [Number of Submatrices That Sum to Target](https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/) | Hard | Pending |
 | 1085 | [Sum of Digits in the Minimum Number](https://leetcode.com/problems/sum-of-digits-in-the-minimum-number/) | Easy | Premium |
