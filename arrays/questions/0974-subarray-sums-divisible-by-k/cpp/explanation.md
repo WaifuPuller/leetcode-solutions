@@ -27,4 +27,4 @@ The scan takes O(n) time. At most k different remainders are stored, using O(k) 
 
 **Verification**
 
-Submission pending verification.
+[Accepted on LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/submissions/2226488085/).
