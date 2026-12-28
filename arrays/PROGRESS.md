@@ -587,7 +587,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1196 | [How Many Apples Can You Put into the Basket](https://leetcode.com/problems/how-many-apples-can-you-put-into-the-basket/) | Easy | Premium |
 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows/) | Medium | Premium |
 | 1199 | [Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/) | Hard | Premium |
-| 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | Easy | Pending |
+| 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | Easy | [Python accepted](https://leetcode.com/problems/minimum-absolute-difference/submissions/2226913055/) · [Python3 accepted](https://leetcode.com/problems/minimum-absolute-difference/submissions/2226913284/) · [Java accepted](https://leetcode.com/problems/minimum-absolute-difference/submissions/2226913500/) · [C++ accepted](https://leetcode.com/problems/minimum-absolute-difference/submissions/2226913713/) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Pending |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | [Accepted](questions/1207-unique-number-of-occurrences/README.md) · [Prior record](../leetcode-75/questions/1207-unique-number-of-occurrences/README.md) |
 | 1210 | [Minimum Moves to Reach Target with Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/) | Hard | Pending |
