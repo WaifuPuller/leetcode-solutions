@@ -1,0 +1,27 @@
+# Decrease Elements To Make Array Zigzag in C++
+
+## What the input means
+
+A zigzag array alternates between strictly smaller and strictly larger values. Each move decreases one element by one. Find the fewest moves needed.
+
+## Code walkthrough
+
+1. There are two possible patterns. Either even indices are valleys, or odd indices are valleys.
+2. For a valley at index i, find the smaller of its existing neighbors. The valley must be at most that value minus one.
+3. If the current value is too high, decrease it by nums[i] − neighbor + 1. Otherwise it needs no moves.
+4. For each parity, add the required decreases. Valleys are never adjacent, so their costs can be calculated independently.
+5. Return the smaller total. A one-element array already satisfies the condition.
+
+## Language notes
+
+The const reference avoids copying the input vector. The helper tests each parity.
+
+## Example
+
+For [1,2,3], making index 1 a valley requires decreasing 2 to 0, costing 2. Making indices 0 and 2 valleys costs 0+2=2. Return 2.
+
+## Time and space
+
+Time O(n), extra space O(1).
+
+[Accepted on LeetCode](https://leetcode.com/problems/decrease-elements-to-make-array-zigzag/submissions/2226889616/).
