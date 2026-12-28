@@ -1,0 +1,27 @@
+# Minimum Number of Taps to Open to Water a Garden in Python3
+
+## What the input means
+
+A garden extends from 0 to n. Tap i waters from i minus ranges[i] to i plus ranges[i]. Find the fewest taps needed to cover the whole garden without gaps, or return -1 if impossible.
+
+## Code walkthrough
+
+1. Convert each tap to an interval, clamping its endpoints to 0 and n. For each left endpoint, store the largest right endpoint in reach.
+2. Scan positions from 0 to n - 1. Keep farthest, the greatest right endpoint of any interval starting at or before the current position.
+3. The variable end is the boundary covered with the chosen taps. When the scan reaches end, choose the interval that extends coverage farthest and increase the tap count.
+4. If farthest cannot extend end, a gap is unavoidable and the answer is -1. Otherwise update end to farthest and continue until n is covered.
+5. Choosing the farthest reachable endpoint leaves at least as much garden covered as any other choice using one more tap. This is why the greedy choice minimizes the count.
+
+## Language notes
+
+Python 3 uses range to scan the integer positions. end marks the current chosen coverage and farthest tracks the next possible boundary.
+
+## Example
+
+For n = 5 and ranges = [3,4,1,1,0,0], tap 1 covers [0,5]. At position 0, farthest becomes 5. Choose one tap and the whole garden is covered. If all ranges are zero and n is positive, coverage cannot advance.
+
+## Time and space
+
+Building reach and scanning it take O(n) time. The reach array uses O(n) extra space.
+
+[Accepted on LeetCode](https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/submissions/2226961921/).
