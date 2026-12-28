@@ -24,11 +24,11 @@ Sorting takes O(n log n) time. Building jump arrays and scanning the dynamic pro
 
 ## Verification status
 
-Draft solutions. All LeetCode submissions are pending verification.
+All four solutions were accepted on LeetCode.
 
 ## Solutions
 
-- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · Submission pending verification
-- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · Submission pending verification
-- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · Submission pending verification
-- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · Submission pending verification
+- [Python code](python/solution.py) · [Walkthrough](python/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/odd-even-jump/submissions/2226494372/)
+- [Python3 code](python3/solution.py) · [Walkthrough](python3/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/odd-even-jump/submissions/2226493395/)
+- [Java code](java/Solution.java) · [Walkthrough](java/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/odd-even-jump/submissions/2226491681/)
+- [C++ code](cpp/solution.cpp) · [Walkthrough](cpp/explanation.md) · [Accepted on LeetCode](https://leetcode.com/problems/odd-even-jump/submissions/2226490022/)

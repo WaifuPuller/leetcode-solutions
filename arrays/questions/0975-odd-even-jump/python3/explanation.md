@@ -27,4 +27,4 @@ Sorting takes O(n log n) time. Building jump arrays and scanning the dynamic pro
 
 ## Verification
 
-Submission pending verification.
+[Accepted on LeetCode](https://leetcode.com/problems/odd-even-jump/submissions/2226493395/).
