@@ -1,0 +1,26 @@
+# Longest Arithmetic Subsequence of Given Difference in Python3
+
+## What the input means
+
+Given an array of integers and a difference, choose elements in their original order so that each chosen number minus the previous one equals the difference. Return the maximum number of chosen elements. Elements may be skipped.
+
+## Code walkthrough
+
+1. Keep a dictionary called best. Its key is a number and its value is the longest valid subsequence ending at that number so far.
+2. Read the array from left to right. To end at value, the previous number must be value minus difference.
+3. Look up that previous number. If it is absent, use zero. Add one for the current element and store the resulting length under value.
+4. Keep the largest length seen in answer. Reading left to right ensures only earlier elements can be used. When difference is zero, the lookup happens before updating the current entry.
+
+## Language notes
+
+The same dictionary operations work in Python3. The current length is calculated before assignment.
+
+## Example
+
+For [1, 2, 3, 4] with difference 1, the stored lengths become 1, 2, 3 and 4. At 3, best[2] is 2, so the new length is 3. The maximum is 4. For [3, 1, 2] with difference 1, 2 can extend 1, giving length 2.
+
+## Time and space
+
+Expected time O(n) for n elements with average constant-time hash lookups. Space O(n) for the dictionary.
+
+[Accepted on LeetCode](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/submissions/2226919802/).
