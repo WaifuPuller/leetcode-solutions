@@ -569,7 +569,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1150 | [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) | Easy | Premium |
 | 1151 | [Minimum Swaps to Group All 1's Together](https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/) | Medium | Premium |
 | 1152 | [Analyze User Website Visit Pattern](https://leetcode.com/problems/analyze-user-website-visit-pattern/) | Medium | Premium |
-| 1157 | [Online Majority Element In Subarray](https://leetcode.com/problems/online-majority-element-in-subarray/) | Hard | Pending |
+| 1157 | [Online Majority Element In Subarray](https://leetcode.com/problems/online-majority-element-in-subarray/) | Hard | [Python accepted](https://leetcode.com/problems/online-majority-element-in-subarray/submissions/2226893081/) · [Python3 accepted](https://leetcode.com/problems/online-majority-element-in-subarray/submissions/2226893471/) · [Java accepted](https://leetcode.com/problems/online-majority-element-in-subarray/submissions/2226892666/) · [C++ accepted](https://leetcode.com/problems/online-majority-element-in-subarray/submissions/2226893885/) |
 | 1160 | [Find Words That Can Be Formed by Characters](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/) | Easy | Pending |
 | 1162 | [As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | Medium | Pending |
 | 1167 | [Minimum Cost to Connect Sticks](https://leetcode.com/problems/minimum-cost-to-connect-sticks/) | Medium | Premium |
