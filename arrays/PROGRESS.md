@@ -551,7 +551,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1099 | [Two Sum Less Than K](https://leetcode.com/problems/two-sum-less-than-k/) | Easy | Premium |
 | 1101 | [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) | Medium | Premium |
 | 1102 | [Path With Maximum Minimum Value](https://leetcode.com/problems/path-with-maximum-minimum-value/) | Medium | Premium |
-| 1105 | [Filling Bookcase Shelves](https://leetcode.com/problems/filling-bookcase-shelves/) | Medium | Pending |
+| 1105 | [Filling Bookcase Shelves](https://leetcode.com/problems/filling-bookcase-shelves/) | Medium | [Python accepted](https://leetcode.com/problems/filling-bookcase-shelves/submissions/2226868638/) · [Python3 accepted](https://leetcode.com/problems/filling-bookcase-shelves/submissions/2226868811/) · [Java accepted](https://leetcode.com/problems/filling-bookcase-shelves/submissions/2226868462/) · [C++ accepted](https://leetcode.com/problems/filling-bookcase-shelves/submissions/2226869005/) |
 | 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium | Pending |
 | 1110 | [Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest/) | Medium | Pending |
 | 1121 | [Divide Array Into Increasing Sequences](https://leetcode.com/problems/divide-array-into-increasing-sequences/) | Hard | Premium |
