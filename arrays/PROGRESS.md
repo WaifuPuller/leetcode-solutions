@@ -602,7 +602,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1229 | [Meeting Scheduler](https://leetcode.com/problems/meeting-scheduler/) | Medium | Premium |
 | 1230 | [Toss Strange Coins](https://leetcode.com/problems/toss-strange-coins/) | Medium | Premium |
 | 1231 | [Divide Chocolate](https://leetcode.com/problems/divide-chocolate/) | Hard | Premium |
-| 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | Pending |
+| 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | [Python accepted](https://leetcode.com/problems/check-if-it-is-a-straight-line/submissions/2226925612/) · [Python3 accepted](https://leetcode.com/problems/check-if-it-is-a-straight-line/submissions/2226925520/) · [Java accepted](https://leetcode.com/problems/check-if-it-is-a-straight-line/submissions/2226925390/) · [C++ accepted](https://leetcode.com/problems/check-if-it-is-a-straight-line/submissions/2226925269/) |
 | 1233 | [Remove Sub-Folders from the Filesystem](https://leetcode.com/problems/remove-sub-folders-from-the-filesystem/) | Medium | Pending |
 | 1235 | [Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | Hard | Pending |
 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium | Pending |
