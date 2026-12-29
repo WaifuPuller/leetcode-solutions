@@ -1030,7 +1030,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2018 | [Check if Word Can Be Placed In Crossword](https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/) | Medium | Pending |
 | 2019 | [The Score of Students Solving Math Expression](https://leetcode.com/problems/the-score-of-students-solving-math-expression/) | Hard | Pending |
 | 2021 | [Brightest Position on Street](https://leetcode.com/problems/brightest-position-on-street/) | Medium | Premium |
-| 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Easy | Pending |
+| 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | Easy | [Python accepted](https://leetcode.com/problems/convert-1d-array-into-2d-array/submissions/2227654556/) · [Python3 accepted](https://leetcode.com/problems/convert-1d-array-into-2d-array/submissions/2227654395/) · [Java accepted](https://leetcode.com/problems/convert-1d-array-into-2d-array/submissions/2227654721/) · [C++ accepted](https://leetcode.com/problems/convert-1d-array-into-2d-array/submissions/2227654183/) |
 | 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium | Pending |
 | 2025 | [Maximum Number of Ways to Partition an Array](https://leetcode.com/problems/maximum-number-of-ways-to-partition-an-array/) | Hard | Pending |
 | 2028 | [Find Missing Observations](https://leetcode.com/problems/find-missing-observations/) | Medium | Pending |
