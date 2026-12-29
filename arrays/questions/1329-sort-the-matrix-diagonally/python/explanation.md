@@ -23,4 +23,4 @@ For [[3,3,1,1],[2,2,1,2],[1,1,1,2]], the main diagonal is [3,2,1]. Sort it to [1
 
 For R rows, C columns and D = min(R,C), sorting takes O(R × C × log D) time when D is at least 2. Collection and writing take O(R × C). The largest temporary list uses O(D) space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/sort-the-matrix-diagonally/submissions/2227504196/).
