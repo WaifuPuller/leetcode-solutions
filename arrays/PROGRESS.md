@@ -852,7 +852,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1714 | [Sum Of Special Evenly-Spaced Elements In Array](https://leetcode.com/problems/sum-of-special-evenly-spaced-elements-in-array/) | Hard | Premium |
 | 1718 | [Construct the Lexicographically Largest Valid Sequence](https://leetcode.com/problems/construct-the-lexicographically-largest-valid-sequence/) | Medium | Pending |
 | 1719 | [Number Of Ways To Reconstruct A Tree](https://leetcode.com/problems/number-of-ways-to-reconstruct-a-tree/) | Hard | Pending |
-| 1720 | [Decode XORed Array](https://leetcode.com/problems/decode-xored-array/) | Easy | Pending |
+| 1720 | [Decode XORed Array](https://leetcode.com/problems/decode-xored-array/) | Easy | [Python accepted](https://leetcode.com/problems/decode-xored-array/submissions/2227624378/) · [Python3 accepted](https://leetcode.com/problems/decode-xored-array/submissions/2227624189/) · [Java accepted](https://leetcode.com/problems/decode-xored-array/submissions/2227624546/) · [C++ accepted](https://leetcode.com/problems/decode-xored-array/submissions/2227624711/) |
 | 1722 | [Minimize Hamming Distance After Swap Operations](https://leetcode.com/problems/minimize-hamming-distance-after-swap-operations/) | Medium | Pending |
 | 1723 | [Find Minimum Time to Finish All Jobs](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs/) | Hard | Pending |
 | 1725 | [Number Of Rectangles That Can Form The Largest Square](https://leetcode.com/problems/number-of-rectangles-that-can-form-the-largest-square/) | Easy | Pending |
