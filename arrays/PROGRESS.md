@@ -1040,7 +1040,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) | Medium | Pending |
 | 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard | Pending |
 | 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | Medium | Premium |
-| 2037 | [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/) | Easy | Pending |
+| 2037 | [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/) | Easy | [Python accepted](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/submissions/2227655992/) · [Python3 accepted](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/submissions/2227655826/) · [Java accepted](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/submissions/2227656157/) · [C++ accepted](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/submissions/2227656393/) |
 | 2039 | [The Time When the Network Becomes Idle](https://leetcode.com/problems/the-time-when-the-network-becomes-idle/) | Medium | Pending |
 | 2040 | [Kth Smallest Product of Two Sorted Arrays](https://leetcode.com/problems/kth-smallest-product-of-two-sorted-arrays/) | Hard | Pending |
 | 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system/) | Medium | Pending |
