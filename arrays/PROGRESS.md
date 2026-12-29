@@ -933,7 +933,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1858 | [Longest Word With All Prefixes](https://leetcode.com/problems/longest-word-with-all-prefixes/) | Medium | Premium |
 | 1861 | [Rotating the Box](https://leetcode.com/problems/rotating-the-box/) | Medium | Pending |
 | 1862 | [Sum of Floored Pairs](https://leetcode.com/problems/sum-of-floored-pairs/) | Hard | Pending |
-| 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | Easy | Pending |
+| 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | Easy | [Python accepted](https://leetcode.com/problems/sum-of-all-subset-xor-totals/submissions/2227639666/) · [Python3 accepted](https://leetcode.com/problems/sum-of-all-subset-xor-totals/submissions/2227639499/) · [Java accepted](https://leetcode.com/problems/sum-of-all-subset-xor-totals/submissions/2227639927/) · [C++ accepted](https://leetcode.com/problems/sum-of-all-subset-xor-totals/submissions/2227640118/) |
 | 1865 | [Finding Pairs With a Certain Sum](https://leetcode.com/problems/finding-pairs-with-a-certain-sum/) | Medium | Pending |
 | 1868 | [Product of Two Run-Length Encoded Arrays](https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/) | Medium | Premium |
 | 1870 | [Minimum Speed to Arrive on Time](https://leetcode.com/problems/minimum-speed-to-arrive-on-time/) | Medium | Pending |
