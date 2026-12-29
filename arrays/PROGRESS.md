@@ -777,7 +777,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1577 | [Number of Ways Where Square of Number Is Equal to Product of Two Numbers](https://leetcode.com/problems/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/) | Medium | Pending |
 | 1578 | [Minimum Time to Make Rope Colorful](https://leetcode.com/problems/minimum-time-to-make-rope-colorful/) | Medium | Pending |
 | 1580 | [Put Boxes Into the Warehouse II](https://leetcode.com/problems/put-boxes-into-the-warehouse-ii/) | Medium | Premium |
-| 1582 | [Special Positions in a Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix/) | Easy | Pending |
+| 1582 | [Special Positions in a Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix/) | Easy | [Python accepted](https://leetcode.com/problems/special-positions-in-a-binary-matrix/submissions/2227606306/) · [Python3 accepted](https://leetcode.com/problems/special-positions-in-a-binary-matrix/submissions/2227606003/) · [Java accepted](https://leetcode.com/problems/special-positions-in-a-binary-matrix/submissions/2227606581/) · [C++ accepted](https://leetcode.com/problems/special-positions-in-a-binary-matrix/submissions/2227606905/) |
 | 1583 | [Count Unhappy Friends](https://leetcode.com/problems/count-unhappy-friends/) | Medium | Pending |
 | 1584 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Pending |
 | 1588 | [Sum of All Odd Length Subarrays](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/) | Easy | Pending |
