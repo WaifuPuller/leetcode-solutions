@@ -1025,7 +1025,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2012 | [Sum of Beauty in the Array](https://leetcode.com/problems/sum-of-beauty-in-the-array/) | Medium | Pending |
 | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | Pending |
 | 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | Medium | Premium |
-| 2016 | [Maximum Difference Between Increasing Elements](https://leetcode.com/problems/maximum-difference-between-increasing-elements/) | Easy | Pending |
+| 2016 | [Maximum Difference Between Increasing Elements](https://leetcode.com/problems/maximum-difference-between-increasing-elements/) | Easy | [Python accepted](https://leetcode.com/problems/maximum-difference-between-increasing-elements/submissions/2227652406/) · [Python3 accepted](https://leetcode.com/problems/maximum-difference-between-increasing-elements/submissions/2227652222/) · [Java accepted](https://leetcode.com/problems/maximum-difference-between-increasing-elements/submissions/2227652578/) · [C++ accepted](https://leetcode.com/problems/maximum-difference-between-increasing-elements/submissions/2227652755/) |
 | 2017 | [Grid Game](https://leetcode.com/problems/grid-game/) | Medium | Pending |
 | 2018 | [Check if Word Can Be Placed In Crossword](https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/) | Medium | Pending |
 | 2019 | [The Score of Students Solving Math Expression](https://leetcode.com/problems/the-score-of-students-solving-math-expression/) | Hard | Pending |
