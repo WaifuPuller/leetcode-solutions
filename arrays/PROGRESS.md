@@ -966,7 +966,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1914 | [Cyclically Rotating a Grid](https://leetcode.com/problems/cyclically-rotating-a-grid/) | Medium | Pending |
 | 1916 | [Count Ways to Build Rooms in an Ant Colony](https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/) | Hard | Pending |
 | 1918 | [Kth Smallest Subarray Sum](https://leetcode.com/problems/kth-smallest-subarray-sum/) | Medium | Premium |
-| 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Pending |
+| 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | [Python accepted](https://leetcode.com/problems/build-array-from-permutation/submissions/2227645483/) · [Python3 accepted](https://leetcode.com/problems/build-array-from-permutation/submissions/2227645298/) · [Java accepted](https://leetcode.com/problems/build-array-from-permutation/submissions/2227645637/) · [C++ accepted](https://leetcode.com/problems/build-array-from-permutation/submissions/2227645779/) |
 | 1921 | [Eliminate Maximum Number of Monsters](https://leetcode.com/problems/eliminate-maximum-number-of-monsters/) | Medium | Pending |
 | 1923 | [Longest Common Subpath](https://leetcode.com/problems/longest-common-subpath/) | Hard | Pending |
 | 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | Hard | Premium |
