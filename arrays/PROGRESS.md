@@ -910,7 +910,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1818 | [Minimum Absolute Sum Difference](https://leetcode.com/problems/minimum-absolute-sum-difference/) | Medium | Pending |
 | 1819 | [Number of Different Subsequences GCDs](https://leetcode.com/problems/number-of-different-subsequences-gcds/) | Hard | Pending |
 | 1820 | [Maximum Number of Accepted Invitations](https://leetcode.com/problems/maximum-number-of-accepted-invitations/) | Medium | Premium |
-| 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Easy | Pending |
+| 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Easy | [Python accepted](https://leetcode.com/problems/sign-of-the-product-of-an-array/submissions/2227633740/) · [Python3 accepted](https://leetcode.com/problems/sign-of-the-product-of-an-array/submissions/2227633546/) · [Java accepted](https://leetcode.com/problems/sign-of-the-product-of-an-array/submissions/2227633931/) · [C++ accepted](https://leetcode.com/problems/sign-of-the-product-of-an-array/submissions/2227634103/) |
 | 1823 | [Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | Medium | Pending |
 | 1824 | [Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Pending |
 | 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | Easy | Premium |
