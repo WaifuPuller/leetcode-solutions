@@ -896,7 +896,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1793 | [Maximum Score of a Good Subarray](https://leetcode.com/problems/maximum-score-of-a-good-subarray/) | Hard | Pending |
 | 1798 | [Maximum Number of Consecutive Values You Can Make](https://leetcode.com/problems/maximum-number-of-consecutive-values-you-can-make/) | Medium | Pending |
 | 1799 | [Maximize Score After N Operations](https://leetcode.com/problems/maximize-score-after-n-operations/) | Hard | Pending |
-| 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | Easy | Pending |
+| 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | Easy | [Python accepted](https://leetcode.com/problems/maximum-ascending-subarray-sum/submissions/2227632479/) · [Python3 accepted](https://leetcode.com/problems/maximum-ascending-subarray-sum/submissions/2227632269/) · [Java accepted](https://leetcode.com/problems/maximum-ascending-subarray-sum/submissions/2227632659/) · [C++ accepted](https://leetcode.com/problems/maximum-ascending-subarray-sum/submissions/2227632094/) |
 | 1801 | [Number of Orders in the Backlog](https://leetcode.com/problems/number-of-orders-in-the-backlog/) | Medium | Pending |
 | 1803 | [Count Pairs With XOR in a Range](https://leetcode.com/problems/count-pairs-with-xor-in-a-range/) | Hard | Pending |
 | 1806 | [Minimum Number of Operations to Reinitialize a Permutation](https://leetcode.com/problems/minimum-number-of-operations-to-reinitialize-a-permutation/) | Medium | Pending |
