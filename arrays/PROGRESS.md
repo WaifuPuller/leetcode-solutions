@@ -887,7 +887,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1775 | [Equal Sum Arrays With Minimum Number of Operations](https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations/) | Medium | Pending |
 | 1776 | [Car Fleet II](https://leetcode.com/problems/car-fleet-ii/) | Hard | Pending |
 | 1778 | [Shortest Path in a Hidden Grid](https://leetcode.com/problems/shortest-path-in-a-hidden-grid/) | Medium | Premium |
-| 1779 | [Find Nearest Point That Has the Same X or Y Coordinate](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/) | Easy | Pending |
+| 1779 | [Find Nearest Point That Has the Same X or Y Coordinate](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/) | Easy | [Python accepted](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/submissions/2227630350/) · [Python3 accepted](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/submissions/2227630186/) · [Java accepted](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/submissions/2227630762/) · [C++ accepted](https://leetcode.com/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/submissions/2227630959/) |
 | 1782 | [Count Pairs Of Nodes](https://leetcode.com/problems/count-pairs-of-nodes/) | Hard | Pending |
 | 1785 | [Minimum Elements to Add to Form a Given Sum](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/) | Medium | Pending |
 | 1787 | [Make the XOR of All Segments Equal to Zero](https://leetcode.com/problems/make-the-xor-of-all-segments-equal-to-zero/) | Hard | Pending |
