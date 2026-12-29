@@ -23,4 +23,4 @@ If IDs 1 and 3 both pass and have ratings 4 and 8 respectively, return [3,1]. If
 
 Filtering takes O(n), sorting takes O(n log n) in the worst case, and the kept records and output use O(n) space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance/submissions/2227523147/).
