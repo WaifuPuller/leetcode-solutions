@@ -1007,7 +1007,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1985 | [Find the Kth Largest Integer in the Array](https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/) | Medium | Pending |
 | 1986 | [Minimum Number of Work Sessions to Finish the Tasks](https://leetcode.com/problems/minimum-number-of-work-sessions-to-finish-the-tasks/) | Medium | Pending |
 | 1989 | [Maximum Number of People That Can Be Caught in Tag](https://leetcode.com/problems/maximum-number-of-people-that-can-be-caught-in-tag/) | Medium | Premium |
-| 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Easy | Pending |
+| 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Easy | [Python accepted](https://leetcode.com/problems/find-the-middle-index-in-array/submissions/2227649549/) · [Python3 accepted](https://leetcode.com/problems/find-the-middle-index-in-array/submissions/2227649376/) · [Java accepted](https://leetcode.com/problems/find-the-middle-index-in-array/submissions/2227649803/) · [C++ accepted](https://leetcode.com/problems/find-the-middle-index-in-array/submissions/2227649967/) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Pending |
 | 1993 | [Operations on Tree](https://leetcode.com/problems/operations-on-tree/) | Medium | Pending |
 | 1994 | [The Number of Good Subsets](https://leetcode.com/problems/the-number-of-good-subsets/) | Hard | Pending |
