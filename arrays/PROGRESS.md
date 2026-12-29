@@ -740,7 +740,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1504 | [Count Submatrices With All Ones](https://leetcode.com/problems/count-submatrices-with-all-ones/) | Medium | Pending |
 | 1508 | [Range Sum of Sorted Subarray Sums](https://leetcode.com/problems/range-sum-of-sorted-subarray-sums/) | Medium | Pending |
 | 1509 | [Minimum Difference Between Largest and Smallest Value in Three Moves](https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/) | Medium | Pending |
-| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Pending |
+| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | [Python accepted](https://leetcode.com/problems/number-of-good-pairs/submissions/2227568480/) · [Python3 accepted](https://leetcode.com/problems/number-of-good-pairs/submissions/2227568121/) · [Java accepted](https://leetcode.com/problems/number-of-good-pairs/submissions/2227568752/) · [C++ accepted](https://leetcode.com/problems/number-of-good-pairs/submissions/2227569094/) |
 | 1514 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium | Pending |
 | 1515 | [Best Position for a Service Centre](https://leetcode.com/problems/best-position-for-a-service-centre/) | Hard | Pending |
 | 1521 | [Find a Value of a Mysterious Function Closest to Target](https://leetcode.com/problems/find-a-value-of-a-mysterious-function-closest-to-target/) | Hard | Pending |
