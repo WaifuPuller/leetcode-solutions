@@ -882,7 +882,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1769 | [Minimum Number of Operations to Move All Balls to Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium | Pending |
 | 1770 | [Maximum Score from Performing Multiplication Operations](https://leetcode.com/problems/maximum-score-from-performing-multiplication-operations/) | Hard | Pending |
 | 1772 | [Sort Features by Popularity](https://leetcode.com/problems/sort-features-by-popularity/) | Medium | Premium |
-| 1773 | [Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | Easy | Pending |
+| 1773 | [Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | Easy | [Python accepted](https://leetcode.com/problems/count-items-matching-a-rule/submissions/2227628788/) · [Python3 accepted](https://leetcode.com/problems/count-items-matching-a-rule/submissions/2227628624/) · [Java accepted](https://leetcode.com/problems/count-items-matching-a-rule/submissions/2227628970/) · [C++ accepted](https://leetcode.com/problems/count-items-matching-a-rule/submissions/2227629145/) |
 | 1774 | [Closest Dessert Cost](https://leetcode.com/problems/closest-dessert-cost/) | Medium | Pending |
 | 1775 | [Equal Sum Arrays With Minimum Number of Operations](https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations/) | Medium | Pending |
 | 1776 | [Car Fleet II](https://leetcode.com/problems/car-fleet-ii/) | Hard | Pending |
