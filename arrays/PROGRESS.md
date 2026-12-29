@@ -771,7 +771,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1568 | [Minimum Number of Days to Disconnect Island](https://leetcode.com/problems/minimum-number-of-days-to-disconnect-island/) | Hard | Pending |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | Pending |
 | 1570 | [Dot Product of Two Sparse Vectors](https://leetcode.com/problems/dot-product-of-two-sparse-vectors/) | Medium | Premium |
-| 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Pending |
+| 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | [Python accepted](https://leetcode.com/problems/matrix-diagonal-sum/submissions/2227604525/) · [Python3 accepted](https://leetcode.com/problems/matrix-diagonal-sum/submissions/2227604265/) · [Java accepted](https://leetcode.com/problems/matrix-diagonal-sum/submissions/2227604767/) · [C++ accepted](https://leetcode.com/problems/matrix-diagonal-sum/submissions/2227605012/) |
 | 1574 | [Shortest Subarray to be Removed to Make Array Sorted](https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium | Pending |
 | 1575 | [Count All Possible Routes](https://leetcode.com/problems/count-all-possible-routes/) | Hard | Pending |
 | 1577 | [Number of Ways Where Square of Number Is Equal to Product of Two Numbers](https://leetcode.com/problems/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/) | Medium | Pending |
