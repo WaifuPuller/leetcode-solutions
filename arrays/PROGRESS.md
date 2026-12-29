@@ -714,7 +714,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1458 | [Max Dot Product of Two Subsequences](https://leetcode.com/problems/max-dot-product-of-two-subsequences/) | Hard | Pending |
 | 1460 | [Make Two Arrays Equal by Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/) | Easy | Pending |
 | 1463 | [Cherry Pickup II](https://leetcode.com/problems/cherry-pickup-ii/) | Hard | Pending |
-| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Pending |
+| 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | [Python accepted](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/submissions/2227587689/) · [Python3 accepted](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/submissions/2227587196/) · [Java accepted](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/submissions/2227587973/) · [C++ accepted](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/submissions/2227588220/) |
 | 1465 | [Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/) | Medium | Pending |
 | 1467 | [Probability of a Two Boxes Having The Same Number of Distinct Balls](https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/) | Hard | Pending |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Pending |
