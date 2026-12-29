@@ -725,7 +725,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1476 | [Subrectangle Queries](https://leetcode.com/problems/subrectangle-queries/) | Medium | Pending |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | Pending |
 | 1478 | [Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | Hard | Pending |
-| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Pending |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [Python accepted](https://leetcode.com/problems/running-sum-of-1d-array/submissions/2227562426/) · [Python3 accepted](https://leetcode.com/problems/running-sum-of-1d-array/submissions/2227562172/) · [Java accepted](https://leetcode.com/problems/running-sum-of-1d-array/submissions/2227562735/) · [C++ accepted](https://leetcode.com/problems/running-sum-of-1d-array/submissions/2227562997/) |
 | 1481 | [Least Number of Unique Integers after K Removals](https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/) | Medium | Pending |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium | Pending |
 | 1487 | [Making File Names Unique](https://leetcode.com/problems/making-file-names-unique/) | Medium | Pending |
