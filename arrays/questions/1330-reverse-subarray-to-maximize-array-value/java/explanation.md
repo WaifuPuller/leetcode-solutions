@@ -24,4 +24,4 @@ For [2,3,1,5,4], the original gaps are 1, 2, 4 and 1, totaling 8. Reversing [3,1
 
 A single scan takes O(n) time and O(1) auxiliary space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/submissions/2227518131/).
