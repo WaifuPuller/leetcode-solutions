@@ -1,0 +1,18 @@
+class Solution {
+    public int numTeams(int[] rating) {
+        int total = 0;
+        for (int middle = 0; middle < rating.length; middle++) {
+            int leftLess = 0, leftMore = 0, rightLess = 0, rightMore = 0;
+            for (int i = 0; i < middle; i++) {
+                if (rating[i] < rating[middle]) leftLess++;
+                else leftMore++;
+            }
+            for (int i = middle + 1; i < rating.length; i++) {
+                if (rating[i] < rating[middle]) rightLess++;
+                else rightMore++;
+            }
+            total += leftLess * rightMore + leftMore * rightLess;
+        }
+        return total;
+    }
+}
