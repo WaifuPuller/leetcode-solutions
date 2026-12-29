@@ -990,7 +990,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1956 | [Minimum Time For K Virus Variants to Spread](https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread/) | Hard | Premium |
 | 1958 | [Check if Move is Legal](https://leetcode.com/problems/check-if-move-is-legal/) | Medium | Pending |
 | 1959 | [Minimum Total Space Wasted With K Resizing Operations](https://leetcode.com/problems/minimum-total-space-wasted-with-k-resizing-operations/) | Medium | Pending |
-| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Pending |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | [Python accepted](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2227648157/) · [Python3 accepted](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2227648018/) · [Java accepted](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2227648310/) · [C++ accepted](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/submissions/2227648522/) |
 | 1962 | [Remove Stones to Minimize the Total](https://leetcode.com/problems/remove-stones-to-minimize-the-total/) | Medium | Pending |
 | 1964 | [Find the Longest Valid Obstacle Course at Each Position](https://leetcode.com/problems/find-the-longest-valid-obstacle-course-at-each-position/) | Hard | Pending |
 | 1966 | [Binary Searchable Numbers in an Unsorted Array](https://leetcode.com/problems/binary-searchable-numbers-in-an-unsorted-array/) | Medium | Premium |
