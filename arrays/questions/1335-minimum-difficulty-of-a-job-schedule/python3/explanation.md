@@ -24,4 +24,4 @@ For jobs [6,5,4,3,2,1] and d = 2, putting the first five jobs on day one costs 6
 
 There are d days, n endpoints and up to n starts per endpoint. Time is O(d × n²). Two arrays of length n + 1 use O(n) space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/submissions/2227524445/).
