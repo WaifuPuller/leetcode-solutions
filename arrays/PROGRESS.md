@@ -924,7 +924,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1840 | [Maximum Building Height](https://leetcode.com/problems/maximum-building-height/) | Hard | Pending |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Medium | Pending |
 | 1847 | [Closest Room](https://leetcode.com/problems/closest-room/) | Hard | Pending |
-| 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | Easy | Pending |
+| 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | Easy | [Python accepted](https://leetcode.com/problems/minimum-distance-to-the-target-element/submissions/2227636811/) · [Python3 accepted](https://leetcode.com/problems/minimum-distance-to-the-target-element/submissions/2227636627/) · [Java accepted](https://leetcode.com/problems/minimum-distance-to-the-target-element/submissions/2227636997/) · [C++ accepted](https://leetcode.com/problems/minimum-distance-to-the-target-element/submissions/2227637180/) |
 | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard | Pending |
 | 1852 | [Distinct Numbers in Each Subarray](https://leetcode.com/problems/distinct-numbers-in-each-subarray/) | Medium | Premium |
 | 1854 | [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | Easy | Pending |
