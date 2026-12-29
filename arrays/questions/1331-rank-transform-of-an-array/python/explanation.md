@@ -23,4 +23,4 @@ For [40,10,20,30], the sorted distinct values are [10,20,30,40]. Their ranks are
 
 Sorting takes O(n log n) time. Map operations take O(1) expected time each. The sorted copy, map and answer use O(n) space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/rank-transform-of-an-array/submissions/2227522071/).
