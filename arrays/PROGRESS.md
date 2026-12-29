@@ -972,7 +972,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1924 | [Erect the Fence II](https://leetcode.com/problems/erect-the-fence-ii/) | Hard | Premium |
 | 1926 | [Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/) | Medium | [Accepted](questions/1926-nearest-exit-from-entrance-in-maze/README.md) · [Prior record](../leetcode-75/questions/1926-nearest-exit-from-entrance-in-maze/README.md) |
 | 1928 | [Minimum Cost to Reach Destination in Time](https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time/) | Hard | Pending |
-| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | [Python accepted](https://leetcode.com/problems/concatenation-of-array/submissions/2227646889/) · [Python3 accepted](https://leetcode.com/problems/concatenation-of-array/submissions/2227646740/) · [Java accepted](https://leetcode.com/problems/concatenation-of-array/submissions/2227647066/) · [C++ accepted](https://leetcode.com/problems/concatenation-of-array/submissions/2227647219/) |
 | 1932 | [Merge BSTs to Create Single BST](https://leetcode.com/problems/merge-bsts-to-create-single-bst/) | Hard | Pending |
 | 1936 | [Add Minimum Number of Rungs](https://leetcode.com/problems/add-minimum-number-of-rungs/) | Medium | Pending |
 | 1937 | [Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost/) | Medium | Pending |
