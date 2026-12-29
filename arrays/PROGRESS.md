@@ -786,7 +786,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1591 | [Strange Printer II](https://leetcode.com/problems/strange-printer-ii/) | Hard | Pending |
 | 1594 | [Maximum Non Negative Product in a Matrix](https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/) | Medium | Pending |
 | 1595 | [Minimum Cost to Connect Two Groups of Points](https://leetcode.com/problems/minimum-cost-to-connect-two-groups-of-points/) | Hard | Pending |
-| 1598 | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | Easy | Pending |
+| 1598 | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | Easy | [Python accepted](https://leetcode.com/problems/crawler-log-folder/submissions/2227610227/) · [Python3 accepted](https://leetcode.com/problems/crawler-log-folder/submissions/2227609991/) · [Java accepted](https://leetcode.com/problems/crawler-log-folder/submissions/2227610610/) · [C++ accepted](https://leetcode.com/problems/crawler-log-folder/submissions/2227611015/) |
 | 1599 | [Maximum Profit of Operating a Centennial Wheel](https://leetcode.com/problems/maximum-profit-of-operating-a-centennial-wheel/) | Medium | Pending |
 | 1601 | [Maximum Number of Achievable Transfer Requests](https://leetcode.com/problems/maximum-number-of-achievable-transfer-requests/) | Hard | Pending |
 | 1604 | [Alert Using Same Key-Card Three or More Times in a One Hour Period](https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period/) | Medium | Pending |
