@@ -757,7 +757,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1546 | [Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](https://leetcode.com/problems/maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/) | Medium | Pending |
 | 1547 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | Hard | Pending |
 | 1548 | [The Most Similar Path in a Graph](https://leetcode.com/problems/the-most-similar-path-in-a-graph/) | Hard | Premium |
-| 1550 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) | Easy | Pending |
+| 1550 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) | Easy | [Python accepted](https://leetcode.com/problems/three-consecutive-odds/submissions/2227570445/) · [Python3 accepted](https://leetcode.com/problems/three-consecutive-odds/submissions/2227570091/) · [Java accepted](https://leetcode.com/problems/three-consecutive-odds/submissions/2227570715/) · [C++ accepted](https://leetcode.com/problems/three-consecutive-odds/submissions/2227571057/) |
 | 1552 | [Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/) | Medium | Pending |
 | 1558 | [Minimum Numbers of Function Calls to Make Target Array](https://leetcode.com/problems/minimum-numbers-of-function-calls-to-make-target-array/) | Medium | Pending |
 | 1559 | [Detect Cycles in 2D Grid](https://leetcode.com/problems/detect-cycles-in-2d-grid/) | Medium | Pending |
