@@ -23,4 +23,4 @@ For [3,3,3,3,5,5,5,2,2,7], the counts are 4,3,2,1. Removing 3 and 5 removes 7 of
 
 Counting takes O(n) expected time. Sorting up to n distinct frequencies takes O(n log n) time. The map and list use O(n) space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/reduce-array-size-to-the-half/submissions/2227528100/).
