@@ -682,7 +682,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | Easy | Pending |
 | 1390 | [Four Divisors](https://leetcode.com/problems/four-divisors/) | Medium | Pending |
 | 1391 | [Check if There is a Valid Path in a Grid](https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/) | Medium | Pending |
-| 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | Pending |
+| 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | [Python accepted](https://leetcode.com/problems/find-lucky-integer-in-an-array/submissions/2227574419/) · [Python3 accepted](https://leetcode.com/problems/find-lucky-integer-in-an-array/submissions/2227574104/) · [Java accepted](https://leetcode.com/problems/find-lucky-integer-in-an-array/submissions/2227574684/) · [C++ accepted](https://leetcode.com/problems/find-lucky-integer-in-an-array/submissions/2227574990/) |
 | 1395 | [Count Number of Teams](https://leetcode.com/problems/count-number-of-teams/) | Medium | Pending |
 | 1402 | [Reducing Dishes](https://leetcode.com/problems/reducing-dishes/) | Hard | Pending |
 | 1403 | [Minimum Subsequence in Non-Increasing Order](https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/) | Easy | Pending |
