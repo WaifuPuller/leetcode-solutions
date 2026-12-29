@@ -800,7 +800,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1626 | [Best Team With No Conflicts](https://leetcode.com/problems/best-team-with-no-conflicts/) | Medium | Pending |
 | 1627 | [Graph Connectivity With Threshold](https://leetcode.com/problems/graph-connectivity-with-threshold/) | Hard | Pending |
 | 1628 | [Design an Expression Tree With Evaluate Function](https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/) | Medium | Premium |
-| 1629 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | Easy | Pending |
+| 1629 | [Slowest Key](https://leetcode.com/problems/slowest-key/) | Easy | [Python accepted](https://leetcode.com/problems/slowest-key/submissions/2227617208/) · [Python3 accepted](https://leetcode.com/problems/slowest-key/submissions/2227616934/) · [Java accepted](https://leetcode.com/problems/slowest-key/submissions/2227617578/) · [C++ accepted](https://leetcode.com/problems/slowest-key/submissions/2227617887/) |
 | 1630 | [Arithmetic Subarrays](https://leetcode.com/problems/arithmetic-subarrays/) | Medium | Pending |
 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Pending |
 | 1632 | [Rank Transform of a Matrix](https://leetcode.com/problems/rank-transform-of-a-matrix/) | Hard | Pending |
