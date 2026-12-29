@@ -823,7 +823,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1665 | [Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | Hard | Pending |
 | 1670 | [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) | Medium | Pending |
 | 1671 | [Minimum Number of Removals to Make Mountain Array](https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/) | Hard | Pending |
-| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Pending |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | [Python accepted](https://leetcode.com/problems/richest-customer-wealth/submissions/2227621320/) · [Python3 accepted](https://leetcode.com/problems/richest-customer-wealth/submissions/2227621146/) · [Java accepted](https://leetcode.com/problems/richest-customer-wealth/submissions/2227621488/) · [C++ accepted](https://leetcode.com/problems/richest-customer-wealth/submissions/2227621673/) |
 | 1673 | [Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence/) | Medium | Pending |
 | 1674 | [Minimum Moves to Make Array Complementary](https://leetcode.com/problems/minimum-moves-to-make-array-complementary/) | Medium | Pending |
 | 1675 | [Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/) | Hard | Pending |
