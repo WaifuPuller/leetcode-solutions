@@ -868,7 +868,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1743 | [Restore the Array From Adjacent Pairs](https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/) | Medium | Pending |
 | 1744 | [Can You Eat Your Favorite Candy on Your Favorite Day?](https://leetcode.com/problems/can-you-eat-your-favorite-candy-on-your-favorite-day/) | Medium | Pending |
 | 1746 | [Maximum Subarray Sum After One Operation](https://leetcode.com/problems/maximum-subarray-sum-after-one-operation/) | Medium | Premium |
-| 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | Pending |
+| 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | [Python accepted](https://leetcode.com/problems/sum-of-unique-elements/submissions/2227625717/) · [Python3 accepted](https://leetcode.com/problems/sum-of-unique-elements/submissions/2227625505/) · [Java accepted](https://leetcode.com/problems/sum-of-unique-elements/submissions/2227625886/) · [C++ accepted](https://leetcode.com/problems/sum-of-unique-elements/submissions/2227626052/) |
 | 1749 | [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Medium | Pending |
 | 1751 | [Maximum Number of Events That Can Be Attended II](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii/) | Hard | Pending |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | Pending |
