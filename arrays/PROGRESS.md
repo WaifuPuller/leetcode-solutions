@@ -721,7 +721,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1471 | [The k Strongest Values in an Array](https://leetcode.com/problems/the-k-strongest-values-in-an-array/) | Medium | Pending |
 | 1472 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium | Pending |
 | 1473 | [Paint House III](https://leetcode.com/problems/paint-house-iii/) | Hard | Pending |
-| 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Easy | Pending |
+| 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Easy | [Python accepted](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/submissions/2227601429/) · [Python3 accepted](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/submissions/2227601201/) · [Java accepted](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/submissions/2227601652/) · [C++ accepted](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/submissions/2227600927/) |
 | 1476 | [Subrectangle Queries](https://leetcode.com/problems/subrectangle-queries/) | Medium | Pending |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | Pending |
 | 1478 | [Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | Hard | Pending |
