@@ -914,7 +914,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1823 | [Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | Medium | Pending |
 | 1824 | [Minimum Sideway Jumps](https://leetcode.com/problems/minimum-sideway-jumps/) | Medium | Pending |
 | 1826 | [Faulty Sensor](https://leetcode.com/problems/faulty-sensor/) | Easy | Premium |
-| 1827 | [Minimum Operations to Make the Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/) | Easy | Pending |
+| 1827 | [Minimum Operations to Make the Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/) | Easy | [Python accepted](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/submissions/2227635468/) · [Python3 accepted](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/submissions/2227635286/) · [Java accepted](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/submissions/2227635623/) · [C++ accepted](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/submissions/2227635818/) |
 | 1828 | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Pending |
 | 1829 | [Maximum XOR for Each Query](https://leetcode.com/problems/maximum-xor-for-each-query/) | Medium | Pending |
 | 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Medium | Pending |
