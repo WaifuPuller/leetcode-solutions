@@ -655,7 +655,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1331 | [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1333 | [Filter Restaurants by Vegan-Friendly, Price and Distance](https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1335 | [Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Python Pending · Python3 Pending · Java Pending · C++ Pending |
-| 1337 | [The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/) | Easy | Pending |
+| 1337 | [The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/) | Easy | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1338 | [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) | Medium | Pending |
 | 1340 | [Jump Game V](https://leetcode.com/problems/jump-game-v/) | Hard | Pending |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium | Pending |
