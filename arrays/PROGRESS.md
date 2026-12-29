@@ -962,7 +962,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1909 | [Remove One Element to Make the Array Strictly Increasing](https://leetcode.com/problems/remove-one-element-to-make-the-array-strictly-increasing/) | Easy | Pending |
 | 1911 | [Maximum Alternating Subsequence Sum](https://leetcode.com/problems/maximum-alternating-subsequence-sum/) | Medium | Pending |
 | 1912 | [Design Movie Rental System](https://leetcode.com/problems/design-movie-rental-system/) | Hard | Pending |
-| 1913 | [Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/) | Easy | Pending |
+| 1913 | [Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/) | Easy | [Python accepted](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/submissions/2227644161/) · [Python3 accepted](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/submissions/2227644004/) · [Java accepted](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/submissions/2227644321/) · [C++ accepted](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/submissions/2227644485/) |
 | 1914 | [Cyclically Rotating a Grid](https://leetcode.com/problems/cyclically-rotating-a-grid/) | Medium | Pending |
 | 1916 | [Count Ways to Build Rooms in an Ant Colony](https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/) | Hard | Pending |
 | 1918 | [Kth Smallest Subarray Sum](https://leetcode.com/problems/kth-smallest-subarray-sum/) | Medium | Premium |
