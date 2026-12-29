@@ -810,7 +810,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1640 | [Check Array Formation Through Concatenation](https://leetcode.com/problems/check-array-formation-through-concatenation/) | Easy | Pending |
 | 1642 | [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | Pending |
 | 1643 | [Kth Smallest Instructions](https://leetcode.com/problems/kth-smallest-instructions/) | Hard | Pending |
-| 1646 | [Get Maximum in Generated Array](https://leetcode.com/problems/get-maximum-in-generated-array/) | Easy | Pending |
+| 1646 | [Get Maximum in Generated Array](https://leetcode.com/problems/get-maximum-in-generated-array/) | Easy | [Python accepted](https://leetcode.com/problems/get-maximum-in-generated-array/submissions/2227619424/) · [Python3 accepted](https://leetcode.com/problems/get-maximum-in-generated-array/submissions/2227619129/) · [Java accepted](https://leetcode.com/problems/get-maximum-in-generated-array/submissions/2227619743/) · [C++ accepted](https://leetcode.com/problems/get-maximum-in-generated-array/submissions/2227620091/) |
 | 1648 | [Sell Diminishing-Valued Colored Balls](https://leetcode.com/problems/sell-diminishing-valued-colored-balls/) | Medium | Pending |
 | 1649 | [Create Sorted Array through Instructions](https://leetcode.com/problems/create-sorted-array-through-instructions/) | Hard | Pending |
 | 1652 | [Defuse the Bomb](https://leetcode.com/problems/defuse-the-bomb/) | Easy | Pending |
