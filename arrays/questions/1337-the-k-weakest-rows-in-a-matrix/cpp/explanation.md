@@ -23,4 +23,4 @@ For rows [1,1,0], [1,0,0], [1,1,0], the counts are 2,1,2. The order is [1,0,2]. 
 
 For R rows and C columns, counting takes O(R × C) and sorting takes O(R log R). The records use O(R) extra space.
 
-Submission pending on LeetCode.
+[Accepted on LeetCode](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/submissions/2227527084/).
