@@ -1017,7 +1017,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1998 | [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array/) | Hard | Pending |
 | 2001 | [Number of Pairs of Interchangeable Rectangles](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/) | Medium | Pending |
 | 2003 | [Smallest Missing Genetic Value in Each Subtree](https://leetcode.com/problems/smallest-missing-genetic-value-in-each-subtree/) | Hard | Pending |
-| 2006 | [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) | Easy | Pending |
+| 2006 | [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/) | Easy | [Python accepted](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/submissions/2227650997/) · [Python3 accepted](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/submissions/2227650838/) · [Java accepted](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/submissions/2227651158/) · [C++ accepted](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/submissions/2227651363/) |
 | 2007 | [Find Original Array From Doubled Array](https://leetcode.com/problems/find-original-array-from-doubled-array/) | Medium | Pending |
 | 2008 | [Maximum Earnings From Taxi](https://leetcode.com/problems/maximum-earnings-from-taxi/) | Medium | Pending |
 | 2009 | [Minimum Number of Operations to Make Array Continuous](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous/) | Hard | Pending |
