@@ -748,7 +748,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | Hard | Pending |
 | 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | Pending |
 | 1533 | [Find the Index of the Large Integer](https://leetcode.com/problems/find-the-index-of-the-large-integer/) | Medium | Premium |
-| 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) | Easy | Pending |
+| 1534 | [Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) | Easy | [Python accepted](https://leetcode.com/problems/count-good-triplets/submissions/2227572556/) · [Python3 accepted](https://leetcode.com/problems/count-good-triplets/submissions/2227572237/) · [Java accepted](https://leetcode.com/problems/count-good-triplets/submissions/2227572879/) · [C++ accepted](https://leetcode.com/problems/count-good-triplets/submissions/2227573195/) |
 | 1535 | [Find the Winner of an Array Game](https://leetcode.com/problems/find-the-winner-of-an-array-game/) | Medium | Pending |
 | 1536 | [Minimum Swaps to Arrange a Binary Grid](https://leetcode.com/problems/minimum-swaps-to-arrange-a-binary-grid/) | Medium | Pending |
 | 1537 | [Get the Maximum Score](https://leetcode.com/problems/get-the-maximum-score/) | Hard | Pending |
