@@ -829,7 +829,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1675 | [Minimize Deviation in Array](https://leetcode.com/problems/minimize-deviation-in-array/) | Hard | Pending |
 | 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | [Accepted](questions/1679-max-number-of-k-sum-pairs/README.md) · [Prior record](../leetcode-75/questions/1679-max-number-of-k-sum-pairs/README.md) |
 | 1681 | [Minimum Incompatibility](https://leetcode.com/problems/minimum-incompatibility/) | Hard | Pending |
-| 1684 | [Count the Number of Consistent Strings](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | Pending |
+| 1684 | [Count the Number of Consistent Strings](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | [Python accepted](https://leetcode.com/problems/count-the-number-of-consistent-strings/submissions/2227622764/) · [Python3 accepted](https://leetcode.com/problems/count-the-number-of-consistent-strings/submissions/2227622563/) · [Java accepted](https://leetcode.com/problems/count-the-number-of-consistent-strings/submissions/2227622939/) · [C++ accepted](https://leetcode.com/problems/count-the-number-of-consistent-strings/submissions/2227623163/) |
 | 1685 | [Sum of Absolute Differences in a Sorted Array](https://leetcode.com/problems/sum-of-absolute-differences-in-a-sorted-array/) | Medium | Pending |
 | 1686 | [Stone Game VI](https://leetcode.com/problems/stone-game-vi/) | Medium | Pending |
 | 1687 | [Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) | Hard | Pending |
