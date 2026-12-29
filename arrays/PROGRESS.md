@@ -945,7 +945,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Pending |
 | 1883 | [Minimum Skips to Arrive at Meeting On Time](https://leetcode.com/problems/minimum-skips-to-arrive-at-meeting-on-time/) | Hard | Pending |
 | 1885 | [Count Pairs in Two Arrays](https://leetcode.com/problems/count-pairs-in-two-arrays/) | Medium | Premium |
-| 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | Pending |
+| 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | [Python accepted](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/submissions/2227641206/) · [Python3 accepted](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/submissions/2227641033/) · [Java accepted](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/submissions/2227641383/) · [C++ accepted](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/submissions/2227641554/) |
 | 1887 | [Reduction Operations to Make the Array Elements Equal](https://leetcode.com/problems/reduction-operations-to-make-the-array-elements-equal/) | Medium | Pending |
 | 1889 | [Minimum Space Wasted From Packaging](https://leetcode.com/problems/minimum-space-wasted-from-packaging/) | Hard | Pending |
 | 1891 | [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) | Medium | Premium |
