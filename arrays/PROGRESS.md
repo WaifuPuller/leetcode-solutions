@@ -654,7 +654,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1330 | [Reverse Subarray To Maximize Array Value](https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/) | Hard | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1331 | [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1333 | [Filter Restaurants by Vegan-Friendly, Price and Distance](https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium | Python Pending · Python3 Pending · Java Pending · C++ Pending |
-| 1335 | [Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Pending |
+| 1335 | [Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Python Pending · Python3 Pending · Java Pending · C++ Pending |
 | 1337 | [The K Weakest Rows in a Matrix](https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/) | Easy | Pending |
 | 1338 | [Reduce Array Size to The Half](https://leetcode.com/problems/reduce-array-size-to-the-half/) | Medium | Pending |
 | 1340 | [Jump Game V](https://leetcode.com/problems/jump-game-v/) | Hard | Pending |
