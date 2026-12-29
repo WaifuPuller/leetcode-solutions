@@ -949,7 +949,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1887 | [Reduction Operations to Make the Array Elements Equal](https://leetcode.com/problems/reduction-operations-to-make-the-array-elements-equal/) | Medium | Pending |
 | 1889 | [Minimum Space Wasted From Packaging](https://leetcode.com/problems/minimum-space-wasted-from-packaging/) | Hard | Pending |
 | 1891 | [Cutting Ribbons](https://leetcode.com/problems/cutting-ribbons/) | Medium | Premium |
-| 1893 | [Check if All the Integers in a Range Are Covered](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/) | Easy | Pending |
+| 1893 | [Check if All the Integers in a Range Are Covered](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/) | Easy | [Python accepted](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/submissions/2227642563/) · [Python3 accepted](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/submissions/2227642405/) · [Java accepted](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/submissions/2227642735/) · [C++ accepted](https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/submissions/2227642916/) |
 | 1894 | [Find the Student that Will Replace the Chalk](https://leetcode.com/problems/find-the-student-that-will-replace-the-chalk/) | Medium | Pending |
 | 1895 | [Largest Magic Square](https://leetcode.com/problems/largest-magic-square/) | Medium | Pending |
 | 1898 | [Maximum Number of Removable Characters](https://leetcode.com/problems/maximum-number-of-removable-characters/) | Medium | Pending |
