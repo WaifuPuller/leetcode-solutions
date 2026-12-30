@@ -1048,7 +1048,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2044 | [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) | Medium | Pending |
 | 2049 | [Count Nodes With the Highest Score](https://leetcode.com/problems/count-nodes-with-the-highest-score/) | Medium | Pending |
 | 2050 | [Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/) | Hard | Pending |
-| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Pending |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [Accepted](questions/2053-kth-distinct-string-in-an-array/README.md) · [Python](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227839139/) · [Python3](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227839036/) · [Java](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227839279/) · [C++](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2227838890/) |
 | 2054 | [Two Best Non-Overlapping Events](https://leetcode.com/problems/two-best-non-overlapping-events/) | Medium | Pending |
 | 2055 | [Plates Between Candles](https://leetcode.com/problems/plates-between-candles/) | Medium | Pending |
 | 2056 | [Number of Valid Move Combinations On Chessboard](https://leetcode.com/problems/number-of-valid-move-combinations-on-chessboard/) | Hard | Pending |
