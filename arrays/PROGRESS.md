@@ -1052,7 +1052,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2054 | [Two Best Non-Overlapping Events](https://leetcode.com/problems/two-best-non-overlapping-events/) | Medium | Pending |
 | 2055 | [Plates Between Candles](https://leetcode.com/problems/plates-between-candles/) | Medium | Pending |
 | 2056 | [Number of Valid Move Combinations On Chessboard](https://leetcode.com/problems/number-of-valid-move-combinations-on-chessboard/) | Hard | Pending |
-| 2057 | [Smallest Index With Equal Value](https://leetcode.com/problems/smallest-index-with-equal-value/) | Easy | Pending |
+| 2057 | [Smallest Index With Equal Value](https://leetcode.com/problems/smallest-index-with-equal-value/) | Easy | [Accepted](questions/2057-smallest-index-with-equal-value/README.md) · [Python](https://leetcode.com/problems/smallest-index-with-equal-value/submissions/2227840027/) · [Python3](https://leetcode.com/problems/smallest-index-with-equal-value/submissions/2227839893/) · [Java](https://leetcode.com/problems/smallest-index-with-equal-value/submissions/2227839765/) · [C++](https://leetcode.com/problems/smallest-index-with-equal-value/submissions/2227840156/) |
 | 2059 | [Minimum Operations to Convert Number](https://leetcode.com/problems/minimum-operations-to-convert-number/) | Medium | Pending |
 | 2061 | [Number of Spaces Cleaning Robot Cleaned](https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/) | Medium | Premium |
 | 2064 | [Minimized Maximum of Products Distributed to Any Store](https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/) | Medium | Pending |
