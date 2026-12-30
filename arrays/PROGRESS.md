@@ -1012,7 +1012,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Pending |
 | 1993 | [Operations on Tree](https://leetcode.com/problems/operations-on-tree/) | Medium | Pending |
 | 1994 | [The Number of Good Subsets](https://leetcode.com/problems/the-number-of-good-subsets/) | Hard | Pending |
-| 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | Easy | Pending |
+| 1995 | [Count Special Quadruplets](https://leetcode.com/problems/count-special-quadruplets/) | Easy | [Accepted](questions/1995-count-special-quadruplets/README.md) · [Python](https://leetcode.com/problems/count-special-quadruplets/submissions/2227836185/) · [Python3](https://leetcode.com/problems/count-special-quadruplets/submissions/2227836052/) · [Java](https://leetcode.com/problems/count-special-quadruplets/submissions/2227835919/) · [C++](https://leetcode.com/problems/count-special-quadruplets/submissions/2227836325/) |
 | 1996 | [The Number of Weak Characters in the Game](https://leetcode.com/problems/the-number-of-weak-characters-in-the-game/) | Medium | Pending |
 | 1997 | [First Day Where You Have Been in All the Rooms](https://leetcode.com/problems/first-day-where-you-have-been-in-all-the-rooms/) | Medium | Pending |
 | 1998 | [GCD Sort of an Array](https://leetcode.com/problems/gcd-sort-of-an-array/) | Hard | Pending |
