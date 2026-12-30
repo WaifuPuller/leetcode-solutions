@@ -15,7 +15,7 @@ Move between neighboring grid cells, taking one second per move. Each cell can b
 
 ## Worked example
 
-For [[0,1,3],[2,2,4],[3,3,5]], move to (0,1) at time 1, (1,1) at 2, (1,2) at 4 after one back-and-forth cycle, then (2,2) at 5.
+For grid [[0,1],[1,4]], the destination cannot be entered at time 2. Move to a neighbor at time 1, back to the start at 2, to the neighbor at 3, and into the destination at 4. The earliest arrival is 4.
 
 ## Time and space
 
