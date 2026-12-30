@@ -1079,7 +1079,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2105 | [Watering Plants II](https://leetcode.com/problems/watering-plants-ii/) | Medium | Pending |
 | 2106 | [Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps/) | Hard | Pending |
 | 2107 | [Number of Unique Flavors After Sharing K Candies](https://leetcode.com/problems/number-of-unique-flavors-after-sharing-k-candies/) | Medium | Premium |
-| 2108 | [Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Easy | Pending |
+| 2108 | [Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Easy | [Accepted](questions/2108-find-first-palindromic-string-in-the-array/README.md) · [Python](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/submissions/2227846178/) · [Python3](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/submissions/2227846045/) · [Java](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/submissions/2227845912/) · [C++](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/submissions/2227846298/) |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string/) | Medium | Pending |
 | 2110 | [Number of Smooth Descent Periods of a Stock](https://leetcode.com/problems/number-of-smooth-descent-periods-of-a-stock/) | Medium | Pending |
 | 2111 | [Minimum Operations to Make the Array K-Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-k-increasing/) | Hard | Pending |
