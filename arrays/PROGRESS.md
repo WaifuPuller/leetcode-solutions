@@ -1158,7 +1158,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2233 | [Maximum Product After K Increments](https://leetcode.com/problems/maximum-product-after-k-increments/) | Medium | Pending |
 | 2234 | [Maximum Total Beauty of the Gardens](https://leetcode.com/problems/maximum-total-beauty-of-the-gardens/) | Hard | Pending |
 | 2237 | [Count Positions on Street With Required Brightness](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/) | Medium | Premium |
-| 2239 | [Find Closest Number to Zero](https://leetcode.com/problems/find-closest-number-to-zero/) | Easy | Pending |
+| 2239 | [Find Closest Number to Zero](https://leetcode.com/problems/find-closest-number-to-zero/) | Easy | [Accepted](questions/2239-find-closest-number-to-zero/README.md) · [Python](https://leetcode.com/problems/find-closest-number-to-zero/submissions/2227860456/) · [Python3](https://leetcode.com/problems/find-closest-number-to-zero/submissions/2227860312/) · [Java](https://leetcode.com/problems/find-closest-number-to-zero/submissions/2227860606/) · [C++](https://leetcode.com/problems/find-closest-number-to-zero/submissions/2227860175/) |
 | 2241 | [Design an ATM Machine](https://leetcode.com/problems/design-an-atm-machine/) | Medium | Pending |
 | 2242 | [Maximum Score of a Node Sequence](https://leetcode.com/problems/maximum-score-of-a-node-sequence/) | Hard | Pending |
 | 2244 | [Minimum Rounds to Complete All Tasks](https://leetcode.com/problems/minimum-rounds-to-complete-all-tasks/) | Medium | Pending |
