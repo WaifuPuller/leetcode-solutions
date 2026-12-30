@@ -1,0 +1,26 @@
+# Count Ways to Group Overlapping Ranges in Java
+
+## Understanding the task
+
+Assign each inclusive interval to one of two groups so that overlapping intervals belong to the same group. Count valid assignments modulo 1,000,000,007.
+
+## Code walkthrough
+
+1. Sort intervals by their left endpoint.
+2. Track the farthest right endpoint of the current connected group. If the next interval starts beyond it, begin a new group.
+3. Overlapping intervals must stay together, so each connected group has two independent choices.
+4. Return 2 raised to the number of groups, modulo 1,000,000,007.
+
+## Language notes
+
+The comparator sorts by the left endpoint.
+
+## Worked example
+
+For [[1,3],[2,4],[6,7]], the first two intervals overlap. There are two connected groups and 2 × 2 = 4 assignments.
+
+## Time and space
+
+Time O(n log n) for sorting, plus O(n) scanning. Sorting space depends on the language implementation.
+
+[Accepted on LeetCode](https://leetcode.com/problems/count-ways-to-group-overlapping-ranges/submissions/2228431728/).
