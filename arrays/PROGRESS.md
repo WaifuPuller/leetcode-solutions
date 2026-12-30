@@ -1168,7 +1168,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2249 | [Count Lattice Points Inside a Circle](https://leetcode.com/problems/count-lattice-points-inside-a-circle/) | Medium | Pending |
 | 2250 | [Count Number of Rectangles Containing Each Point](https://leetcode.com/problems/count-number-of-rectangles-containing-each-point/) | Medium | Pending |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | Hard | Pending |
-| 2255 | [Count Prefixes of a Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string/) | Easy | Pending |
+| 2255 | [Count Prefixes of a Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string/) | Easy | [Accepted](questions/2255-count-prefixes-of-a-given-string/README.md) · [Python](https://leetcode.com/problems/count-prefixes-of-a-given-string/submissions/2227862630/) · [Python3](https://leetcode.com/problems/count-prefixes-of-a-given-string/submissions/2227862486/) · [Java](https://leetcode.com/problems/count-prefixes-of-a-given-string/submissions/2227862749/) · [C++](https://leetcode.com/problems/count-prefixes-of-a-given-string/submissions/2227862335/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Pending |
 | 2257 | [Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/) | Medium | Pending |
 | 2258 | [Escape the Spreading Fire](https://leetcode.com/problems/escape-the-spreading-fire/) | Hard | Pending |
