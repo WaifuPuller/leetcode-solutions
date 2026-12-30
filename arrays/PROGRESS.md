@@ -1220,7 +1220,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2343 | [Query Kth Smallest Trimmed Number](https://leetcode.com/problems/query-kth-smallest-trimmed-number/) | Medium | Pending |
 | 2344 | [Minimum Deletions to Make Array Divisible](https://leetcode.com/problems/minimum-deletions-to-make-array-divisible/) | Hard | Pending |
 | 2345 | [Finding the Number of Visible Mountains](https://leetcode.com/problems/finding-the-number-of-visible-mountains/) | Medium | Premium |
-| 2347 | [Best Poker Hand](https://leetcode.com/problems/best-poker-hand/) | Easy | Pending |
+| 2347 | [Best Poker Hand](https://leetcode.com/problems/best-poker-hand/) | Easy | [Accepted](questions/2347-best-poker-hand/README.md) · [Python](https://leetcode.com/problems/best-poker-hand/submissions/2227871265/) · [Python3](https://leetcode.com/problems/best-poker-hand/submissions/2227871114/) · [Java](https://leetcode.com/problems/best-poker-hand/submissions/2227870895/) · [C++](https://leetcode.com/problems/best-poker-hand/submissions/2227871465/) |
 | 2348 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | Medium | Pending |
 | 2350 | [Shortest Impossible Sequence of Rolls](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/) | Hard | Pending |
 | 2352 | [Equal Row and Column Pairs](https://leetcode.com/problems/equal-row-and-column-pairs/) | Medium | [Accepted](questions/2352-equal-row-and-column-pairs/README.md) · [Prior record](../leetcode-75/questions/2352-equal-row-and-column-pairs/README.md) |
