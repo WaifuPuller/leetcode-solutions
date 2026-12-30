@@ -1190,7 +1190,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2289 | [Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing/) | Medium | Pending |
 | 2290 | [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/) | Hard | Pending |
 | 2291 | [Maximum Profit From Trading Stocks](https://leetcode.com/problems/maximum-profit-from-trading-stocks/) | Medium | Premium |
-| 2293 | [Min Max Game](https://leetcode.com/problems/min-max-game/) | Easy | Pending |
+| 2293 | [Min Max Game](https://leetcode.com/problems/min-max-game/) | Easy | [Accepted](questions/2293-min-max-game/README.md) · [Python](https://leetcode.com/problems/min-max-game/submissions/2227865257/) · [Python3](https://leetcode.com/problems/min-max-game/submissions/2227865076/) · [Java](https://leetcode.com/problems/min-max-game/submissions/2227865417/) · [C++](https://leetcode.com/problems/min-max-game/submissions/2227864868/) |
 | 2294 | [Partition Array Such That Maximum Difference Is K](https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k/) | Medium | Pending |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Pending |
 | 2297 | [Jump Game VIII](https://leetcode.com/problems/jump-game-viii/) | Medium | Premium |
