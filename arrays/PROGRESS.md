@@ -1127,7 +1127,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2179 | [Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/) | Hard | Pending |
 | 2183 | [Count Array Pairs Divisible by K](https://leetcode.com/problems/count-array-pairs-divisible-by-k/) | Hard | Pending |
 | 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | Medium | Premium |
-| 2185 | [Counting Words With a Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix/) | Easy | Pending |
+| 2185 | [Counting Words With a Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix/) | Easy | [Accepted](questions/2185-counting-words-with-a-given-prefix/README.md) · [Python](https://leetcode.com/problems/counting-words-with-a-given-prefix/submissions/2227854717/) · [Python3](https://leetcode.com/problems/counting-words-with-a-given-prefix/submissions/2227854591/) · [Java](https://leetcode.com/problems/counting-words-with-a-given-prefix/submissions/2227854454/) · [C++](https://leetcode.com/problems/counting-words-with-a-given-prefix/submissions/2227854834/) |
 | 2187 | [Minimum Time to Complete Trips](https://leetcode.com/problems/minimum-time-to-complete-trips/) | Medium | Pending |
 | 2188 | [Minimum Time to Finish the Race](https://leetcode.com/problems/minimum-time-to-finish-the-race/) | Hard | Pending |
 | 2190 | [Most Frequent Number Following Key In an Array](https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/) | Easy | Pending |
