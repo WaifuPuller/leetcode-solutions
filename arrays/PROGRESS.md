@@ -1136,7 +1136,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2196 | [Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions/) | Medium | Pending |
 | 2197 | [Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array/) | Hard | Pending |
 | 2198 | [Number of Single Divisor Triplets](https://leetcode.com/problems/number-of-single-divisor-triplets/) | Medium | Premium |
-| 2200 | [Find All K-Distant Indices in an Array](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/) | Easy | Pending |
+| 2200 | [Find All K-Distant Indices in an Array](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/) | Easy | [Accepted](questions/2200-find-all-k-distant-indices-in-an-array/README.md) · [Python](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/submissions/2227856925/) · [Python3](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/submissions/2227856779/) · [Java](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/submissions/2227856632/) · [C++](https://leetcode.com/problems/find-all-k-distant-indices-in-an-array/submissions/2227857097/) |
 | 2201 | [Count Artifacts That Can Be Extracted](https://leetcode.com/problems/count-artifacts-that-can-be-extracted/) | Medium | Pending |
 | 2202 | [Maximize the Topmost Element After K Moves](https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves/) | Medium | Pending |
 | 2206 | [Divide Array Into Equal Pairs](https://leetcode.com/problems/divide-array-into-equal-pairs/) | Easy | Pending |
