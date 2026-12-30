@@ -1117,7 +1117,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | Hard | Premium |
 | 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Medium | Pending |
 | 2163 | [Minimum Difference in Sums After Removal of Elements](https://leetcode.com/problems/minimum-difference-in-sums-after-removal-of-elements/) | Hard | Pending |
-| 2164 | [Sort Even and Odd Indices Independently](https://leetcode.com/problems/sort-even-and-odd-indices-independently/) | Easy | Pending |
+| 2164 | [Sort Even and Odd Indices Independently](https://leetcode.com/problems/sort-even-and-odd-indices-independently/) | Easy | [Accepted](questions/2164-sort-even-and-odd-indices-independently/README.md) · [Python](https://leetcode.com/problems/sort-even-and-odd-indices-independently/submissions/2227852204/) · [Python3](https://leetcode.com/problems/sort-even-and-odd-indices-independently/submissions/2227852090/) · [Java](https://leetcode.com/problems/sort-even-and-odd-indices-independently/submissions/2227851937/) · [C++](https://leetcode.com/problems/sort-even-and-odd-indices-independently/submissions/2227852356/) |
 | 2166 | [Design Bitset](https://leetcode.com/problems/design-bitset/) | Medium | Pending |
 | 2170 | [Minimum Operations to Make the Array Alternating](https://leetcode.com/problems/minimum-operations-to-make-the-array-alternating/) | Medium | Pending |
 | 2171 | [Removing Minimum Number of Magic Beans](https://leetcode.com/problems/removing-minimum-number-of-magic-beans/) | Medium | Pending |
