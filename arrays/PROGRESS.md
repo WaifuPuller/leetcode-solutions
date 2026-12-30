@@ -1264,7 +1264,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2412 | [Minimum Money Required Before Transactions](https://leetcode.com/problems/minimum-money-required-before-transactions/) | Hard | Pending |
 | 2416 | [Sum of Prefix Scores of Strings](https://leetcode.com/problems/sum-of-prefix-scores-of-strings/) | Hard | Pending |
 | 2418 | [Sort the People](https://leetcode.com/problems/sort-the-people/) | Easy | Pending |
-| 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | Medium | Pending |
+| 2419 | [Longest Subarray With Maximum Bitwise AND](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/) | Medium | [Accepted](questions/2419-longest-subarray-with-maximum-bitwise-and/README.md) · [Python](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/submissions/2227882513/) · [Python3](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/submissions/2227882655/) · [Java](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/submissions/2227882792/) · [C++](https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/submissions/2227882952/) |
 | 2420 | [Find All Good Indices](https://leetcode.com/problems/find-all-good-indices/) | Medium | Pending |
 | 2421 | [Number of Good Paths](https://leetcode.com/problems/number-of-good-paths/) | Hard | Pending |
 | 2422 | [Merge Operations to Turn Array Into a Palindrome](https://leetcode.com/problems/merge-operations-to-turn-array-into-a-palindrome/) | Medium | Premium |
