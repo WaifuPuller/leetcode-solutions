@@ -1022,7 +1022,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2007 | [Find Original Array From Doubled Array](https://leetcode.com/problems/find-original-array-from-doubled-array/) | Medium | Pending |
 | 2008 | [Maximum Earnings From Taxi](https://leetcode.com/problems/maximum-earnings-from-taxi/) | Medium | Pending |
 | 2009 | [Minimum Number of Operations to Make Array Continuous](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous/) | Hard | Pending |
-| 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Pending |
+| 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | [Accepted](questions/2011-final-value-of-variable-after-performing-operations/README.md) · [Python](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/submissions/2227837118/) · [Python3](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/submissions/2227836994/) · [Java](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/submissions/2227837251/) · [C++](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/submissions/2227836881/) |
 | 2012 | [Sum of Beauty in the Array](https://leetcode.com/problems/sum-of-beauty-in-the-array/) | Medium | Pending |
 | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | Pending |
 | 2015 | [Average Height of Buildings in Each Segment](https://leetcode.com/problems/average-height-of-buildings-in-each-segment/) | Medium | Premium |
