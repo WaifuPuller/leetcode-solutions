@@ -1234,7 +1234,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2364 | [Count Number of Bad Pairs](https://leetcode.com/problems/count-number-of-bad-pairs/) | Medium | Pending |
 | 2365 | [Task Scheduler II](https://leetcode.com/problems/task-scheduler-ii/) | Medium | Pending |
 | 2366 | [Minimum Replacements to Sort the Array](https://leetcode.com/problems/minimum-replacements-to-sort-the-array/) | Hard | Pending |
-| 2367 | [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets/) | Easy | Pending |
+| 2367 | [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets/) | Easy | [Accepted](questions/2367-number-of-arithmetic-triplets/README.md) · [Python](https://leetcode.com/problems/number-of-arithmetic-triplets/submissions/2227874841/) · [Python3](https://leetcode.com/problems/number-of-arithmetic-triplets/submissions/2227874695/) · [Java](https://leetcode.com/problems/number-of-arithmetic-triplets/submissions/2227875009/) · [C++](https://leetcode.com/problems/number-of-arithmetic-triplets/submissions/2227874519/) |
 | 2368 | [Reachable Nodes With Restrictions](https://leetcode.com/problems/reachable-nodes-with-restrictions/) | Medium | Pending |
 | 2369 | [Check if There is a Valid Partition For The Array](https://leetcode.com/problems/check-if-there-is-a-valid-partition-for-the-array/) | Medium | Pending |
 | 2371 | [Minimize Maximum Value in a Grid](https://leetcode.com/problems/minimize-maximum-value-in-a-grid/) | Hard | Premium |
