@@ -1123,7 +1123,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2171 | [Removing Minimum Number of Magic Beans](https://leetcode.com/problems/removing-minimum-number-of-magic-beans/) | Medium | Pending |
 | 2172 | [Maximum AND Sum of Array](https://leetcode.com/problems/maximum-and-sum-of-array/) | Hard | Pending |
 | 2174 | [Remove All Ones With Row and Column Flips II](https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips-ii/) | Medium | Premium |
-| 2176 | [Count Equal and Divisible Pairs in an Array](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/) | Easy | Pending |
+| 2176 | [Count Equal and Divisible Pairs in an Array](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/) | Easy | [Accepted](questions/2176-count-equal-and-divisible-pairs-in-an-array/README.md) · [Python](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/submissions/2227853645/) · [Python3](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/submissions/2227853271/) · [Java](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/submissions/2227853778/) · [C++](https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/submissions/2227853152/) |
 | 2179 | [Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/) | Hard | Pending |
 | 2183 | [Count Array Pairs Divisible by K](https://leetcode.com/problems/count-array-pairs-divisible-by-k/) | Hard | Pending |
 | 2184 | [Number of Ways to Build Sturdy Brick Wall](https://leetcode.com/problems/number-of-ways-to-build-sturdy-brick-wall/) | Medium | Premium |
