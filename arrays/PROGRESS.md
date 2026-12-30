@@ -999,7 +999,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 1968 | [Array With Elements Not Equal to Average of Neighbors](https://leetcode.com/problems/array-with-elements-not-equal-to-average-of-neighbors/) | Medium | Pending |
 | 1970 | [Last Day Where You Can Still Cross](https://leetcode.com/problems/last-day-where-you-can-still-cross/) | Hard | Pending |
 | 1975 | [Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | Medium | Pending |
-| 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | Pending |
+| 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | [Accepted](questions/1979-find-greatest-common-divisor-of-array/README.md) · [Python](https://leetcode.com/problems/find-greatest-common-divisor-of-array/submissions/2227833870/) · [Python3](https://leetcode.com/problems/find-greatest-common-divisor-of-array/submissions/2227833728/) · [Java](https://leetcode.com/problems/find-greatest-common-divisor-of-array/submissions/2227833599/) · [C++](https://leetcode.com/problems/find-greatest-common-divisor-of-array/submissions/2227833976/) |
 | 1980 | [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) | Medium | Pending |
 | 1981 | [Minimize the Difference Between Target and Chosen Elements](https://leetcode.com/problems/minimize-the-difference-between-target-and-chosen-elements/) | Medium | Pending |
 | 1982 | [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) | Hard | Pending |

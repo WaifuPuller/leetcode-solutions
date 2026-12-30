@@ -1,0 +1,29 @@
+# 1979. Find Greatest Common Divisor of Array
+
+[Open the problem on LeetCode](https://leetcode.com/problems/find-greatest-common-divisor-of-array/)
+
+## What the problem asks
+
+Find the smallest and largest values in nums. Return the greatest common divisor of those two values. A divisor divides a number with no remainder.
+
+## Step-by-step solution
+
+1. Find the largest value a and smallest value b.
+2. Divide a by b and keep the remainder r.
+3. Replace a with b and b with r. The common divisors stay the same because a = quotient × b + r.
+4. Repeat until b is zero. The remaining a is the greatest common divisor.
+
+## Worked example
+
+For nums=[2,5,6,9,10], the largest value is 10 and the smallest is 2. The remainder of 10 divided by 2 is 0, so the answer is 2.
+
+## Time and space
+
+Finding the extremes takes O(n) time. The Euclidean algorithm takes O(log M) steps where M is the larger value. Extra space is O(1).
+
+## Solutions
+
+- [Python](python/explanation.md)
+- [Python3](python3/explanation.md)
+- [Java](java/explanation.md)
+- [C++](cpp/explanation.md)
