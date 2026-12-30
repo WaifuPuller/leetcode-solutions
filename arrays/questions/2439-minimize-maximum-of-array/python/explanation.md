@@ -23,4 +23,4 @@ For [3,7,1,6], the prefix sums are [3,10,11,17]. Rounded-up averages are [3,5,4,
 
 O(n) time and O(1) extra space. Use a wide integer for the running sum in Java and C++.
 
-Submission pending. LeetCode did not return an accepted verdict.
+[Accepted on LeetCode](https://leetcode.com/problems/minimize-maximum-of-array/submissions/2228290136/).
