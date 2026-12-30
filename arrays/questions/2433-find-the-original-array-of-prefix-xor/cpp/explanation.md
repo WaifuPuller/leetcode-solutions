@@ -22,4 +22,4 @@ For pref=[5,2,0], the result is [5,7,2] because 5 XOR 2 = 7 and 2 XOR 0 = 2.
 
 O(n) time and O(n) space for the returned array.
 
-Submission pending. LeetCode reported an attempt too soon.
+[Accepted on LeetCode](https://leetcode.com/problems/find-the-original-array-of-prefix-xor/submissions/2228289179/).
