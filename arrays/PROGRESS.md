@@ -1059,7 +1059,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2065 | [Maximum Path Quality of a Graph](https://leetcode.com/problems/maximum-path-quality-of-a-graph/) | Hard | Pending |
 | 2070 | [Most Beautiful Item for Each Query](https://leetcode.com/problems/most-beautiful-item-for-each-query/) | Medium | Pending |
 | 2071 | [Maximum Number of Tasks You Can Assign](https://leetcode.com/problems/maximum-number-of-tasks-you-can-assign/) | Hard | Pending |
-| 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Pending |
+| 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | [Accepted](questions/2073-time-needed-to-buy-tickets/README.md) · [Python](https://leetcode.com/problems/time-needed-to-buy-tickets/submissions/2227840922/) · [Python3](https://leetcode.com/problems/time-needed-to-buy-tickets/submissions/2227840818/) · [Java](https://leetcode.com/problems/time-needed-to-buy-tickets/submissions/2227841049/) · [C++](https://leetcode.com/problems/time-needed-to-buy-tickets/submissions/2227840715/) |
 | 2078 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | Easy | Pending |
 | 2079 | [Watering Plants](https://leetcode.com/problems/watering-plants/) | Medium | Pending |
 | 2080 | [Range Frequency Queries](https://leetcode.com/problems/range-frequency-queries/) | Medium | Pending |
