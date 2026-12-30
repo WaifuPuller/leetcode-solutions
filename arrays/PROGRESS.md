@@ -1238,7 +1238,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2368 | [Reachable Nodes With Restrictions](https://leetcode.com/problems/reachable-nodes-with-restrictions/) | Medium | Pending |
 | 2369 | [Check if There is a Valid Partition For The Array](https://leetcode.com/problems/check-if-there-is-a-valid-partition-for-the-array/) | Medium | Pending |
 | 2371 | [Minimize Maximum Value in a Grid](https://leetcode.com/problems/minimize-maximum-value-in-a-grid/) | Hard | Premium |
-| 2373 | [Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix/) | Easy | Pending |
+| 2373 | [Largest Local Values in a Matrix](https://leetcode.com/problems/largest-local-values-in-a-matrix/) | Easy | [Accepted](questions/2373-largest-local-values-in-a-matrix/README.md) · [Python](https://leetcode.com/problems/largest-local-values-in-a-matrix/submissions/2227876023/) · [Python3](https://leetcode.com/problems/largest-local-values-in-a-matrix/submissions/2227875871/) · [Java](https://leetcode.com/problems/largest-local-values-in-a-matrix/submissions/2227875688/) · [C++](https://leetcode.com/problems/largest-local-values-in-a-matrix/submissions/2227876214/) |
 | 2381 | [Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii/) | Medium | Pending |
 | 2382 | [Maximum Segment Sum After Removals](https://leetcode.com/problems/maximum-segment-sum-after-removals/) | Hard | Pending |
 | 2383 | [Minimum Hours of Training to Win a Competition](https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/) | Easy | Pending |

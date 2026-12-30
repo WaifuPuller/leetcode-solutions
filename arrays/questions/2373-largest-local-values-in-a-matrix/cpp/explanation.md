@@ -1,0 +1,26 @@
+# Largest Local Values in a Matrix in C++
+
+## Understanding the task
+
+For each 3 by 3 block of the square grid, find its largest value. Return the matrix of these values, indexed by each block's top-left corner.
+
+## Code walkthrough
+
+1. Create an output matrix of size (n-2) by (n-2).
+2. Visit each possible top-left corner (i,j) of a 3 by 3 block.
+3. Examine the nine cells from rows i through i+2 and columns j through j+2. Keep the largest.
+4. Store that value at result[i][j]. Return the result after all blocks.
+
+## Language notes
+
+The result is a vector of vectors. std::max updates the largest value in each block.
+
+## Worked example
+
+For [[9,9,8,1],[5,6,2,6],[8,2,6,4],[6,2,2,2]], the four blocks have maxima 9, 9, 8 and 6. Return [[9,9],[8,6]].
+
+## Time and space
+
+There are (n-2)² blocks and each has nine cells, so time is O(n²). The output uses O(n²) space, with O(1) additional working space.
+
+[Accepted on LeetCode](https://leetcode.com/problems/largest-local-values-in-a-matrix/submissions/2227876214/).
