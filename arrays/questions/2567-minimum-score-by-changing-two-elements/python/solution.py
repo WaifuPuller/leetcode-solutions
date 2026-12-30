@@ -1,0 +1,7 @@
+class Solution(object):
+    def minimizeSum(self, nums):
+        if len(nums) <= 3:
+            return 0
+        nums.sort()
+        n = len(nums)
+        return min(nums[n-3] - nums[0], nums[n-2] - nums[1], nums[n-1] - nums[2])
