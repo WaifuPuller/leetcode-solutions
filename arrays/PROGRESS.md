@@ -1103,7 +1103,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2140 | [Solving Questions With Brainpower](https://leetcode.com/problems/solving-questions-with-brainpower/) | Medium | Pending |
 | 2141 | [Maximum Running Time of N Computers](https://leetcode.com/problems/maximum-running-time-of-n-computers/) | Hard | Pending |
 | 2143 | [Choose Numbers From Two Arrays in Range](https://leetcode.com/problems/choose-numbers-from-two-arrays-in-range/) | Hard | Premium |
-| 2144 | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | Easy | Pending |
+| 2144 | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | Easy | [Accepted](questions/2144-minimum-cost-of-buying-candies-with-discount/README.md) · [Python](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/submissions/2227849099/) · [Python3](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/submissions/2227848964/) · [Java](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/submissions/2227849245/) · [C++](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/submissions/2227848834/) |
 | 2145 | [Count the Hidden Sequences](https://leetcode.com/problems/count-the-hidden-sequences/) | Medium | Pending |
 | 2146 | [K Highest Ranked Items Within a Price Range](https://leetcode.com/problems/k-highest-ranked-items-within-a-price-range/) | Medium | Pending |
 | 2148 | [Count Elements With Strictly Smaller and Greater Elements ](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/) | Easy | Pending |
