@@ -1204,7 +1204,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2307 | [Check for Contradictions in Equations](https://leetcode.com/problems/check-for-contradictions-in-equations/) | Hard | Premium |
 | 2312 | [Selling Pieces of Wood](https://leetcode.com/problems/selling-pieces-of-wood/) | Hard | Pending |
 | 2317 | [Maximum XOR After Operations ](https://leetcode.com/problems/maximum-xor-after-operations/) | Medium | Pending |
-| 2319 | [Check if Matrix Is X-Matrix](https://leetcode.com/problems/check-if-matrix-is-x-matrix/) | Easy | Pending |
+| 2319 | [Check if Matrix Is X-Matrix](https://leetcode.com/problems/check-if-matrix-is-x-matrix/) | Easy | [Accepted](questions/2319-check-if-matrix-is-x-matrix/README.md) · [Python](https://leetcode.com/problems/check-if-matrix-is-x-matrix/submissions/2227867677/) · [Python3](https://leetcode.com/problems/check-if-matrix-is-x-matrix/submissions/2227867539/) · [Java](https://leetcode.com/problems/check-if-matrix-is-x-matrix/submissions/2227867822/) · [C++](https://leetcode.com/problems/check-if-matrix-is-x-matrix/submissions/2227867374/) |
 | 2321 | [Maximum Score Of Spliced Array](https://leetcode.com/problems/maximum-score-of-spliced-array/) | Hard | Pending |
 | 2322 | [Minimum Score After Removals on a Tree](https://leetcode.com/problems/minimum-score-after-removals-on-a-tree/) | Hard | Pending |
 | 2323 | [Find Minimum Time to Finish All Jobs II](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs-ii/) | Medium | Premium |
