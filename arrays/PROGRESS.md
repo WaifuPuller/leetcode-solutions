@@ -1037,7 +1037,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2028 | [Find Missing Observations](https://leetcode.com/problems/find-missing-observations/) | Medium | Pending |
 | 2029 | [Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Medium | Pending |
 | 2031 | [Count Subarrays With More Ones Than Zeros](https://leetcode.com/problems/count-subarrays-with-more-ones-than-zeros/) | Medium | Premium |
-| 2032 | [Two Out of Three](https://leetcode.com/problems/two-out-of-three/) | Easy | Pending |
+| 2032 | [Two Out of Three](https://leetcode.com/problems/two-out-of-three/) | Easy | [Accepted](questions/2032-two-out-of-three/README.md) · [Python](https://leetcode.com/problems/two-out-of-three/submissions/2227838173/) · [Python3](https://leetcode.com/problems/two-out-of-three/submissions/2227838016/) · [Java](https://leetcode.com/problems/two-out-of-three/submissions/2227837880/) · [C++](https://leetcode.com/problems/two-out-of-three/submissions/2227838298/) |
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) | Medium | Pending |
 | 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard | Pending |
 | 2036 | [Maximum Alternating Subarray Sum](https://leetcode.com/problems/maximum-alternating-subarray-sum/) | Medium | Premium |
