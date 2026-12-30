@@ -1,0 +1,25 @@
+# Find The Original Array of Prefix Xor in C++
+
+## Understanding the task
+
+Recover the original array from its prefix XOR values. Each prefix is the XOR of all original elements through that position.
+
+## Code walkthrough
+
+1. The first prefix is the first original value.
+2. For every later position, XOR the current prefix with the previous prefix.
+3. Earlier values appear twice and cancel, leaving the original value at that position.
+
+## Language notes
+
+A vector of the same size holds the answer. The loop starts at index one.
+
+## Worked example
+
+For pref=[5,2,0], the result is [5,7,2] because 5 XOR 2 = 7 and 2 XOR 0 = 2.
+
+## Time and space
+
+O(n) time and O(n) space for the returned array.
+
+Submission pending. LeetCode reported an attempt too soon.
