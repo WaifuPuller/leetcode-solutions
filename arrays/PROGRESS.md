@@ -1227,7 +1227,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2353 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | Medium | Pending |
 | 2354 | [Number of Excellent Pairs](https://leetcode.com/problems/number-of-excellent-pairs/) | Hard | Pending |
 | 2355 | [Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/) | Hard | Premium |
-| 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Pending |
+| 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | [Accepted](questions/2357-make-array-zero-by-subtracting-equal-amounts/README.md) · [Python](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/submissions/2227872343/) · [Python3](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/submissions/2227872225/) · [Java](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/submissions/2227872534/) · [C++](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/submissions/2227872063/) |
 | 2358 | [Maximum Number of Groups Entering a Competition](https://leetcode.com/problems/maximum-number-of-groups-entering-a-competition/) | Medium | Pending |
 | 2361 | [Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/) | Hard | Premium |
 | 2363 | [Merge Similar Items](https://leetcode.com/problems/merge-similar-items/) | Easy | Pending |
