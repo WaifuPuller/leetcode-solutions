@@ -1164,7 +1164,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2244 | [Minimum Rounds to Complete All Tasks](https://leetcode.com/problems/minimum-rounds-to-complete-all-tasks/) | Medium | Pending |
 | 2245 | [Maximum Trailing Zeros in a Cornered Path](https://leetcode.com/problems/maximum-trailing-zeros-in-a-cornered-path/) | Medium | Pending |
 | 2246 | [Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/) | Hard | Pending |
-| 2248 | [Intersection of Multiple Arrays](https://leetcode.com/problems/intersection-of-multiple-arrays/) | Easy | Pending |
+| 2248 | [Intersection of Multiple Arrays](https://leetcode.com/problems/intersection-of-multiple-arrays/) | Easy | [Accepted](questions/2248-intersection-of-multiple-arrays/README.md) · [Python](https://leetcode.com/problems/intersection-of-multiple-arrays/submissions/2227861572/) · [Python3](https://leetcode.com/problems/intersection-of-multiple-arrays/submissions/2227861448/) · [Java](https://leetcode.com/problems/intersection-of-multiple-arrays/submissions/2227861328/) · [C++](https://leetcode.com/problems/intersection-of-multiple-arrays/submissions/2227861687/) |
 | 2249 | [Count Lattice Points Inside a Circle](https://leetcode.com/problems/count-lattice-points-inside-a-circle/) | Medium | Pending |
 | 2250 | [Count Number of Rectangles Containing Each Point](https://leetcode.com/problems/count-number-of-rectangles-containing-each-point/) | Medium | Pending |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | Hard | Pending |
