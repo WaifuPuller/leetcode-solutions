@@ -1111,7 +1111,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2150 | [Find All Lonely Numbers in the Array](https://leetcode.com/problems/find-all-lonely-numbers-in-the-array/) | Medium | Pending |
 | 2151 | [Maximum Good People Based on Statements](https://leetcode.com/problems/maximum-good-people-based-on-statements/) | Hard | Pending |
 | 2152 | [Minimum Number of Lines to Cover Points](https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/) | Medium | Premium |
-| 2154 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two/) | Easy | Pending |
+| 2154 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two/) | Easy | [Accepted](questions/2154-keep-multiplying-found-values-by-two/README.md) · [Python](https://leetcode.com/problems/keep-multiplying-found-values-by-two/submissions/2227851155/) · [Python3](https://leetcode.com/problems/keep-multiplying-found-values-by-two/submissions/2227851003/) · [Java](https://leetcode.com/problems/keep-multiplying-found-values-by-two/submissions/2227851270/) · [C++](https://leetcode.com/problems/keep-multiplying-found-values-by-two/submissions/2227850857/) |
 | 2155 | [All Divisions With the Highest Score of a Binary Array](https://leetcode.com/problems/all-divisions-with-the-highest-score-of-a-binary-array/) | Medium | Pending |
 | 2157 | [Groups of Strings](https://leetcode.com/problems/groups-of-strings/) | Hard | Pending |
 | 2158 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day/) | Hard | Premium |
