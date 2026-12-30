@@ -1213,7 +1213,7 @@ Catalog snapshot from [LeetCode question metadata](https://github.com/Zanger67/l
 | 2332 | [The Latest Time to Catch a Bus](https://leetcode.com/problems/the-latest-time-to-catch-a-bus/) | Medium | Pending |
 | 2333 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | Medium | Pending |
 | 2334 | [Subarray With Elements Greater Than Varying Threshold](https://leetcode.com/problems/subarray-with-elements-greater-than-varying-threshold/) | Hard | Pending |
-| 2335 | [Minimum Amount of Time to Fill Cups](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/) | Easy | Pending |
+| 2335 | [Minimum Amount of Time to Fill Cups](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/) | Easy | [Accepted](questions/2335-minimum-amount-of-time-to-fill-cups/README.md) · [Python](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/submissions/2227868870/) · [Python3](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/submissions/2227868712/) · [Java](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/submissions/2227868538/) · [C++](https://leetcode.com/problems/minimum-amount-of-time-to-fill-cups/submissions/2227869124/) |
 | 2340 | [Minimum Adjacent Swaps to Make a Valid Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-make-a-valid-array/) | Medium | Premium |
 | 2341 | [Maximum Number of Pairs in Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) | Easy | Pending |
 | 2342 | [Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium | Pending |
