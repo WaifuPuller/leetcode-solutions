@@ -23,4 +23,4 @@ A string with age characters 75 qualifies, while one with 60 or 40 does not. For
 
 Time O(n) for n passengers. Auxiliary space O(1).
 
-Pending LeetCode submission. The site returned a rate-limit message.
+[Accepted on LeetCode](https://leetcode.com/problems/number-of-senior-citizens/submissions/2228965205/).

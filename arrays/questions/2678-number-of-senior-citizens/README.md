@@ -23,7 +23,7 @@ Time O(n) for n passengers. Auxiliary space O(1).
 
 ## Solutions
 
-- [Python](python/explanation.md) — Pending submission after rate limit
+- [Python](python/explanation.md) — [Accepted](https://leetcode.com/problems/number-of-senior-citizens/submissions/2228965205/)
 - [Python3](python3/explanation.md) — [Accepted](https://leetcode.com/problems/number-of-senior-citizens/submissions/2228625460/)
 - [Java](java/explanation.md) — [Accepted](https://leetcode.com/problems/number-of-senior-citizens/submissions/2228625320/)
 - [C++](cpp/explanation.md) — [Accepted](https://leetcode.com/problems/number-of-senior-citizens/submissions/2228625136/)
