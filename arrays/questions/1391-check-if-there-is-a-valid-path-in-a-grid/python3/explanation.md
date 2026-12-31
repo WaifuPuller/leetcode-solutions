@@ -17,7 +17,7 @@ The bitwise & tests whether a tile has a particular exit. Both tiles must have m
 
 ## Worked example
 
-In `[[1,1,2],[2,2,2],[1,1,5]]`, move right twice, then down twice. Every pair of adjacent tiles connects, so the answer is true.
+In `[[1,1,3],[1,1,2]]`, move right twice along the top row, then down into the final cell. The horizontal tiles connect to tile 3, which opens downward into tile 2. The answer is true.
 
 ## Time and space
 
